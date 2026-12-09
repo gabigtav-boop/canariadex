@@ -1,0 +1,4539 @@
+{
+ "especies": {
+  "1": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rojo",
+    "gris",
+    "amarillo",
+    "marron"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "2": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "verde",
+    "rojo",
+    "azul",
+    "amarillo"
+   ],
+   "m": [
+    "barras",
+    "rayas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "3": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "azul"
+   ],
+   "m": [
+    "liso",
+    "ribete"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "4": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "plata",
+    "amarillo"
+   ],
+   "m": [
+    "liso",
+    "ribete",
+    "banco"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "5": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "6": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "gris"
+   ],
+   "m": [
+    "manchacola",
+    "barras",
+    "ribete",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "7": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "amarillo",
+    "marron"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "8": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "9": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "morado",
+    "gris",
+    "azul"
+   ],
+   "m": [
+    "rayas",
+    "lineasazules",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "10": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "naranja",
+    "negro"
+   ],
+   "m": [
+    "barras",
+    "ribete"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "11": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "naranja",
+    "rojo",
+    "amarillo"
+   ],
+   "m": [
+    "ojos",
+    "banco"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "12": {
+   "f": [
+    "globo",
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "amarillo",
+    "azul"
+   ],
+   "m": [
+    "lineasazules",
+    "manchas",
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "13": {
+   "f": [
+    "globo"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "verde"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "14": {
+   "f": [
+    "globo"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "puntos",
+    "espinas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "15": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "rojo",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "hocico"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "16": {
+   "f": [
+    "pez",
+    "extrano"
+   ],
+   "c": [
+    "verde",
+    "marron",
+    "amarillo",
+    "gris",
+    "azul"
+   ],
+   "m": [
+    "lineasazules",
+    "puntos",
+    "hocico"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "17": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "gris",
+    "verde",
+    "marron"
+   ],
+   "m": [
+    "liso",
+    "puntos"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "18": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rojo",
+    "amarillo",
+    "rosa",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "manchacola"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "19": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "amarillo"
+   ],
+   "m": [
+    "jaspeado",
+    "liso"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "20": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "manchas",
+    "jaspeado"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "21": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "rojo",
+    "plata"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "22": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "plata"
+   ],
+   "m": [
+    "ribete",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "23": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "gris",
+    "plata",
+    "azul",
+    "negro"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "24": {
+   "f": [
+    "pez",
+    "fondo"
+   ],
+   "c": [
+    "plata",
+    "gris"
+   ],
+   "m": [
+    "barras",
+    "hocico"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "25": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "plata",
+    "rojo"
+   ],
+   "m": [
+    "puntos",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "26": {
+   "f": [
+    "alargado",
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "verde",
+    "azul"
+   ],
+   "m": [
+    "rayas",
+    "ojos",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "27": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "translucido"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "28": {
+   "f": [
+    "pez",
+    "fondo"
+   ],
+   "c": [
+    "rojo",
+    "amarillo",
+    "rosa",
+    "marron"
+   ],
+   "m": [
+    "barbillas",
+    "rayas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "29": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "blanco",
+    "azul"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos",
+    "lineasazules"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "30": {
+   "f": [
+    "fondo",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "amarillo",
+    "verde",
+    "azul"
+   ],
+   "m": [
+    "jaspeado",
+    "barras",
+    "lineasazules"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "31": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "rosa"
+   ],
+   "m": [
+    "ojos",
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "32": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rojo",
+    "plata",
+    "rosa"
+   ],
+   "m": [
+    "ojos",
+    "barras",
+    "manchas",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "33": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "rojo",
+    "gris"
+   ],
+   "m": [
+    "jaspeado",
+    "barras",
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "34": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "marron"
+   ],
+   "m": [
+    "jaspeado",
+    "espinas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "35": {
+   "f": [
+    "fondo",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "blanco",
+    "gris"
+   ],
+   "m": [
+    "barras",
+    "espinas",
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "36": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "negro",
+    "marron"
+   ],
+   "m": [
+    "puntos",
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "37": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "negro"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "38": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "marron",
+    "gris"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "39": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "jaspeado",
+    "hocico"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "40": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "gris",
+    "negro",
+    "marron"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "41": {
+   "f": [
+    "serpiente",
+    "alargado"
+   ],
+   "c": [
+    "blanco",
+    "gris",
+    "amarillo"
+   ],
+   "m": [
+    "puntos",
+    "banco"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "42": {
+   "f": [
+    "fondo",
+    "extrano"
+   ],
+   "c": [
+    "negro",
+    "rojo",
+    "amarillo",
+    "naranja",
+    "marron"
+   ],
+   "m": [
+    "manchas",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "43": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "negro",
+    "rojo"
+   ],
+   "m": [
+    "hocico"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "44": {
+   "f": [
+    "extrano",
+    "globo"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "amarillo",
+    "azul"
+   ],
+   "m": [
+    "lineasazules",
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "45": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "gris",
+    "verde"
+   ],
+   "m": [
+    "barras",
+    "banco",
+    "hocico"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "46": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "azul",
+    "amarillo"
+   ],
+   "m": [
+    "manchas",
+    "banco",
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "47": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "48": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "puntos",
+    "ribete",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "49": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "azul"
+   ],
+   "m": [
+    "manchacola",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "50": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "blanco",
+    "negro",
+    "plata",
+    "azul"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "51": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "verde",
+    "azul"
+   ],
+   "m": [
+    "hocico",
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "52": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "azul",
+    "plata",
+    "amarillo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "53": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "azul",
+    "plata"
+   ],
+   "m": [
+    "barras",
+    "hocico"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "54": {
+   "f": [
+    "alargado",
+    "pez"
+   ],
+   "c": [
+    "verde",
+    "amarillo",
+    "azul"
+   ],
+   "m": [
+    "puntos",
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "55": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "gris",
+    "plata",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "56": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "azul",
+    "plata"
+   ],
+   "m": [
+    "hocico",
+    "barras"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "57": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "negro",
+    "gris"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "58": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "verde"
+   ],
+   "m": [
+    "espinas",
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "59": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "marron",
+    "gris"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "60": {
+   "f": [
+    "raya",
+    "fondo",
+    "tiburon"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "rojo"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "61": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "gris"
+   ],
+   "m": [
+    "barras",
+    "hocico"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "62": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "verde"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "63": {
+   "f": [
+    "raya",
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "amarillo"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "64": {
+   "f": [
+    "raya",
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos",
+    "espinas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "65": {
+   "f": [
+    "raya",
+    "tiburon",
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "hocico",
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "66": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "marron"
+   ],
+   "m": [
+    "hocico",
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "67": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "marron"
+   ],
+   "m": [
+    "puntos",
+    "espinas"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "68": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "69": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "azul",
+    "blanco"
+   ],
+   "m": [
+    "hocico",
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "70": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "71": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "azul",
+    "blanco"
+   ],
+   "m": [
+    "puntos",
+    "barras"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "72": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "marron",
+    "rojo",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "73": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "blanco"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "74": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "barras",
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "75": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "marron",
+    "translucido",
+    "rojo"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "76": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "translucido",
+    "blanco",
+    "rosa"
+   ],
+   "m": [
+    "puntos",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "77": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "rojo",
+    "marron",
+    "rosa"
+   ],
+   "m": [
+    "banco",
+    "liso"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "78": {
+   "f": [
+    "cefalopodo",
+    "extrano"
+   ],
+   "c": [
+    "blanco",
+    "plata",
+    "azul"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "79": {
+   "f": [
+    "tortuga"
+   ],
+   "c": [
+    "verde",
+    "marron",
+    "amarillo"
+   ],
+   "m": [
+    "jaspeado",
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "80": {
+   "f": [
+    "tortuga"
+   ],
+   "c": [
+    "marron",
+    "naranja",
+    "amarillo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "81": {
+   "f": [
+    "tortuga"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "naranja"
+   ],
+   "m": [
+    "jaspeado",
+    "hocico"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "82": {
+   "f": [
+    "tortuga"
+   ],
+   "c": [
+    "negro",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "puntos"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "83": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris"
+   ],
+   "m": [
+    "liso",
+    "banco"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "84": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "liso",
+    "hocico",
+    "banco"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "85": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "puntos",
+    "hocico",
+    "banco"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "86": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "gris",
+    "negro",
+    "marron"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "87": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "gris",
+    "negro",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "88": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "gris",
+    "marron"
+   ],
+   "m": [
+    "manchas",
+    "hocico"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "89": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "blanco"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "90": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "verde",
+    "morado",
+    "blanco",
+    "marron"
+   ],
+   "m": [
+    "puntos",
+    "liso",
+    "barras"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "91": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "verde",
+    "gris",
+    "marron",
+    "morado"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "92": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "marron"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "93": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "rojo"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "94": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "gris",
+    "rosa"
+   ],
+   "m": [
+    "puntos",
+    "barras"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "95": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "marron",
+    "translucido",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "96": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "amarillo",
+    "naranja",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "97": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "rojo",
+    "rosa",
+    "blanco",
+    "translucido"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "98": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "marron",
+    "blanco"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "99": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "barras"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "100": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "marron",
+    "amarillo"
+   ],
+   "m": [
+    "liso",
+    "banco"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "101": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "amarillo",
+    "naranja"
+   ],
+   "m": [
+    "liso",
+    "banco"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "102": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "amarillo",
+    "azul"
+   ],
+   "m": [
+    "rayas",
+    "hocico"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "103": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "rojo",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "rayas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "104": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "rojo"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "105": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "gris",
+    "blanco",
+    "verde",
+    "rojo"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "106": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "rojo",
+    "amarillo"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado",
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "107": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "verde"
+   ],
+   "m": [
+    "liso",
+    "puntos"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "108": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "rosa"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "109": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "110": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "blanco",
+    "rosa",
+    "marron",
+    "rojo"
+   ],
+   "m": [
+    "manchas",
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "111": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "blanco",
+    "rosa",
+    "marron",
+    "rojo"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "112": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "rojo",
+    "marron",
+    "naranja"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "113": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "rojo",
+    "marron"
+   ],
+   "m": [
+    "barras",
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "114": {
+   "f": [
+    "gamba",
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "rojo",
+    "morado",
+    "blanco"
+   ],
+   "m": [
+    "puntos",
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "115": {
+   "f": [
+    "gamba",
+    "cangrejo"
+   ],
+   "c": [
+    "marron",
+    "rojo",
+    "naranja"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "116": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "amarillo",
+    "rojo",
+    "blanco"
+   ],
+   "m": [
+    "rayas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "117": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "marron",
+    "naranja",
+    "blanco"
+   ],
+   "m": [
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "118": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "rojo",
+    "blanco"
+   ],
+   "m": [
+    "rayas",
+    "hocico",
+    "banco"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "119": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "blanco",
+    "marron"
+   ],
+   "m": [
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "120": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "azul",
+    "amarillo",
+    "negro"
+   ],
+   "m": [
+    "rayas",
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "121": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "122": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "negro",
+    "morado"
+   ],
+   "m": [
+    "espinas",
+    "banco"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "123": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "rojo",
+    "morado",
+    "naranja"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "124": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "naranja",
+    "rojo",
+    "amarillo",
+    "marron"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "125": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "rojo",
+    "verde",
+    "blanco",
+    "naranja"
+   ],
+   "m": [
+    "barras",
+    "espinas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "126": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "gris"
+   ],
+   "m": [
+    "jaspeado",
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "127": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "rojo",
+    "verde",
+    "gris"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "128": {
+   "f": [
+    "fondo",
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "rojo"
+   ],
+   "m": [
+    "jaspeado",
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "129": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "naranja",
+    "azul"
+   ],
+   "m": [
+    "barras",
+    "lineasazules",
+    "manchas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "130": {
+   "f": [
+    "fondo",
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "rojo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "131": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "verde",
+    "marron",
+    "rosa"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "132": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "gris",
+    "plata"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "133": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "jaspeado",
+    "barras"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "134": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "negro",
+    "marron"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "135": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "gris"
+   ],
+   "m": [
+    "manchacola",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "136": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "negro",
+    "amarillo"
+   ],
+   "m": [
+    "barras",
+    "manchacola"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "137": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "amarillo",
+    "negro",
+    "marron"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "138": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "rojo"
+   ],
+   "m": [
+    "barras",
+    "jaspeado"
+   ],
+   "t": [
+    2,
+    1
+   ]
+  },
+  "139": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "amarillo",
+    "negro"
+   ],
+   "m": [
+    "barras",
+    "banco"
+   ],
+   "t": [
+    2,
+    1
+   ]
+  },
+  "140": {
+   "f": [
+    "fondo",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "azul",
+    "blanco"
+   ],
+   "m": [
+    "rayas",
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "141": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "blanco"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "142": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "blanco",
+    "marron",
+    "gris"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "143": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "negro"
+   ],
+   "m": [
+    "rayas",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "144": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "barras",
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "145": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "amarillo",
+    "blanco",
+    "marron",
+    "negro",
+    "naranja"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "146": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "gris"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "147": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "negro"
+   ],
+   "m": [
+    "jaspeado",
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "148": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "naranja",
+    "verde",
+    "blanco",
+    "azul"
+   ],
+   "m": [
+    "rayas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "149": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "negro"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    2,
+    1
+   ]
+  },
+  "150": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "gris",
+    "plata",
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "151": {
+   "f": [
+    "fondo",
+    "pez"
+   ],
+   "c": [
+    "rojo",
+    "marron",
+    "rosa"
+   ],
+   "m": [
+    "jaspeado",
+    "espinas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "152": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "azul"
+   ],
+   "m": [
+    "puntos",
+    "ribete"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "153": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "manchas"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "154": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "gris",
+    "negro"
+   ],
+   "m": [
+    "barras",
+    "hocico"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "155": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "azul",
+    "gris"
+   ],
+   "m": [
+    "rayas",
+    "banco"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "156": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "gris",
+    "marron",
+    "plata"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "157": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "rojo",
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "158": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "gris"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "159": {
+   "f": [
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "amarillo"
+   ],
+   "m": [
+    "jaspeado",
+    "ribete"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "160": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "azul",
+    "verde"
+   ],
+   "m": [
+    "hocico",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "161": {
+   "f": [
+    "fondo",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "amarillo"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "162": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "rosa"
+   ],
+   "m": [
+    "liso",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "163": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "azul",
+    "verde"
+   ],
+   "m": [
+    "banco"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "164": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "amarillo",
+    "verde"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "165": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "rosa",
+    "rojo",
+    "plata"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "166": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "plata",
+    "verde",
+    "azul"
+   ],
+   "m": [
+    "barras",
+    "jaspeado",
+    "banco"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "167": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "naranja",
+    "blanco",
+    "azul"
+   ],
+   "m": [
+    "barras",
+    "rayas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "168": {
+   "f": [
+    "pez",
+    "fondo"
+   ],
+   "c": [
+    "marron",
+    "rojo"
+   ],
+   "m": [
+    "liso",
+    "barbillas"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "169": {
+   "f": [
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "amarillo"
+   ],
+   "m": [
+    "barras",
+    "hocico"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "170": {
+   "f": [
+    "globo",
+    "pez"
+   ],
+   "c": [
+    "azul",
+    "plata",
+    "blanco"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "171": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "gris",
+    "amarillo"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "172": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "negro",
+    "marron",
+    "amarillo"
+   ],
+   "m": [
+    "ribete"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "173": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "gris",
+    "plata",
+    "negro"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "174": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "plata",
+    "azul",
+    "gris",
+    "rosa"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "175": {
+   "f": [
+    "extrano",
+    "alargado"
+   ],
+   "c": [
+    "rosa",
+    "rojo",
+    "plata"
+   ],
+   "m": [
+    "hocico",
+    "banco"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "176": {
+   "f": [
+    "pez",
+    "alargado"
+   ],
+   "c": [
+    "marron",
+    "negro"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "177": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "marron",
+    "gris"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "178": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "blanco",
+    "negro"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "179": {
+   "f": [
+    "pez"
+   ],
+   "c": [
+    "verde",
+    "marron",
+    "rojo",
+    "naranja"
+   ],
+   "m": [
+    "puntos",
+    "jaspeado"
+   ],
+   "t": [
+    3,
+    2
+   ]
+  },
+  "180": {
+   "f": [
+    "serpiente"
+   ],
+   "c": [
+    "amarillo",
+    "marron",
+    "blanco"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "181": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "182": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "marron",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "183": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "negro",
+    "blanco",
+    "gris"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "184": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "negro",
+    "azul",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "185": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "azul",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "liso",
+    "hocico"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "186": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "azul"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3,
+    4
+   ]
+  },
+  "187": {
+   "f": [
+    "raya"
+   ],
+   "c": [
+    "morado",
+    "negro",
+    "azul"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "188": {
+   "f": [
+    "tiburon"
+   ],
+   "c": [
+    "gris",
+    "marron"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    4
+   ]
+  },
+  "189": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "190": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "191": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "192": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "193": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "194": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "195": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "196": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "197": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "198": {
+   "f": [
+    "cetaceo"
+   ],
+   "c": [
+    "negro",
+    "gris",
+    "amarillo",
+    "blanco"
+   ],
+   "m": [
+    "manchas",
+    "banco"
+   ],
+   "t": [
+    4,
+    3
+   ]
+  },
+  "199": {
+   "f": [
+    "tortuga"
+   ],
+   "c": [
+    "verde",
+    "gris",
+    "marron"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "200": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "rojo",
+    "marron"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "201": {
+   "f": [
+    "cefalopodo"
+   ],
+   "c": [
+    "marron",
+    "naranja",
+    "rojo"
+   ],
+   "m": [
+    "rayas",
+    "jaspeado"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "202": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "azul",
+    "morado",
+    "rosa",
+    "translucido"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2,
+    3,
+    4
+   ]
+  },
+  "203": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "rosa",
+    "morado",
+    "marron",
+    "translucido"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "204": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "azul",
+    "translucido"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "205": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "blanco",
+    "marron",
+    "azul",
+    "gris"
+   ],
+   "m": [
+    "manchas",
+    "espinas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "206": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "rojo",
+    "naranja"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "207": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "gris",
+    "blanco"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "208": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "naranja",
+    "marron",
+    "rosa"
+   ],
+   "m": [
+    "manchas",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "209": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "marron",
+    "negro"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "210": {
+   "f": [
+    "babosa",
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "negro"
+   ],
+   "m": [
+    "puntos",
+    "manchas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "211": {
+   "f": [
+    "babosa",
+    "extrano",
+    "serpiente"
+   ],
+   "c": [
+    "marron",
+    "amarillo",
+    "gris"
+   ],
+   "m": [
+    "barras",
+    "rayas"
+   ],
+   "t": [
+    3
+   ]
+  },
+  "212": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "negro"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "213": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "morado",
+    "marron",
+    "verde"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "214": {
+   "f": [
+    "estrella"
+   ],
+   "c": [
+    "morado",
+    "blanco"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "215": {
+   "f": [
+    "estrella",
+    "extrano"
+   ],
+   "c": [
+    "rojo",
+    "rosa",
+    "naranja"
+   ],
+   "m": [
+    "rayas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "216": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "morado",
+    "rosa"
+   ],
+   "m": [
+    "barras",
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "217": {
+   "f": [
+    "babosa",
+    "extrano"
+   ],
+   "c": [
+    "azul",
+    "plata",
+    "blanco"
+   ],
+   "m": [
+    "rayas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "218": {
+   "f": [
+    "babosa",
+    "extrano"
+   ],
+   "c": [
+    "amarillo",
+    "naranja",
+    "marron"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "219": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "amarillo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "220": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "naranja"
+   ],
+   "m": [
+    "puntos",
+    "rayas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "221": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "blanco",
+    "naranja"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "222": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "verde",
+    "rojo"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "223": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "marron",
+    "gris",
+    "naranja"
+   ],
+   "m": [
+    "jaspeado"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "224": {
+   "f": [
+    "extrano"
+   ],
+   "c": [
+    "amarillo",
+    "verde"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "225": {
+   "f": [
+    "anemona",
+    "extrano"
+   ],
+   "c": [
+    "blanco",
+    "marron",
+    "naranja"
+   ],
+   "m": [
+    "barras"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "226": {
+   "f": [
+    "babosa"
+   ],
+   "c": [
+    "naranja",
+    "rosa",
+    "gris",
+    "verde"
+   ],
+   "m": [
+    "barras",
+    "espinas"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "227": {
+   "f": [
+    "anemona",
+    "extrano"
+   ],
+   "c": [
+    "rojo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "228": {
+   "f": [
+    "anemona",
+    "extrano"
+   ],
+   "c": [
+    "amarillo",
+    "naranja",
+    "blanco"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "229": {
+   "f": [
+    "anemona",
+    "extrano"
+   ],
+   "c": [
+    "blanco",
+    "verde",
+    "gris",
+    "amarillo"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2,
+    3
+   ]
+  },
+  "230": {
+   "f": [
+    "anemona",
+    "extrano"
+   ],
+   "c": [
+    "naranja",
+    "amarillo",
+    "rosa"
+   ],
+   "m": [
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "231": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "blanco",
+    "marron",
+    "morado",
+    "verde"
+   ],
+   "m": [
+    "barras",
+    "liso"
+   ],
+   "t": [
+    2
+   ]
+  },
+  "232": {
+   "f": [
+    "anemona"
+   ],
+   "c": [
+    "naranja",
+    "marron",
+    "blanco"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1,
+    2
+   ]
+  },
+  "233": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "marron",
+    "negro",
+    "amarillo"
+   ],
+   "m": [
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "234": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "amarillo",
+    "blanco",
+    "rojo"
+   ],
+   "m": [
+    "espinas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "235": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "rojo",
+    "blanco",
+    "marron"
+   ],
+   "m": [
+    "rayas",
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "236": {
+   "f": [
+    "cangrejo"
+   ],
+   "c": [
+    "rojo",
+    "amarillo",
+    "negro",
+    "naranja"
+   ],
+   "m": [
+    "manchas"
+   ],
+   "t": [
+    1
+   ]
+  },
+  "237": {
+   "f": [
+    "gamba"
+   ],
+   "c": [
+    "rojo",
+    "naranja",
+    "blanco",
+    "morado"
+   ],
+   "m": [
+    "manchas",
+    "puntos"
+   ],
+   "t": [
+    1
+   ]
+  }
+ },
+ "grupos": [
+  {
+   "titulo": "Morenas y congrio",
+   "diferencias": {
+    "36": "Casi negra, con puntitos claros e iris blanco muy visible.",
+    "37": "Marmolada en marrón y amarillo, con manchas claras por todo el cuerpo.",
+    "38": "Parda y de tono bastante uniforme, hocico corto y romo.",
+    "39": "Mandíbulas curvas que no cierran del todo y dientes largos siempre a la vista.",
+    "40": "Gris y lisa, con aletas pectorales junto a la cabeza. Las morenas no las tienen."
+   },
+   "aviso": "Las morenas muerden si se sienten acorraladas: no acerques la mano a la grieta."
+  },
+  {
+   "titulo": "Cuerpo de serpiente con manchas",
+   "diferencias": {
+    "145": "Lunares grandes y redondos, oscuros sobre fondo claro; pasea por la arena.",
+    "37": "Dibujo jaspeado pardo y amarillo, sin lunares redondos; asoma entre las rocas.",
+    "164": "Oscura, con motas amarillas muy pequeñas."
+   },
+   "aviso": "Las morenas muerden si se sienten acorraladas: no acerques la mano a la grieta."
+  },
+  {
+   "titulo": "Peces posados en la arena",
+   "diferencias": {
+    "35": "Alargado y comprimido, boca hacia arriba, suele estar enterrado. Primera aleta dorsal negra con espinas venenosas.",
+    "30": "Cabeza de lagarto con boca ancha llena de dientes; se apoya a la vista sobre las pélvicas, sin aleta dorsal negra."
+   },
+   "aviso": "El pez araña es venenoso. Ante la duda, no toques ningún pez enterrado."
+  },
+  {
+   "titulo": "Rascacios",
+   "diferencias": {
+    "33": "Pequeño (unos 15 cm), somero y con bandas oscuras en la cola.",
+    "34": "Grande y rojizo, con colgajos bajo la mandíbula; suele estar a más de 15 m y sin bandas marcadas en la cola."
+   },
+   "aviso": "Los dos tienen espinas venenosas. No los toques."
+  },
+  {
+   "titulo": "Sargos y herrera",
+   "diferencias": {
+    "6": "Mancha negra en la base de la cola y barras verticales finas o poco marcadas.",
+    "7": "Bandas verticales anchas y oscuras muy contrastadas, labios gruesos.",
+    "24": "Muchas barras verticales finas, hocico largo y afilado, siempre sobre arena."
+   }
+  },
+  {
+   "titulo": "Pargos rosados",
+   "diferencias": {
+    "21": "Bandas rojas verticales alternando anchas y estrechas (se difuminan en adultos grandes).",
+    "22": "Rosado sin bandas marcadas, con las dos puntas de la cola blancas.",
+    "25": "Rosa nacarado con puntitos azules en el lomo, cuerpo más estilizado."
+   }
+  },
+  {
+   "titulo": "Mero y abade",
+   "diferencias": {
+    "19": "Más esbelto y comprimido, pardo grisáceo o dorado.",
+    "20": "Muy robusto, cabeza grande, labios gruesos y manchas claras irregulares."
+   }
+  },
+  {
+   "titulo": "Peces rojos de cueva",
+   "diferencias": {
+    "31": "Muy pequeño, rojo liso, con dos líneas blancas que cruzan el ojo.",
+    "32": "Mayor y comprimido, ojos enormes, rojo o jaspeado en plata, sin líneas blancas en el ojo.",
+    "11": "Rosa anaranjado con tonos amarillos, cola ahorquillada, nada en grupos fuera de la grieta."
+   }
+  },
+  {
+   "titulo": "Peces globo y erizo",
+   "diferencias": {
+    "12": "Diminuto (menos de 10 cm), hocico puntiagudo y líneas azules junto al ojo.",
+    "13": "Más grande (hasta unos 20 cm), dorso jaspeado y vientre blanco, sin espinas.",
+    "14": "Grande, con espinas cortas y puntos oscuros por todo el cuerpo."
+   }
+  },
+  {
+   "titulo": "Fulas",
+   "diferencias": {
+    "3": "Toda oscura, con filo azul eléctrico en las aletas; pegada a la roca.",
+    "4": "Flancos más claros, cola ahorquillada; en nubes separadas de la roca."
+   }
+  },
+  {
+   "titulo": "Peces plateados en banco",
+   "diferencias": {
+    "5": "Líneas doradas a lo largo de todo el flanco.",
+    "26": "Fino, en forma de huso, ojo grande; en aguas medias.",
+    "27": "Muy pequeño y translúcido, pegado a la superficie.",
+    "8": "Sin líneas, con una mancha oscura en el borde de la agalla.",
+    "9": "Líneas azul claro sobre fondo pardo."
+   }
+  },
+  {
+   "titulo": "Alargados de hocico largo",
+   "diferencias": {
+    "15": "Hocico en forma de tubo con boca pequeña al final; flota inclinado o en vertical.",
+    "51": "Dos mandíbulas largas y finas con dientes; pegado a la superficie.",
+    "45": "Barracuda: boca grande con mandíbula inferior saliente y barras en el lomo.",
+    "53": "Gran pez de mar abierto con barras azules; hocico afilado, sin tubo."
+   }
+  },
+  {
+   "titulo": "Chuchos y mantelina",
+   "diferencias": {
+    "57": "Disco redondeado casi negro y cola corta.",
+    "58": "Disco pardo o verdoso en rombo y cola muy larga con espinitas.",
+    "59": "Disco mucho más ancho que largo y cola diminuta."
+   },
+   "aviso": "Tienen aguijón en la cola: no te coloques encima."
+  },
+  {
+   "titulo": "Rayas águila y mantas",
+   "diferencias": {
+    "61": "Hocico saliente como pico de pato y bandas claras cruzando el lomo.",
+    "62": "Hocico corto y redondeado, lomo pardo uniforme.",
+    "70": "Enorme, con dos aletas en forma de cuerno junto a la boca."
+   }
+  },
+  {
+   "titulo": "Rayas planas del arenal",
+   "diferencias": {
+    "60": "Es un tiburón: cuerpo plano con las aletas pectorales separadas de la cabeza y cola gruesa.",
+    "63": "Disco redondo marmolado y cola carnosa con aleta ancha.",
+    "64": "Disco en rombo, con pinchos en el lomo y la cola.",
+    "65": "Hocico triangular largo y parte trasera de tiburón."
+   },
+   "aviso": "La tembladera da descargas eléctricas. No toques ninguna."
+  },
+  {
+   "titulo": "Tiburones",
+   "diferencias": {
+    "66": "Gris, esbelto, hocico afilado y lóbulo grande en la punta de la cola.",
+    "67": "Robusto, dientes que asoman con la boca cerrada.",
+    "69": "Azul intenso por arriba, muy fino, pectorales larguísimas.",
+    "68": "Cabeza en forma de martillo."
+   }
+  },
+  {
+   "titulo": "Pulpos",
+   "diferencias": {
+    "72": "Cambia de color y textura; brazos de longitud media.",
+    "73": "Rojizo con lunares blancos y brazos muy largos; sobre todo de noche."
+   }
+  },
+  {
+   "titulo": "Chocos y calamares",
+   "diferencias": {
+    "74": "Cuerpo ancho y aplanado con aleta alrededor de todo el manto.",
+    "75": "Muy pequeña y redondeada, con dos aletas como orejas.",
+    "76": "Cuerpo en tubo, translúcido; aletas en rombo que ocupan buena parte del manto.",
+    "77": "Rojiza, aletas cortas en punta al final; mar abierto."
+   }
+  },
+  {
+   "titulo": "Tortugas",
+   "diferencias": {
+    "79": "Cabeza pequeña y redondeada, un solo par de escamas entre los ojos.",
+    "80": "Cabeza muy grande, caparazón pardo rojizo.",
+    "81": "Pico afilado y placas del caparazón solapadas.",
+    "82": "Sin placas: piel negra con quillas a lo largo."
+   }
+  },
+  {
+   "titulo": "Delfines y calderón",
+   "diferencias": {
+    "83": "Negro, cabeza abombada sin pico, aleta dorsal ancha y baja.",
+    "84": "Gris uniforme, grande, pico corto y marcado.",
+    "85": "Más esbelto, con motas claras y oscuras en los adultos. Las crías no tienen motas."
+   }
+  },
+  {
+   "titulo": "Anémonas de tentáculos largos",
+   "diferencias": {
+    "91": "Tentáculos largos, verdosos, a menudo con punta violeta; casi nunca se esconden.",
+    "92": "Más compacta, tentáculos cortos en rojo, naranja o pardo.",
+    "95": "Pequeña, pardo translúcida; se retrae en la grieta al instante.",
+    "90": "Grande, tentáculos con la punta redondeada."
+   },
+   "aviso": "Urticantes: no las toques."
+  },
+  {
+   "titulo": "Anémonas rojas",
+   "diferencias": {
+    "93": "Roja con puntos oscuros en la columna, en el intermareal.",
+    "92": "Tentáculos visibles rojos o pardos, sin puntos en la columna.",
+    "97": "De día un bulto con verrugas; de noche columna alta y tentáculos finos."
+   },
+   "aviso": "Alicia es muy urticante."
+  },
+  {
+   "titulo": "Cangrejos de roca",
+   "diferencias": {
+    "103": "Muy plano, con líneas verdosas y articulaciones amarillas; suele estar bajo el agua.",
+    "104": "Oscuro y moteado, patas largas; fuera del agua en la rompiente.",
+    "105": "Grisáceo claro con granos rojizos.",
+    "106": "Robusto, peludo, pinzas fuertes de puntas negras."
+   }
+  },
+  {
+   "titulo": "Cangrejos araña",
+   "diferencias": {
+    "102": "Cuerpo triangular acabado en punta y patas finísimas.",
+    "109": "Pequeño, cubierto de algas, entre los tentáculos de anémonas.",
+    "112": "Grande, caparazón espinoso."
+   }
+  },
+  {
+   "titulo": "Cangrejos de arena",
+   "diferencias": {
+    "110": "Caparazón muy abombado; pinzas altas que tapan la cara.",
+    "111": "Caparazón más bajo; se entierra dejando los ojos fuera."
+   }
+  },
+  {
+   "titulo": "Langostas",
+   "diferencias": {
+    "114": "Antenas larguísimas y finas.",
+    "115": "Antenas en forma de pala, sin pinzas."
+   }
+  }
+ ],
+ "parecidas": {
+  "5": [
+   23,
+   162
+  ],
+  "6": [
+   24,
+   154
+  ],
+  "8": [
+   9,
+   162
+  ],
+  "9": [
+   8
+  ],
+  "21": [
+   22,
+   25
+  ],
+  "22": [
+   21,
+   25,
+   165
+  ],
+  "23": [
+   5,
+   132
+  ],
+  "24": [
+   6
+  ],
+  "25": [
+   21,
+   22,
+   165
+  ],
+  "26": [
+   27,
+   162
+  ],
+  "27": [
+   26
+  ],
+  "46": [
+   150
+  ],
+  "51": [
+   160
+  ],
+  "57": [
+   58
+  ],
+  "58": [
+   57
+  ],
+  "61": [
+   62
+  ],
+  "62": [
+   61
+  ],
+  "63": [
+   186
+  ],
+  "66": [
+   182
+  ],
+  "70": [
+   183,
+   184
+  ],
+  "74": [
+   200
+  ],
+  "110": [
+   111
+  ],
+  "111": [
+   110
+  ],
+  "123": [
+   206
+  ],
+  "125": [
+   226
+  ],
+  "130": [
+   147
+  ],
+  "132": [
+   23
+  ],
+  "133": [
+   137,
+   143
+  ],
+  "134": [
+   141,
+   142,
+   149,
+   159
+  ],
+  "135": [
+   136
+  ],
+  "136": [
+   135,
+   171
+  ],
+  "137": [
+   133
+  ],
+  "141": [
+   134,
+   159
+  ],
+  "142": [
+   134,
+   159
+  ],
+  "143": [
+   133,
+   144
+  ],
+  "144": [
+   143
+  ],
+  "147": [
+   130,
+   149
+  ],
+  "149": [
+   134,
+   147,
+   159
+  ],
+  "150": [
+   46
+  ],
+  "154": [
+   6
+  ],
+  "159": [
+   134,
+   141,
+   142,
+   149
+  ],
+  "160": [
+   51
+  ],
+  "162": [
+   5,
+   8,
+   26
+  ],
+  "165": [
+   22,
+   25,
+   174
+  ],
+  "168": [
+   176
+  ],
+  "171": [
+   136
+  ],
+  "174": [
+   165
+  ],
+  "176": [
+   168
+  ],
+  "182": [
+   66
+  ],
+  "183": [
+   70,
+   184
+  ],
+  "184": [
+   70,
+   183
+  ],
+  "186": [
+   63
+  ],
+  "200": [
+   74
+  ],
+  "205": [
+   207
+  ],
+  "206": [
+   123
+  ],
+  "207": [
+   205
+  ],
+  "212": [
+   213
+  ],
+  "213": [
+   212,
+   214
+  ],
+  "214": [
+   213
+  ],
+  "226": [
+   125
+  ]
+ }
+}

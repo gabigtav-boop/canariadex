@@ -1,0 +1,56 @@
+/* Canariadex · variables de diseño, de la misma familia que SaltyMar: un solo tema oscuro,
+   líneas finas, tipografía del sistema y mucho aire. */
+:root {
+  color-scheme: dark;
+  --bg: #060d10;
+  --surface: #0b161a;
+  --hairline: rgba(160, 195, 205, 0.12);
+  --hairline-strong: rgba(160, 195, 205, 0.24);
+  --ink: #e2ecee;
+  --ink-2: #b1c3c8;
+  --muted: #8aa0a6;
+  --ion: #add8ef;         /* selección y batimetría, como en SaltyMar */
+
+  /* Colores semánticos exclusivos. Armonizados en OKLCH (9-12-2026): el fondo y las tintas son azul
+     petróleo (tono ~215) y el coral es casi su complementario; el resto se reparte por el círculo con
+     la misma claridad (L ≈ 0,75-0,83) y un croma parecido (≈ 0,10-0,13) para que ninguno pese más.
+     Todos pasan de 7:1 sobre --bg. El azul de Poco común se separa del ion (más oscuro y saturado)
+     y el rojo de peligro se separa del coral (más rojo y con más croma). */
+  --coral: #f29956;       /* Avistada / acción principal · oklch(0.76 0.135 56) */
+  --coral-hi: #f9a870;    /* Encima */
+  --on-coral: #1b0e06;    /* Texto sobre coral, 8,3:1 */
+  --gold: #e8c275;        /* Shiny / Legendario · oklch(0.83 0.105 84) */
+  --sea: #78b1ec;         /* Poco común · oklch(0.745 0.105 250) */
+  --sage: #7dd2b2;        /* Común · oklch(0.80 0.095 168) */
+  --violet: #bba0e5;      /* Raro · oklch(0.755 0.10 302) */
+  --warn: #f3717d;        /* Precaución: venenoso / urticante / eléctrico · oklch(0.705 0.16 16) */
+
+  /* Veredictos: el color avisa, no decora. Lo seguro va en tinta normal. */
+  --tone-ok: var(--ink);
+  --tone-care: var(--gold);
+  --tone-stop: var(--warn);
+  --tone-none: var(--muted);
+
+  /* Controles: redondos (píldora y círculo, pedido por el usuario) con un vidrio muy sutil */
+  --r-ctl: 999px;
+  --r-sm: 999px;
+  --glass: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.018));
+  --glass-hi: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+  --glass-edge: rgba(190, 222, 232, 0.17);
+  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.22), 0 1px 2px rgba(0, 0, 0, 0.32);
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  /* Rarezas (9-12-2026, pedido por el usuario: más llamativas y con más peso). Más croma que el resto de
+     la paleta (≈ 0,155-0,175 en OKLCH), mismos tonos; todas pasan de 7:1 sobre --bg. */
+  --r-comun: #44dd94;       /* oklch(0.80 0.165 158) · 11,2:1 */
+  --r-poco: #4eb1ff;        /* oklch(0.74 0.155 248) · 8,5:1 */
+  --r-raro: #bd89ff;        /* oklch(0.73 0.175 302) · 7,6:1 */
+  --r-legendario: #ffc142;  /* oklch(0.85 0.155 80) · 12,1:1 */
+
+  --sans: "SF Pro Display", "SF Pro Text", -apple-system, "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --header-h: calc(62px + env(safe-area-inset-top));
+  --fieldbar-h: 56px;
+  --pad: clamp(18px, 3.2vw, 44px);
+}

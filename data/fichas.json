@@ -1,0 +1,4000 @@
+{
+ "revisado": "2026-12-08",
+ "especies": {
+  "1": {
+   "donde": "Fondos rocosos con algas, hasta unos 50 m (lo normal, hasta 30); a veces en praderas, sobre todo las crías.",
+   "hace": "Activa de día. Cría sobre todo de julio a septiembre y desova al amanecer o al atardecer, en pareja o en grupo.",
+   "come": "Algas, que raspa de las rocas con su boca en forma de pico de loro, y pequeños invertebrados.",
+   "estado": "si",
+   "mesa": "Es de los pescados más consumidos en Canarias, donde también se captura con pesca submarina. Talla mínima para pescarla: 20 cm (norma canaria de 1986).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sparisoma_cretense",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100147",
+    "https://es.wikipedia.org/wiki/Sparisoma_cretense",
+    "https://it.wikipedia.org/wiki/Sparisoma_cretense",
+    "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Canarias",
+    "https://pt.wikipedia.org/wiki/Sparisoma_cretense"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 613,
+   "sabor": "Carne sabrosa, buena para sopa. En Canarias se sirve de muchas maneras: al horno, a la sal, a la espalda, frita o en escabeche."
+  },
+  "2": {
+   "donde": "Rocas con algas y praderas marinas; también en muelles y pecios.",
+   "hace": "Hembras y crías van en grupos pequeños; el macho adulto es territorial en la cría y guarda un harén. Las hembras pueden convertirse en machos. De noche se entierra en la arena.",
+   "come": "Pequeños moluscos y crustáceos; las crías limpian parásitos a otros peces.",
+   "estado": "si",
+   "mesa": "Pesca comercial menor y deportiva.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Ornate_wrasse",
+    "https://redpromar.org/species/100313",
+    "https://es.wikipedia.org/wiki/Thalassoma_pavo",
+    "https://it.wikipedia.org/wiki/Thalassoma_pavo"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 493,
+   "sabor": "Poco interés gastronómico: sirve sobre todo para sopa de pescado."
+  },
+  "3": {
+   "donde": "Zonas rocosas someras; las crías, en charcos de marea.",
+   "hace": "El macho protege los huevos en un nido.",
+   "come": "Algas y pequeños invertebrados.",
+   "estado": "nodato",
+   "nota": "Antes se citaba como Abudefduf luridus.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Canary_damsel",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=889885",
+    "https://redpromar.org/species/100273"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 401
+  },
+  "4": {
+   "donde": "Arrecifes rocosos y fondos de arena con algas.",
+   "hace": "Va cerca del fondo o en bancos a media agua. Cría en pareja; el macho guarda y airea los huevos.",
+   "come": "Pequeños invertebrados del fondo y del plancton.",
+   "estado": "si",
+   "mesa": "En Madeira es apreciada y se pesca a pequeña escala.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Chromis_limbata",
+    "https://redpromar.org/species/100025",
+    "https://pt.wikipedia.org/wiki/Chromis_limbata"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 388
+  },
+  "5": {
+   "donde": "Desde la superficie hasta unos 70 m; es común.",
+   "hace": "Vive en bancos muy juntos que se mueven a la vez. Nace macho y después pasa a hembra.",
+   "come": "Sobre todo praderas marinas y algas.",
+   "estado": "riesgo",
+   "mesa": "Puede provocar alucinaciones a quien la come. En Canarias es de los pescados más consumidos. Talla mínima para pescarla: 24 cm (norma canaria de 1986).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Salema_porgy",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100073",
+    "https://es.wikipedia.org/wiki/Sarpa_salpa",
+    "https://it.wikipedia.org/wiki/Sarpa_salpa",
+    "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Canarias"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Comerla puede provocar alucinaciones."
+   },
+   "avistamientos": 441,
+   "sabor": "De regular a mala: comer algas le da un sabor raro, que se evita en parte sangrándola recién pescada."
+  },
+  "6": {
+   "donde": "Fondos rocosos con arena, sobre todo en la rompiente.",
+   "hace": "Gregario y activo de día.",
+   "come": "Algas, erizos, gusanos, caracoles y pequeños crustáceos.",
+   "estado": "si",
+   "mesa": "Pesca comercial; también se cultiva. Talla mínima para pescarla: 22 cm (norma canaria de 1986, que lo cita como Diplodus sargus).",
+   "nota": "Antes se citaba como Diplodus sargus.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Diplodus_sargus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=998228",
+    "https://redpromar.org/species/100288",
+    "https://it.wikipedia.org/wiki/Diplodus_sargus",
+    "https://de.wikipedia.org/wiki/Gei%C3%9Fbrasse"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 390,
+   "sabor": "Carne muy apreciada (dato del sargo común, especie muy próxima)."
+  },
+  "7": {
+   "donde": "Fondos rocosos; también sobre arena.",
+   "hace": "Nace hembra y puede pasar a macho.",
+   "come": "Pequeños invertebrados y algas.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Diplodus_cervinus",
+    "https://redpromar.org/species/100250",
+    "https://it.wikipedia.org/wiki/Diplodus_cervinus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 448,
+   "sabor": "Menos apreciado que otros sargos, en parte por el olor fuerte y desagradable que a veces desprende."
+  },
+  "8": {
+   "donde": "Cerca de la costa, hasta unos 50 m, en roca y arena; también en cuevas.",
+   "come": "Pequeños invertebrados del fondo.",
+   "estado": "si",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Pomadasys_incisus",
+    "https://redpromar.org/species/100207",
+    "https://ca.wikipedia.org/wiki/Roncador",
+    "https://it.wikipedia.org/wiki/Pomadasys_incisus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 353,
+   "mesa": "Se pesca con anzuelo y redes; tiene poco interés comercial.",
+   "hace": "Forma bancos densos y cría en verano."
+  },
+  "9": {
+   "donde": "Fondos de arena y de roca.",
+   "come": "Crustáceos y moluscos.",
+   "estado": "si",
+   "mesa": "Se pesca con red y anzuelo.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/African_striped_grunt",
+    "https://redpromar.org/species/100157",
+    "https://ca.wikipedia.org/wiki/Xerla_ratllada",
+    "https://it.wikipedia.org/wiki/Parapristipoma_octolineatum"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 313,
+   "hace": "Gregario: vive en bancos."
+  },
+  "10": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100340",
+    "https://ca.wikipedia.org/wiki/Serr%C3%A0_mascle"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 389,
+   "donde": "Fondos rocosos y de coralígeno, hasta 90–150 m.",
+   "hace": "Solitaria y bastante territorial. Hermafrodita; en Canarias cría sobre todo entre mayo y junio."
+  },
+  "11": {
+   "donde": "Entre rocas y corales, de 15 a 200 m.",
+   "hace": "De día se esconde en cuevas y de noche sale a comer. Casi todos son hembras.",
+   "come": "Plancton, pequeños crustáceos y peces menores.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Anthias_anthias",
+    "https://redpromar.org/species/100337",
+    "https://ca.wikipedia.org/wiki/Somera_vermella",
+    "https://it.wikipedia.org/wiki/Anthias_anthias"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 101,
+   "mesa": "Es comestible, pero no se pesca de forma comercial.",
+   "sabor": "Tiene poco valor, por las espinas."
+  },
+  "12": {
+   "estado": "no",
+   "mesa": "Es un pez globo: su familia lleva tetrodotoxina, un veneno que puede ser mortal.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Canthigaster_capistrata",
+    "https://en.wikipedia.org/wiki/Tetraodontidae",
+    "https://redpromar.org/species/100307",
+    "https://es.wikipedia.org/wiki/Canthigaster_capistrata"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Tóxico: su familia produce tetrodotoxina, un veneno que puede ser mortal."
+   },
+   "avistamientos": 389,
+   "donde": "Arrecifes de aguas tropicales.",
+   "hace": "Los machos defienden un territorio con varias hembras."
+  },
+  "13": {
+   "donde": "Hasta unos 100 m, cerca del fondo.",
+   "estado": "no",
+   "mesa": "Es un pez globo: su familia lleva tetrodotoxina, un veneno que puede ser mortal.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Guinean_puffer",
+    "https://en.wikipedia.org/wiki/Tetraodontidae",
+    "https://redpromar.org/species/100114",
+    "https://es.wikipedia.org/wiki/Sphoeroides_marmoratus"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Es un pez globo: no se debe comer."
+   },
+   "avistamientos": 336
+  },
+  "14": {
+   "donde": "Arrecifes de coral y roca, casi siempre a menos de 25 m.",
+   "hace": "Las crías viven entre algas flotantes.",
+   "come": "Invertebrados de concha dura.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias (figura como Chilomycterus atringa).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Chilomycterus_reticulatus",
+    "https://en.wikipedia.org/wiki/Porcupinefish",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100206"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Es un pez erizo: algunas especies de su familia llevan tetrodotoxina. No lo toques ni lo comas."
+   },
+   "avistamientos": 311
+  },
+  "15": {
+   "donde": "Aguas costeras someras.",
+   "hace": "A menudo acompaña a otros cazadores para acercarse a sus presas.",
+   "come": "Sobre todo peces pequeños.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_trumpetfish",
+    "https://redpromar.org/species/100357",
+    "https://es.wikipedia.org/wiki/Aulostomus_strigosus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 473
+  },
+  "16": {
+   "donde": "Arrecifes, praderas de algas, pecios y también mar abierto.",
+   "hace": "Solitario, diurno y tímido con los buceadores.",
+   "come": "Algas, pequeños crustáceos, gorgonias, anémonas y otros animales fijos.",
+   "estado": "no",
+   "mesa": "Contiene palitoxina, un veneno muy potente: no se debe comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aluterus_scriptus",
+    "https://redpromar.org/species/100158",
+    "https://ca.wikipedia.org/wiki/Aluterus_scriptus"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Contiene palitoxina, un veneno muy potente."
+   },
+   "avistamientos": 265
+  },
+  "17": {
+   "hace": "En la época de cría, el macho es muy territorial.",
+   "come": "Invertebrados del fondo: camarones, cangrejos, moluscos, erizos y estrellas.",
+   "estado": "riesgo",
+   "mesa": "Excelente pescado pese a su piel dura, pero se ha relacionado con casos aislados de ciguatera. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Grey_triggerfish",
+    "https://redpromar.org/species/100079",
+    "https://it.wikipedia.org/wiki/Balistes_capriscus",
+    "https://ca.wikipedia.org/wiki/Surer"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Se han relacionado con él casos aislados de ciguatera al comerlo."
+   },
+   "avistamientos": 291,
+   "donde": "Fondos duros, de rocas a arrecifes, también artificiales.",
+   "sabor": "Carne excelente y sin espinas."
+  },
+  "18": {
+   "donde": "Arrecifes rocosos de 20 a 200 m.",
+   "estado": "amenazada",
+   "mesa": "Pesca comercial menor. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Barred_hogfish",
+    "https://redpromar.org/species/100046",
+    "https://it.wikipedia.org/wiki/Bodianus_scrofa"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 211,
+   "hace": "Los jóvenes van sobre todo solos; a veces forman grupos pequeños con un macho adulto.",
+   "come": "Invertebrados, sobre todo erizos y caracoles."
+  },
+  "19": {
+   "donde": "Fondos rocosos de 1 a 200 m; las crías, en charcos.",
+   "hace": "Puede vivir 30 o 40 años. Endémico de la Macaronesia.",
+   "come": "Cazador activo: crustáceos, cefalópodos y peces.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 7 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca. La UICN la considera vulnerable (según Wikipedia). Talla mínima para pescarla: 35 cm (norma canaria de 1986).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Mycteroperca_fusca",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100040"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Riesgo al comerlo: puede acumular ciguatera, una toxina que el cocinado no elimina."
+   },
+   "avistamientos": 887
+  },
+  "20": {
+   "donde": "Aguas costeras; las crías, más cerca de la orilla, incluso en charcos.",
+   "hace": "El adulto es solitario y territorial. Todos nacen hembras y algunos pasan a machos.",
+   "come": "Al crecer come cada vez más peces, sobre todo de arrecife.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 8 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca. La UICN la considera vulnerable (según Wikipedia). Talla mínima para pescarla: 45 cm (norma canaria de 1986).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Epinephelus_marginatus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100281",
+    "https://it.wikipedia.org/wiki/Epinephelus_marginatus",
+    "https://ca.wikipedia.org/wiki/Anf%C3%B3s",
+    "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Canarias"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Riesgo al comerlo: puede acumular ciguatera, una toxina que el cocinado no elimina."
+   },
+   "avistamientos": 877,
+   "sabor": "Carne firme y sabrosa, muy apreciada. En Canarias es habitual en el caldo de pescado."
+  },
+  "21": {
+   "donde": "Fondos de roca o de roca y arena, de 2 a 200 m.",
+   "come": "Moluscos y pequeños crustáceos.",
+   "estado": "si",
+   "sabor": "Carne blanca y compacta.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Pagrus_auriga",
+    "https://redpromar.org/species/100261",
+    "https://it.wikipedia.org/wiki/Pagrus_auriga"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 200,
+   "hace": "Nace hembra y puede pasar a macho."
+  },
+  "22": {
+   "donde": "Roca y fondos blandos; suele estar a más de 10 m. Las crías, en praderas.",
+   "hace": "Casi todos nacen hembras y después pasan a machos.",
+   "come": "Come en el fondo o cerca de él.",
+   "estado": "riesgo",
+   "mesa": "En Canarias es de los pescados más consumidos. Se han descrito casos de ciguatera. Se cría en piscifactorías para consumo. Talla mínima para pescarla: 33 cm (norma canaria de 1986).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Red_porgy",
+    "https://es.wikipedia.org/wiki/Pagrus_pagrus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100110",
+    "https://fr.wikipedia.org/wiki/Pagrus_pagrus",
+    "https://it.wikipedia.org/wiki/Pagrus_pagrus",
+    "https://ca.wikipedia.org/wiki/Pagre",
+    "https://es.wikipedia.org/wiki/Gastronom%C3%ADa_de_Canarias"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Se han descrito intoxicaciones por ciguatera al comerlo."
+   },
+   "avistamientos": 241,
+   "sabor": "Carne rosada, muy apreciada; se cocina como la dorada."
+  },
+  "23": {
+   "donde": "Praderas y fondos de roca y arena.",
+   "hace": "A menudo forma grandes bancos. Nace hembra y de mayor pasa a macho; al criar, el macho excava con la cola un nido en la arena.",
+   "come": "Algas e invertebrados, sobre todo crustáceos.",
+   "estado": "si",
+   "mesa": "Pescado muy valorado; se vende fresco, congelado o en salazón. Talla mínima para pescarla: 19 cm (norma canaria de 1986).",
+   "sabor": "Su carne está muy apreciada.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Black_seabream",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100345",
+    "https://es.wikipedia.org/wiki/Spondyliosoma_cantharus",
+    "https://it.wikipedia.org/wiki/Spondyliosoma_cantharus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 194
+  },
+  "24": {
+   "donde": "Fondos de arena, fango y praderas, hasta unos 150 m.",
+   "hace": "Gregaria; a veces forma bancos grandes. Nace macho y más tarde suele pasar a hembra.",
+   "come": "Moluscos, gusanos, cangrejos, erizos y peces pequeños.",
+   "estado": "si",
+   "mesa": "Se pesca para consumo, aunque su tamaño pequeño la hace secundaria.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sand_steenbras",
+    "https://redpromar.org/species/100063",
+    "https://it.wikipedia.org/wiki/Lithognathus_mormyrus",
+    "https://ca.wikipedia.org/wiki/Mabre"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 271,
+   "sabor": "Carne excelente; se vende fresca o secada al sol."
+  },
+  "25": {
+   "donde": "Arena, fango, roca y grava; casi siempre hasta 100 m.",
+   "hace": "Las crías viven más cerca de la costa.",
+   "come": "Crustáceos, moluscos, gusanos y peces.",
+   "estado": "riesgo",
+   "mesa": "Se han descrito casos de ciguatera por comerlo. Talla mínima para pescarla: 22 cm (norma canaria de 1986).",
+   "sabor": "Pescado apreciado en la mesa.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_pandora",
+    "https://es.wikipedia.org/wiki/Pagellus_erythrinus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100103"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Se han descrito intoxicaciones por ciguatera al comerlo."
+   },
+   "avistamientos": 191
+  },
+  "26": {
+   "donde": "Hasta unos 100 m, a veces más abajo.",
+   "hace": "Forma bancos que suben a la superficie de noche.",
+   "come": "Algas, crustáceos y plancton.",
+   "estado": "si",
+   "mesa": "Muy pescada.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Boops_boops",
+    "https://redpromar.org/species/100092",
+    "https://ca.wikipedia.org/wiki/Boga_(peix)",
+    "https://it.wikipedia.org/wiki/Boops_boops"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 447,
+   "sabor": "Poco apreciada porque tiene muchas espinas."
+  },
+  "27": {
+   "hace": "Forma bancos y hace migraciones estacionales.",
+   "come": "Pequeños crustáceos y larvas de peces.",
+   "estado": "restringida",
+   "mesa": "En Canarias está prohibido capturarlo para vender; solo se permite como carnada.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sand_smelt",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://redpromar.org/species/100149",
+    "https://ca.wikipedia.org/wiki/Joell_atl%C3%A0ntic",
+    "https://fr.wikipedia.org/wiki/Atherina_presbyter",
+    "https://de.wikipedia.org/wiki/%C3%84hrenfisch"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 193,
+   "donde": "Aguas costeras, puertos y estuarios."
+  },
+  "28": {
+   "donde": "Desde unos 5 m hasta aguas profundas.",
+   "hace": "Solo o en grupos pequeños; las crías van juntas. Busca comida en el fondo con sus barbillas.",
+   "estado": "si",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mullus_surmuletus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100012",
+    "https://fr.wikipedia.org/wiki/Mullus_surmuletus",
+    "https://it.wikipedia.org/wiki/Mullus_surmuletus",
+    "https://ca.wikipedia.org/wiki/Moll_de_roca",
+    "https://en.wikipedia.org/wiki/Striped_red_mullet"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 315,
+   "come": "Pequeños invertebrados del fondo, sobre todo gusanos y crustáceos.",
+   "mesa": "Especie apreciada en la pesca. Talla mínima para pescarla: 15 cm (norma canaria de 1986).",
+   "sabor": "Excelente: carne delicada y muy apreciada."
+  },
+  "29": {
+   "donde": "Fondos de arena y grava, hasta 200 m.",
+   "hace": "Cambia de color según el fondo. En la cría, el macho corteja a las hembras de su territorio.",
+   "come": "Pequeños invertebrados y peces.",
+   "estado": "si",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Bothus_podas",
+    "https://redpromar.org/species/100231",
+    "https://it.wikipedia.org/wiki/Bothus_podas",
+    "https://en.wikipedia.org/wiki/Bothus_podas"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 331,
+   "mesa": "Se suele comer frito o en sopa.",
+   "sabor": "Carne buena, aunque con espinas."
+  },
+  "30": {
+   "donde": "Zonas de arrecife someras; prefiere apoyarse sobre superficies duras.",
+   "estado": "si",
+   "mesa": "Es comestible, aunque no se suele consumir.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Diamond_lizardfish",
+    "https://redpromar.org/species/100350",
+    "https://pt.wikipedia.org/wiki/Synodus_synodus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 351,
+   "come": "Depredador voraz de peces y crustáceos.",
+   "sabor": "Se ha documentado que sabe relativamente bien."
+  },
+  "31": {
+   "donde": "Arrecifes rocosos y artificiales, de 2 a 20 m.",
+   "hace": "Nocturno: de día se refugia en cuevas, solo o en grupo. El macho incuba los huevos en la boca.",
+   "come": "Peces pequeños, invertebrados y plancton.",
+   "estado": "si",
+   "mesa": "En algunos lugares se consume.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Apogon_imberbis",
+    "https://redpromar.org/species/100021",
+    "https://es.wikipedia.org/wiki/Apogon_imberbis",
+    "https://it.wikipedia.org/wiki/Apogon_imberbis"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 326,
+   "sabor": "Carne sabrosa, parecida a la del salmonete."
+  },
+  "32": {
+   "estado": "riesgo",
+   "nota": "Antes se citaba como Heteropriacanthus cruentatus.",
+   "fuentes": [
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1562041",
+    "https://redpromar.org/species/100052",
+    "https://it.wikipedia.org/wiki/Heteropriacanthus_cruentatus"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Con su nombre anterior hay descritas intoxicaciones por ciguatera al comerla."
+   },
+   "avistamientos": 420,
+   "mesa": "Hay descritas intoxicaciones por ciguatera. Se pesca de forma ocasional, para consumo local.",
+   "donde": "Arrecifes, fondos rocosos y pedregales.",
+   "hace": "Nocturna: de día se esconde en grietas, casi siempre sola; de noche se junta en grupos.",
+   "come": "Peces pequeños, pulpos, gusanos y crustáceos."
+  },
+  "33": {
+   "donde": "Grietas del fondo rocoso.",
+   "hace": "Se esconde y acecha a sus presas.",
+   "come": "Sobre todo crustáceos del fondo; también algas, caracoles, gusanos y peces.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Madeira_rockfish",
+    "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "https://redpromar.org/species/100016",
+    "https://it.wikipedia.org/wiki/Scorpaena_maderensis"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Espinas venenosas. No apoyes las manos en la roca sin mirar."
+   },
+   "avistamientos": 645,
+   "mesa": "La busca la pesca artesanal.",
+   "sabor": "Carne buena, como la de otros rascacios; se usa en sopas de pescado."
+  },
+  "34": {
+   "donde": "De día se refugia en huecos y cuevas.",
+   "hace": "Sedentario y solitario; de día se mete en huecos y cuevas.",
+   "come": "Peces, crustáceos y moluscos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Scorpaena_scrofa",
+    "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "https://redpromar.org/species/100174",
+    "https://es.wikipedia.org/wiki/Scorpaena_scrofa",
+    "https://it.wikipedia.org/wiki/Scorpaena_scrofa"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Es venenoso: sus espinas pican. No lo toques."
+   },
+   "avistamientos": 33,
+   "sabor": "Muy apreciado y de alta calidad; se usa en calderos y sopas."
+  },
+  "35": {
+   "hace": "De día se entierra en arena fina, con solo los ojos y la punta de la aleta fuera, y acecha.",
+   "come": "Peces pequeños y crustáceos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Greater_weever",
+    "https://es.wikipedia.org/wiki/Trachinidae",
+    "https://redpromar.org/species/100102",
+    "https://fr.wikipedia.org/wiki/Trachinus_draco",
+    "https://it.wikipedia.org/wiki/Trachinus_draco"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "De los peces más venenosos: espinas de la primera aleta dorsal y de las agallas. Cuidado al apoyarte en la arena."
+   },
+   "avistamientos": 182,
+   "donde": "Casi siempre en aguas poco profundas, enterrado en arena o fondos blandos.",
+   "mesa": "En Francia se vende y se considera un manjar.",
+   "sabor": "Carne blanca de sabor delicado, muy apreciada."
+  },
+  "36": {
+   "donde": "Fondos rocosos, en grietas y cuevas pequeñas, de 0 a 250 m (sobre todo en los primeros 50). Propia de la Macaronesia.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Muraena_augusti",
+    "https://es.wikipedia.org/wiki/Muraena_augusti",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/100282",
+    "https://de.wikipedia.org/wiki/Muraena_augusti",
+    "https://pt.wikipedia.org/wiki/Muraena_augusti"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede morder si se la molesta, como cualquier morena."
+   },
+   "avistamientos": 622,
+   "hace": "Territorial y nocturna.",
+   "come": "Cefalópodos y peces."
+  },
+  "37": {
+   "donde": "Fondos rocosos, en grietas.",
+   "hace": "Solitaria y territorial; pasa el día escondida y es más activa de noche.",
+   "come": "Peces, cangrejos y cefalópodos; también animales muertos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Mediterranean_moray",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/100175",
+    "https://es.wikipedia.org/wiki/Muraena_helena",
+    "https://it.wikipedia.org/wiki/Muraena_helena"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Su mordedura puede ser peligrosa. No metas la mano en grietas."
+   },
+   "avistamientos": 103,
+   "mesa": "En el Mediterráneo se come asada, hervida o al horno.",
+   "sabor": "Carne buena, pero con muchas espinas."
+  },
+  "38": {
+   "donde": "Los mismos fondos que la morena pintada, pero es mucho menos frecuente.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Gymnothorax_unicolor",
+    "https://en.wikipedia.org/wiki/Brown_moray_eel",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/100255"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede morder si se la molesta, como cualquier morena."
+   },
+   "avistamientos": 364
+  },
+  "39": {
+   "donde": "Fondos rocosos con muchas grietas.",
+   "hace": "Como otras morenas, caza de noche.",
+   "come": "Peces, cefalópodos y crustáceos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Fangtooth_moray",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/100265",
+    "https://de.wikipedia.org/wiki/Tigermur%C3%A4ne"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede morder si se la molesta, como cualquier morena."
+   },
+   "avistamientos": 294
+  },
+  "40": {
+   "donde": "Entre rocas y huecos, desde la orilla hasta aguas muy profundas.",
+   "hace": "A veces comparte agujero con morenas.",
+   "come": "Cazador nocturno: peces, cefalópodos y crustáceos; también carroña.",
+   "estado": "riesgo",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/European_conger",
+    "https://es.wikipedia.org/wiki/Conger_conger",
+    "https://redpromar.org/species/104237",
+    "https://fr.wikipedia.org/wiki/Congre_commun"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede ser agresivo y los ejemplares grandes son un peligro para los buceadores."
+   },
+   "avistamientos": 51,
+   "mesa": "Se vende seco, fresco o congelado. En las Islas Vírgenes se han dado casos de ciguatera con este pez.",
+   "sabor": "Carne firme y algo grasa, apreciada en algunas zonas."
+  },
+  "41": {
+   "donde": "Arrecifes de 10 a 60 m, sobre todo a partir de 20.",
+   "hace": "Vive en colonias, sin desplazarse.",
+   "come": "Restos orgánicos y plancton.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Brown_garden_eel",
+    "https://redpromar.org/species/100198",
+    "https://ca.wikipedia.org/wiki/Anguila_jardinera"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 181
+  },
+  "42": {
+   "donde": "Arrecifes, casi siempre a menos de 20 m; en el Atlántico, algo más abajo.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Spotfin_frogfish",
+    "https://redpromar.org/species/100248",
+    "https://pt.wikipedia.org/wiki/Peixe-sapo-ocelado"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 102,
+   "come": "Atrae a sus presas con un señuelo que lleva en la cabeza."
+  },
+  "43": {
+   "donde": "Aguas someras de fondo fangoso, entre algas, rocas o praderas.",
+   "hace": "Caza al acecho.",
+   "come": "Presas vivas y en movimiento.",
+   "estado": "protegida",
+   "mesa": "Su captura está totalmente prohibida en Canarias.",
+   "nota": "Antes figuraba aquí como Hippocampus algiricus.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Short-snouted_seahorse",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://redpromar.org/species/100318",
+    "https://es.wikipedia.org/wiki/Hippocampus_hippocampus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 605
+  },
+  "44": {
+   "donde": "Rocas, cascajo y arena, también en arrecifes someros.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Island_cowfish",
+    "https://es.wikipedia.org/wiki/Acanthostracion_notacanthus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   }
+  },
+  "45": {
+   "donde": "Aguas cálidas del Atlántico oriental y el Mediterráneo.",
+   "hace": "Persigue activamente a sus presas, sola o en grupo.",
+   "come": "Peces.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sphyraena_viridensis",
+    "https://redpromar.org/species/100085",
+    "https://fr.wikipedia.org/wiki/Sphyraena",
+    "https://en.wikipedia.org/wiki/Barracuda",
+    "https://it.wikipedia.org/wiki/Sphyraena_viridensis"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Las barracudas pueden a veces herir a las personas, y algunas acumulan ciguatera si se comen."
+   },
+   "avistamientos": 571,
+   "mesa": "Se pesca en poca cantidad, sobre todo como captura accidental."
+  },
+  "46": {
+   "donde": "Mares templados y cálidos; a menudo sobre pecios.",
+   "hace": "Solo o en bancos pequeños y medianos, cerca de arrecifes y cortados.",
+   "come": "Peces, cefalópodos y crustáceos; las crías, plancton.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 10 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Greater_amberjack",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100051",
+    "https://it.wikipedia.org/wiki/Seriola_dumerili"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Riesgo al comerlo: puede acumular ciguatera, una toxina que el cocinado no elimina."
+   },
+   "avistamientos": 100,
+   "sabor": "Carne excelente y muy apreciada."
+  },
+  "47": {
+   "estado": "si",
+   "sabor": "Carne buena, aunque algo seca.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/White_trevally",
+    "https://redpromar.org/species/100039",
+    "https://dx.doi.org/10.14284/469"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 514,
+   "donde": "En el censo submarino de Canarias se ha anotado entre 3 y 33 m."
+  },
+  "48": {
+   "donde": "A veces entra en lagunas y estuarios.",
+   "hace": "Sociable: forma bancos.",
+   "come": "Pequeños crustáceos, moluscos y peces.",
+   "estado": "si",
+   "mesa": "Pesca comercial menor y acuicultura.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Trachinotus_ovatus",
+    "https://redpromar.org/species/100105",
+    "https://it.wikipedia.org/wiki/Trachinotus_ovatus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 198,
+   "sabor": "Carne excelente."
+  },
+  "49": {
+   "donde": "Fondos rocosos y desembocaduras.",
+   "come": "Plancton y restos orgánicos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Acanthurus_monroviae",
+    "https://en.wikipedia.org/wiki/Acanthuridae",
+    "https://redpromar.org/species/100108",
+    "https://pt.wikipedia.org/wiki/Cirurgi%C3%A3o-africano",
+    "https://es.wikipedia.org/wiki/Acanthurus_monroviae"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Como los demás peces cirujano, tiene una espina afilada junto a la cola: no lo agarres."
+   },
+   "avistamientos": 21,
+   "mesa": "Se consume en países africanos y de la Macaronesia, y es común en sus pescaderías."
+  },
+  "50": {
+   "donde": "Mar abierto, junto a tiburones, rayas y tortugas; las crías, con medusas y algas flotantes.",
+   "hace": "Sigue a animales grandes y barcos.",
+   "come": "Parásitos y restos de comida de su acompañante.",
+   "estado": "si",
+   "mesa": "Es comestible, aunque rara vez llega al mercado.",
+   "sabor": "Se dice que tiene buen sabor.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pilot_fish",
+    "https://redpromar.org/species/100778",
+    "https://ca.wikipedia.org/wiki/P%C3%A0mpol_vair%C3%B3"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 48
+  },
+  "51": {
+   "estado": "si",
+   "nota": "Antes se citaba como Tylosurus acus.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Needlefish",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126380",
+    "https://redpromar.org/species/100790",
+    "https://fr.wikipedia.org/wiki/Tylosurus_acus",
+    "https://it.wikipedia.org/wiki/Tylosurus_acus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede causar heridas con su hocico largo y afilado."
+   },
+   "avistamientos": 60,
+   "come": "Peces pequeños.",
+   "sabor": "Carne buena, aunque sus huesos verdes le restan aprecio."
+  },
+  "52": {
+   "hace": "Caza en bancos formados por ejemplares de tamaño parecido.",
+   "estado": "si",
+   "mesa": "Muy apreciado y pescado en todo el mundo, crudo en sushi y sashimi.",
+   "sabor": "Muy valorado para sushi y sashimi.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna",
+    "https://redpromar.org/species/104424",
+    "https://fr.wikipedia.org/wiki/Thunnus_thynnus",
+    "https://es.wikipedia.org/wiki/Thunnus_thynnus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 2,
+   "donde": "Mar abierto, desde la superficie hasta unos 500 m o más.",
+   "come": "Persigue bancos de caballas y arenques."
+  },
+  "53": {
+   "donde": "Mares cálidos de todo el mundo.",
+   "hace": "Solitario o en grupos de dos o tres.",
+   "come": "Peces y calamares.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 35 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Wahoo",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100121",
+    "https://es.wikipedia.org/wiki/Acanthocybium_solandri"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Riesgo al comerlo: puede acumular ciguatera, una toxina que el cocinado no elimina."
+   },
+   "avistamientos": 29,
+   "sabor": "Carne blanca o gris, entre delicada y firme, muy apreciada; se ha comparado con la caballa."
+  },
+  "54": {
+   "donde": "En superficie, mar adentro; las crías, entre algas flotantes.",
+   "hace": "Vive como mucho unos cinco años.",
+   "estado": "riesgo",
+   "mesa": "Muy consumido, pero se han descrito casos de ciguatera.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Mahi-mahi",
+    "https://redpromar.org/species/100237",
+    "https://fr.wikipedia.org/wiki/Coryphaena_hippurus",
+    "https://it.wikipedia.org/wiki/Coryphaena_hippurus",
+    "https://ca.wikipedia.org/wiki/Llampuga"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Es un transmisor conocido de ciguatera al comerlo."
+   },
+   "avistamientos": 9,
+   "come": "Peces voladores, calamares y otros peces; también crustáceos y plancton.",
+   "sabor": "Muy buen sabor, hervido, a la plancha o a la brasa; carne algo blanda."
+  },
+  "55": {
+   "hace": "Se le suele ver solo.",
+   "estado": "amenazada",
+   "mesa": "En la Unión Europea está prohibido vender peces luna. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Ocean_sunfish",
+    "https://redpromar.org/species/100289",
+    "https://fr.wikipedia.org/wiki/M%C3%B4le_(poisson)",
+    "https://es.wikipedia.org/wiki/Mola_mola"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Algunas fuentes le atribuyen tetrodotoxina en las vísceras y otras lo discuten. No se debe comer."
+   },
+   "avistamientos": 4,
+   "donde": "Desde la superficie hasta aguas profundas.",
+   "come": "Sobre todo medusas."
+  },
+  "56": {
+   "hace": "Usa su pico para aturdir a las presas, casi siempre cerca de la superficie.",
+   "come": "Animales marinos muy variados.",
+   "estado": "amenazada",
+   "mesa": "Pesca deportiva y comercial. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_blue_marlin",
+    "https://redpromar.org/species/104339",
+    "https://fr.wikipedia.org/wiki/Makaire_bleu"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 3,
+   "donde": "Océanos tropicales y templados, sobre todo entre la superficie y 40 m."
+  },
+  "57": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Stingray",
+    "https://en.wikipedia.org/wiki/Whiptail_stingray",
+    "https://redpromar.org/species/100026",
+    "https://dx.doi.org/10.14284/469"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Las rayas con aguijón en la cola pueden clavarlo e inyectar veneno. No la acorrales ni la pises."
+   },
+   "avistamientos": 894,
+   "donde": "En el censo submarino de Canarias se ha anotado entre 14 y 33 m."
+  },
+  "58": {
+   "donde": "Fondos de arena o fango, a partir de unos 15 m en el Atlántico oriental.",
+   "come": "Sobre todo crustáceos del fondo; también gusanos y peces pequeños.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera vulnerable (según Wikipedia).",
+   "nota": "Antes figuraba aquí como Bathytoshia centroura, nombre que hoy se reserva para las rayas del otro lado del Atlántico.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Broad_stingray",
+    "https://en.wikipedia.org/wiki/Stingray",
+    "https://en.wikipedia.org/wiki/Whiptail_stingray",
+    "https://redpromar.org/species/100038",
+    "https://de.wikipedia.org/wiki/Bathytoshia_lata",
+    "https://es.wikipedia.org/wiki/Bathytoshia_lata"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Las rayas con aguijón en la cola pueden clavarlo e inyectar veneno. No la acorrales ni la pises."
+   },
+   "avistamientos": 310,
+   "hace": "De día suele estar enterrada; de noche caza."
+  },
+  "59": {
+   "donde": "Fondos del Atlántico, de Portugal a Angola, incluida Canarias.",
+   "hace": "Solitaria y de hábitos diurnos.",
+   "come": "Peces, calamares, crustáceos y moluscos.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Gymnura_altavela",
+    "https://en.wikipedia.org/wiki/Spiny_butterfly_ray",
+    "https://redpromar.org/species/100201"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Tiene una espina en la base de la cola."
+   },
+   "avistamientos": 758
+  },
+  "60": {
+   "donde": "Enterrado en arena o sedimento.",
+   "hace": "Caza de noche al acecho; a veces nada sobre el fondo.",
+   "come": "Peces del fondo, rayas e invertebrados.",
+   "estado": "protegida",
+   "mesa": "En peligro de extinción en Canarias. Prohibido capturarlo; si cae por accidente se devuelve al mar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Squatina_squatina",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/elasmobranquios.html",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100117"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Normalmente no es peligroso, pero muerde rápido si se le molesta."
+   },
+   "avistamientos": 1583
+  },
+  "61": {
+   "donde": "Aguas someras.",
+   "hace": "A veces va en grupos.",
+   "come": "Come en el fondo y a media agua.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bull_ray",
+    "https://en.wikipedia.org/wiki/Stingray",
+    "https://redpromar.org/species/100794",
+    "https://es.wikipedia.org/wiki/Aetomylaeus_bovinus"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Las rayas con aguijón en la cola pueden clavarlo e inyectar veneno. No la acorrales ni la pises."
+   },
+   "avistamientos": 206
+  },
+  "62": {
+   "donde": "Casi siempre a menos de 50 m; en Gran Canaria se ha visto en fondos rocosos y mixtos.",
+   "come": "Los grandes comen más peces.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_eagle_ray",
+    "https://redpromar.org/species/100346",
+    "https://es.wikipedia.org/wiki/Myliobatis_aquila"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Tiene en la cola una espina con tejido que inyecta veneno."
+   },
+   "avistamientos": 429
+  },
+  "63": {
+   "donde": "Arrecifes, praderas y fondos de arena o fango.",
+   "hace": "Nocturna y solitaria; pasa el tiempo enterrada, asomando los ojos.",
+   "come": "Casi solo peces pequeños, a los que aturde.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Marbled_electric_ray",
+    "https://redpromar.org/species/100191"
+   ],
+   "peligro": {
+    "nivel": "electrica",
+    "texto": "Da descargas eléctricas fuertes. No la toques."
+   },
+   "avistamientos": 531
+  },
+  "64": {
+   "donde": "Fondos de arena, fango o grava, sobre todo entre 10 y 60 m.",
+   "come": "Cangrejos, camarones y peces pequeños.",
+   "estado": "si",
+   "mesa": "Se pesca comercialmente en algunos lugares.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Thornback_ray",
+    "https://redpromar.org/species/104912"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Tiene el dorso y la cola cubiertos de espinas."
+   },
+   "avistamientos": 1
+  },
+  "65": {
+   "donde": "Fondos de la plataforma continental hasta unos 100 m.",
+   "hace": "Nada despacio sobre el fondo o se entierra a medias.",
+   "come": "Crustáceos, otros invertebrados y peces.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Glaucostegus_cemiculus",
+    "https://en.wikipedia.org/wiki/Blackchin_guitarfish"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   }
+  },
+  "66": {
+   "donde": "Mares templados, hasta unos 800 m.",
+   "hace": "Se alimenta tanto a media agua como cerca del fondo.",
+   "come": "Sobre todo peces.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/School_shark",
+    "https://redpromar.org/species/104469",
+    "https://de.wikipedia.org/wiki/Hundshai"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 5
+  },
+  "67": {
+   "donde": "Fondos rocosos profundos; a veces en aguas someras.",
+   "hace": "Se sabe que vuelve a los mismos sitios.",
+   "come": "Peces del fondo, calamares, camarones y también rayas.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Smalltooth_sand_tiger",
+    "https://redpromar.org/species/104483",
+    "https://es.wikipedia.org/wiki/Odontaspis_ferox"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Pese a su aspecto, no se le conocen ataques a personas."
+   },
+   "avistamientos": 24
+  },
+  "68": {
+   "hace": "Migra en verano, a veces en grupos de cientos.",
+   "come": "Peces e invertebrados; los grandes, también tiburones y rayas.",
+   "estado": "restringida",
+   "mesa": "La flota española tiene prohibido capturar y desembarcar tiburones martillo. La UICN lo considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Smooth_hammerhead",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/elasmobranquios.html",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100091",
+    "https://fr.wikipedia.org/wiki/Requin-marteau_commun"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Es un tiburón grande y depredador: mantén la distancia."
+   },
+   "avistamientos": 98,
+   "donde": "Desde la superficie hasta unos 200 m."
+  },
+  "69": {
+   "donde": "Aguas profundas de mar abierto.",
+   "hace": "Migra largas distancias.",
+   "come": "Peces pequeños y calamares.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Blue_shark",
+    "https://redpromar.org/species/100004",
+    "https://ca.wikipedia.org/wiki/Taur%C3%B3_blau",
+    "https://it.wikipedia.org/wiki/Prionace_glauca"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Es un tiburón grande: mantén la distancia."
+   },
+   "avistamientos": 6,
+   "mesa": "La carne es comestible, pero poco buscada.",
+   "sabor": "De baja calidad según la Wikipedia en catalán."
+  },
+  "70": {
+   "donde": "Mar abierto y alrededor de islas oceánicas.",
+   "hace": "Come cerca de la superficie.",
+   "come": "Filtra plancton.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Chilean_devil_ray",
+    "https://redpromar.org/species/100792"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 38
+  },
+  "71": {
+   "donde": "Mares cálidos; recorre miles de kilómetros.",
+   "hace": "Nada despacio filtrando el agua.",
+   "come": "Plancton, huevos de peces y peces pequeños.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Whale_shark",
+    "https://redpromar.org/species/100269",
+    "https://es.wikipedia.org/wiki/Rhincodon_typus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 8
+  },
+  "72": {
+   "donde": "Fondos rocosos costeros, casi siempre a menos de 200 m.",
+   "hace": "Cambia de color para camuflarse. Vive uno o dos años.",
+   "come": "Cangrejos, bogavantes y moluscos; casi todo lo que atrapa.",
+   "estado": "si",
+   "mesa": "Se pesca a gran escala.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_octopus",
+    "https://en.wikipedia.org/wiki/Octopus",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100355"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Usa veneno para inmovilizar a sus presas: no lo manipules."
+   },
+   "avistamientos": 1094
+  },
+  "73": {
+   "donde": "Arena, cascajo y praderas, cerca de la costa.",
+   "hace": "Caza de noche; a veces se entierra.",
+   "come": "Pequeños animales.",
+   "estado": "nodato",
+   "nota": "Antes se citaba como Callistoctopus macropus.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pinnoctopus_macropus",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1805270",
+    "https://redpromar.org/species/100126",
+    "https://en.wikipedia.org/wiki/Octopus",
+    "https://it.wikipedia.org/wiki/Callistoctopus_macropus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Todos los pulpos tienen veneno para cazar: no lo manipules."
+   },
+   "avistamientos": 219
+  },
+  "74": {
+   "donde": "Fondos de arena y fango; en otoño e invierno baja a 100–200 m.",
+   "hace": "De día está enterrado y quieto; de noche caza.",
+   "come": "Carnívoro: crustáceos, peces pequeños y moluscos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_cuttlefish",
+    "https://redpromar.org/species/100308",
+    "https://en.wikipedia.org/wiki/Cuttlefish",
+    "https://it.wikipedia.org/wiki/Sepia_officinalis"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Produce veneno que suelta por el pico para matar a sus presas: no la manipules."
+   },
+   "avistamientos": 1050,
+   "mesa": "Muy apreciado en la cocina."
+  },
+  "75": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100703",
+    "https://fr.wikipedia.org/wiki/Sepiola_atlantica"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 12,
+   "hace": "Puede enterrarse en la arena dejando fuera solo los ojos.",
+   "come": "Camarones pequeños."
+  },
+  "76": {
+   "donde": "Desde la superficie hasta 500 m.",
+   "hace": "Migra según la estación, también en vertical.",
+   "estado": "si",
+   "mesa": "Muy pescado.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/European_squid",
+    "https://redpromar.org/species/100333",
+    "https://es.wikipedia.org/wiki/Teuthida"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Los calamares no son peligrosos, aunque algunas especies son muy agresivas."
+   },
+   "avistamientos": 84
+  },
+  "77": {
+   "donde": "Mar abierto, desde la superficie hasta más de 1.000 m.",
+   "hace": "Migra para alimentarse y para reproducirse.",
+   "estado": "si",
+   "mesa": "Algunas flotas lo pescan.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/European_flying_squid",
+    "https://redpromar.org/species/104052",
+    "https://es.wikipedia.org/wiki/Teuthida"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Los calamares no son peligrosos, aunque algunas especies son muy agresivas."
+   },
+   "avistamientos": 3
+  },
+  "78": {
+   "donde": "Mar abierto.",
+   "hace": "La hembra fabrica una concha muy fina para sus huevos.",
+   "come": "Sobre todo moluscos de mar abierto.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Argonauta_argo",
+    "https://redpromar.org/species/100409",
+    "https://en.wikipedia.org/wiki/Octopus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Todos los pulpos tienen veneno para cazar: no lo manipules."
+   },
+   "avistamientos": 11
+  },
+  "79": {
+   "donde": "Los adultos, en lagunas someras de mares cálidos.",
+   "hace": "Puede llegar a vivir 90 años.",
+   "come": "De adulta, sobre todo plantas marinas.",
+   "estado": "protegida",
+   "mesa": "Especie protegida: no se puede capturar, molestar ni comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Green_sea_turtle",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100320",
+    "https://it.wikipedia.org/wiki/Chelonia_mydas"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 223
+  },
+  "80": {
+   "donde": "Pasa casi toda la vida en el mar.",
+   "come": "Omnívora, sobre todo invertebrados del fondo.",
+   "estado": "protegida",
+   "mesa": "Especie protegida: no se puede capturar, molestar ni comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Loggerhead_sea_turtle",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100131",
+    "https://fr.wikipedia.org/wiki/Caretta_caretta"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 589,
+   "hace": "Hace una de las migraciones más largas que se conocen en animales marinos."
+  },
+  "81": {
+   "donde": "Lagunas someras y arrecifes; parte de su vida en mar abierto.",
+   "estado": "protegida",
+   "mesa": "Especie protegida: no se puede capturar, molestar ni comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Hawksbill_sea_turtle",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100229",
+    "https://fr.wikipedia.org/wiki/Tortue_imbriqu%C3%A9e"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 14,
+   "hace": "Migradora: también se la ve en lagunas, manglares y estuarios."
+  },
+  "82": {
+   "hace": "La mayor de las tortugas: no tiene caparazón óseo, sino piel correosa.",
+   "estado": "protegida",
+   "mesa": "Especie protegida: no se puede capturar, molestar ni comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Leatherback_sea_turtle",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/104505",
+    "https://fr.wikipedia.org/wiki/Tortue_luth"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 11,
+   "donde": "Mar abierto; bucea a grandes profundidades."
+  },
+  "83": {
+   "donde": "Caza calamares a unos 700 m.",
+   "hace": "Viaja en grupos familiares de 10 a 30.",
+   "come": "Calamares.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Short-finned_pilot_whale",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100058"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 2419
+  },
+  "84": {
+   "donde": "Mares templados y cálidos, en costa y mar abierto.",
+   "hace": "Vive en grupos que cambian según el sexo y la edad.",
+   "come": "Peces variados, anguilas, calamares y camarones.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_bottlenose_dolphin",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100182"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 481
+  },
+  "85": {
+   "donde": "Aguas tropicales y templadas cálidas del Atlántico.",
+   "hace": "Muy gregario: grupos de 5 a 15, a menudo mezclados con delfines mulares.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_spotted_dolphin",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://redpromar.org/species/100050",
+    "https://de.wikipedia.org/wiki/Z%C3%BCgeldelfin"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 469,
+   "come": "Peces y cefalópodos."
+  },
+  "86": {
+   "donde": "Todos los océanos; migra según la estación. Bucea hasta 2.250 m.",
+   "hace": "Las hembras y los jóvenes viven en grupo; los machos adultos, solos.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sperm_whale",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100165",
+    "https://fr.wikipedia.org/wiki/Grand_cachalot"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 51,
+   "come": "Sobre todo calamares; también peces."
+  },
+  "87": {
+   "come": "Se alimenta de peces pequeños, como las anchoas.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bryde%27s_whale",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2011-3582",
+    "https://redpromar.org/species/100743",
+    "https://fr.wikipedia.org/wiki/Rorqual_de_Bryde"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 155,
+   "donde": "Puede bucear hasta 300 m.",
+   "hace": "Algunas poblaciones migran según la estación."
+  },
+  "88": {
+   "hace": "Se le ve en grupos.",
+   "come": "Calamares y peces pequeños, que captura por succión.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Blainville%27s_beaked_whale",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://redpromar.org/species/100217",
+    "https://de.wikipedia.org/wiki/Blainville-Schnabelwal",
+    "https://es.wikipedia.org/wiki/Mesoplodon_densirostris"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 95,
+   "donde": "Gran buceador, capaz de inmersiones muy profundas."
+  },
+  "89": {
+   "donde": "De los polos a los trópicos; más frecuente en aguas templadas o frías.",
+   "hace": "Muy social: algunas poblaciones forman familias estables.",
+   "come": "Gran depredador: peces, tiburones, rayas, focas, delfines y ballenas.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Orca",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/104175",
+    "https://es.wikipedia.org/wiki/Orcinus_orca"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 9
+  },
+  "90": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sea_anemone",
+    "https://redpromar.org/species/100057",
+    "https://es.wikipedia.org/wiki/Telmatactis"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Es una anémona: sus tentáculos tienen células urticantes. Observa sin tocar."
+   },
+   "avistamientos": 594,
+   "donde": "Las anémonas de su género viven entre 0 y 60 m.",
+   "hace": "Algunas de su género conviven con crustáceos que se refugian en sus tentáculos."
+  },
+  "91": {
+   "donde": "Atlántico oriental y Mediterráneo, en charcas bien iluminadas.",
+   "hace": "Vive con algas que necesitan luz.",
+   "estado": "si",
+   "mesa": "En el golfo de Cádiz y en Cerdeña se comen cocinadas (las «ortiguillas»); crudas son urticantes.",
+   "nota": "Antes se citaba como Anemonia sulcata.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Snakelocks_anemone",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=100808",
+    "https://redpromar.org/species/100309",
+    "https://de.wikipedia.org/wiki/Wachsrose",
+    "https://es.wikipedia.org/wiki/Anemonia_viridis"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus tentáculos son venenosos y urticantes. No la toques."
+   },
+   "avistamientos": 119,
+   "come": "Captura presas con los tentáculos."
+  },
+  "92": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sea_anemone",
+    "https://redpromar.org/species/100291",
+    "https://es.wikipedia.org/wiki/Anemonia"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Es una anémona: sus tentáculos tienen células urticantes. Observa sin tocar."
+   },
+   "avistamientos": 146,
+   "hace": "Las de su género viven con algas que les aportan alimento."
+  },
+  "93": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sea_anemone",
+    "https://redpromar.org/species/100193",
+    "https://it.wikipedia.org/wiki/Actinia"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Es una anémona: sus tentáculos tienen células urticantes. Observa sin tocar."
+   },
+   "avistamientos": 30,
+   "donde": "Las de su género viven fijas a las rocas de la zona de mareas y en charcos."
+  },
+  "94": {
+   "donde": "Costas rocosas, con corriente o en calma.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aulactinia_verrucosa",
+    "https://en.wikipedia.org/wiki/Sea_anemone",
+    "https://redpromar.org/species/100415",
+    "https://it.wikipedia.org/wiki/Bunodactis_verrucosa"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Es una anémona: sus tentáculos tienen células urticantes. Observa sin tocar."
+   },
+   "avistamientos": 3
+  },
+  "95": {
+   "donde": "Fija al fondo.",
+   "come": "Captura presas con sus células urticantes.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aiptasia_mutabilis",
+    "https://it.wikipedia.org/wiki/Aiptasia_mutabilis"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus tentáculos tienen células urticantes."
+   }
+  },
+  "96": {
+   "donde": "Casi siempre sumergida, hasta unos 50 m.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Actinothoe_sphyrodeta"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Puede lanzar hilos urticantes."
+   }
+  },
+  "97": {
+   "hace": "Al anochecer se estira y extiende los tentáculos para cazar.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Alicia_mirabilis",
+    "https://redpromar.org/species/100386",
+    "https://it.wikipedia.org/wiki/Alicia_mirabilis"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Los tentáculos y las verrugas tienen células urticantes. No la toques."
+   },
+   "avistamientos": 103,
+   "donde": "Fondos rocosos, de arena o praderas, desde 10–15 m hasta más de 50.",
+   "come": "De noche atrapa peces pequeños y plancton."
+  },
+  "98": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sea_anemone",
+    "https://redpromar.org/species/100567"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Es una anémona: sus tentáculos tienen células urticantes. Observa sin tocar."
+   },
+   "avistamientos": 174
+  },
+  "99": {
+   "donde": "De la zona de mareas a 60 m.",
+   "hace": "Vive sobre la concha de cangrejos ermitaños: ella los defiende y aprovecha sus restos de comida.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Calliactis_parasitica",
+    "https://redpromar.org/species/100014",
+    "https://de.wikipedia.org/wiki/Schmarotzerrose"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Suelta hilos urticantes cuando se la molesta."
+   },
+   "avistamientos": 40,
+   "come": "Restos de comida que remueve el cangrejo que la lleva."
+  },
+  "100": {
+   "estado": "restringida",
+   "mesa": "Figura en el Catálogo Canario como especie de interés para los ecosistemas, con protección dentro de espacios naturales.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Zoantharia",
+    "https://en.wikipedia.org/wiki/Palythoa",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100284",
+    "https://es.wikipedia.org/wiki/Palythoa"
+   ],
+   "peligro": {
+    "nivel": "contacto",
+    "texto": "Los zoantarios pueden producir toxinas, y en este género se ha descrito la palitoxina. No la toques."
+   },
+   "avistamientos": 99,
+   "hace": "Las de su género viven en colonias, con algas que les aportan alimento."
+  },
+  "101": {
+   "donde": "Fondos rocosos del Atlántico oriental templado y el Mediterráneo.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Parazoanthus_axinellae",
+    "https://en.wikipedia.org/wiki/Zoantharia",
+    "https://redpromar.org/species/100018",
+    "https://it.wikipedia.org/wiki/Parazoanthus_axinellae"
+   ],
+   "peligro": {
+    "nivel": "contacto",
+    "texto": "Es un zoantario, un grupo que puede producir toxinas. No la toques."
+   },
+   "avistamientos": 50,
+   "come": "Plancton, que paraliza con sus tentáculos."
+  },
+  "102": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100011"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 298
+  },
+  "103": {
+   "donde": "Entre piedras, a ambos lados del Atlántico.",
+   "come": "Es herbívoro.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Percnon_gibbesi",
+    "https://redpromar.org/species/100249",
+    "https://es.wikipedia.org/wiki/Percnon_gibbesi"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 186
+  },
+  "104": {
+   "donde": "Costas rocosas, sobre todo por encima de la línea del agua.",
+   "hace": "Activo de día.",
+   "come": "Oportunista: come lo que encuentra.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Grapsus_adscensionis",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100253",
+    "https://pt.wikipedia.org/wiki/Grapsus_adscensionis"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 135,
+   "mesa": "Se captura para comer y como carnada."
+  },
+  "105": {
+   "donde": "Zona de mareas y aguas poco profundas: rocas, espigones y charcos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Plagusia_depressa",
+    "https://www.gobiernodecanarias.org/pesca/temas/tallas_minimas/normativa_autonomica.html",
+    "https://redpromar.org/species/100296"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 98
+  },
+  "106": {
+   "donde": "Entre piedras y algas en costas rocosas, hasta 15 m.",
+   "come": "Moluscos, cangrejos ermitaños y gusanos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Eriphia_verrucosa",
+    "https://redpromar.org/species/100451",
+    "https://it.wikipedia.org/wiki/Eriphia_verrucosa",
+    "https://ca.wikipedia.org/wiki/Eriphia_verrucosa"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 93,
+   "hace": "Sobre todo nocturno; sale al atardecer.",
+   "mesa": "Muy apreciado en gastronomía."
+  },
+  "107": {
+   "donde": "Casi siempre en aguas someras; también a más de 100 m.",
+   "hace": "Suele llevar anémonas sobre la concha, que lo protegen.",
+   "come": "Carroñero.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Dardanus_calidus",
+    "https://redpromar.org/species/100186",
+    "https://en.wikipedia.org/wiki/Hermit_crab",
+    "https://it.wikipedia.org/wiki/Dardanus_calidus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Los cangrejos ermitaños pellizcan y pueden llegar a cortar la piel."
+   },
+   "avistamientos": 217
+  },
+  "108": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100219"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 72
+  },
+  "109": {
+   "donde": "De 11 a 55 m.",
+   "hace": "Se refugia bajo los tentáculos de la anémona chupadera.",
+   "come": "Restos de comida y mucus de la anémona.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Inachus_phalangium",
+    "https://redpromar.org/species/102751"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 4
+  },
+  "110": {
+   "donde": "Fondos de arena o fango, de 20 a 100 m.",
+   "hace": "Se tapa la cara con las pinzas cuando descansa o se siente amenazado.",
+   "come": "Sobre todo bivalvos, que abre con las pinzas.",
+   "estado": "si",
+   "mesa": "Es comestible.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Calappa_granulata",
+    "https://redpromar.org/species/100166"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 5
+  },
+  "111": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100192",
+    "https://de.wikipedia.org/wiki/Cryptosoma"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 105,
+   "donde": "Los cangrejos de su género viven entre 3 y 230 m."
+  },
+  "112": {
+   "estado": "si",
+   "fuentes": [
+    "https://redpromar.org/species/100010",
+    "https://pt.wikipedia.org/wiki/Maja_squinado"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 109,
+   "donde": "Dato del centollo europeo, especie hermana: fondos con algas, costeros y algo más hondos.",
+   "hace": "Dato del centollo europeo: es migrador.",
+   "come": "Dato del centollo europeo: algas y moluscos en invierno; erizos y pepinos de mar en verano.",
+   "mesa": "Es un cangrejo comestible."
+  },
+  "113": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/104584",
+    "https://it.wikipedia.org/wiki/Cronius"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 376,
+   "hace": "Nada con el último par de patas, aplanado como remos; cazador rápido."
+  },
+  "114": {
+   "donde": "Arrecifes rocosos del Atlántico tropical e islas oceánicas.",
+   "hace": "Activa de noche.",
+   "come": "Come de todo lo que encuentra.",
+   "estado": "protegida",
+   "mesa": "En peligro de extinción en Canarias: captura totalmente prohibida.",
+   "nota": "Las normas la llaman «langosta herreña» o «pintada».",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Panulirus_echinatus",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100331",
+    "https://de.wikipedia.org/wiki/Braune_Languste"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 31
+  },
+  "115": {
+   "donde": "Atlántico oriental y Mediterráneo.",
+   "hace": "Nocturna: de día se esconde en cuevas.",
+   "come": "Moluscos.",
+   "estado": "si",
+   "mesa": "Muy apreciada como alimento; escasea por exceso de pesca.",
+   "nota": "También se la llama «langosta del país» o «langosta canaria». La «langosta herreña» de las normas es otra: la n.º 114.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Scyllarides_latus",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100035",
+    "https://de.wikipedia.org/wiki/Gro%C3%9Fer_B%C3%A4renkrebs"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Tiene pequeñas espinas que pueden dar pinchazos muy dolorosos."
+   },
+   "avistamientos": 304
+  },
+  "116": {
+   "donde": "Arrecifes.",
+   "hace": "Gamba limpiadora: limpia a meros y otros peces.",
+   "come": "Parásitos, tejidos muertos y pequeños crustáceos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Lysmata_grabhami",
+    "https://redpromar.org/species/100203"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 321
+  },
+  "117": {
+   "donde": "Arrecifes someros, sobre anémonas, corales y otros invertebrados.",
+   "hace": "Vive asociada a su anfitrión.",
+   "come": "Mucus y tejido de su anfitrión y las partículas atrapadas en él.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Thor_amboinensis",
+    "https://redpromar.org/species/100081",
+    "https://es.wikipedia.org/wiki/Thor_amboinensis"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 177
+  },
+  "118": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100211"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 107
+  },
+  "119": {
+   "donde": "Comunidades coralígenas, hasta 40 m; es sobre todo mediterránea.",
+   "hace": "Es hermafrodita.",
+   "come": "Esponjas (Petrosia y Haliclona).",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Peltodoris_atromaculata",
+    "https://redpromar.org/species/100042"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 109
+  },
+  "120": {
+   "donde": "Fondos rocosos, de 0 a 55 m.",
+   "hace": "Tiene glándulas defensivas en el borde del manto.",
+   "come": "Esponjas del género Dysidea.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Felimare_picta",
+    "https://redpromar.org/species/100353"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 734
+  },
+  "121": {
+   "donde": "Aguas someras, charcos, roca y arena; hasta unos 40 m.",
+   "hace": "De día suele esconderse bajo piedras.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aplysia_dactylomela",
+    "https://redpromar.org/species/100270",
+    "https://de.wikipedia.org/wiki/Geringelter_Seehase"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Su piel tiene toxinas. Mejor no manipularla."
+   },
+   "avistamientos": 393,
+   "come": "Vegetación marina."
+  },
+  "122": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sea_urchin",
+    "https://redpromar.org/species/100276",
+    "https://fr.wikipedia.org/wiki/Diadema_africanum"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Los erizos de su familia tienen púas venenosas, frágiles, que se clavan. No lo toques."
+   },
+   "avistamientos": 199,
+   "donde": "Costas rocosas de África occidental e islas del Atlántico oriental, Canarias incluida.",
+   "come": "Sobre todo algas, que ramonea de noche; a veces invertebrados fijos y carroña."
+  },
+  "123": {
+   "estado": "restringida",
+   "mesa": "Figura en el Catálogo Canario como especie de interés para los ecosistemas, con protección dentro de espacios naturales.",
+   "fuentes": [
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://redpromar.org/species/100232",
+    "https://pt.wikipedia.org/wiki/Ophidiaster_ophidianus",
+    "https://it.wikipedia.org/wiki/Ophidiaster_ophidianus"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Se han detectado en ella ciguatoxinas en cantidad alta: no debe comerse."
+   },
+   "avistamientos": 192,
+   "donde": "Fondos rocosos y coralígeno, desde la superficie hasta 100 m.",
+   "hace": "Convive con pequeños crustáceos que viven sobre ella.",
+   "come": "Pequeños restos y alimentos de origen animal."
+  },
+  "124": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100247",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer",
+    "https://it.wikipedia.org/wiki/Astropecten_aranciacus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "La gran mayoría de las estrellas de mar son inofensivas para las personas. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 221,
+   "donde": "Fondos de arena, fango o grava, de 2 a 100 m, sobre todo junto a praderas.",
+   "hace": "De día está enterrada; caza al atardecer y de noche.",
+   "come": "Sobre todo bivalvos; también caracoles y equinodermos."
+  },
+  "125": {
+   "donde": "Aguas costeras tropicales del Atlántico y el Mediterráneo.",
+   "come": "Depredador voraz; también come algo de material vegetal.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Hermodice_carunculata",
+    "https://en.wikipedia.org/wiki/Amphinomidae",
+    "https://redpromar.org/species/100090",
+    "https://es.wikipedia.org/wiki/Hermodice_carunculata"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus sedas se clavan en la piel e inyectan una toxina que quema. No lo toques."
+   },
+   "avistamientos": 370
+  },
+  "126": {
+   "estado": "sinuso",
+   "fuentes": [
+    "https://redpromar.org/species/100150",
+    "https://it.wikipedia.org/wiki/Stephanolepis_hispida"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 426,
+   "donde": "Fondos de arena o fango, a menudo donde hay sargazos.",
+   "come": "Crustáceos, gusanos, moluscos, plancton y algo de vegetales.",
+   "mesa": "Es comestible, pero no se consume ni se comercializa."
+  },
+  "127": {
+   "donde": "Fondos de arena o fango, de 1 a 20 m; en invierno baja más.",
+   "hace": "Se entierra de golpe en la arena cuando se le molesta. Vive en grupos de un macho con varias hembras; nace hembra y puede pasar a macho.",
+   "come": "Crustáceos, moluscos y equinodermos pequeños.",
+   "estado": "si",
+   "mesa": "Poca importancia comercial; apreciado en pesca deportiva.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pearly_razorfish",
+    "https://redpromar.org/species/100310",
+    "https://it.wikipedia.org/wiki/Xyrichtys_novacula",
+    "https://fr.wikipedia.org/wiki/Xyrichtys_novacula",
+    "https://ca.wikipedia.org/wiki/Raor"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Muerde si se le coge: tiene dientes afilados."
+   },
+   "avistamientos": 404,
+   "sabor": "Carne blanca, delicada y sabrosa, muy apreciada, sobre todo frita."
+  },
+  "128": {
+   "donde": "Entre algas y rocas.",
+   "hace": "Solitario; espera inmóvil y engulle a la presa de golpe.",
+   "come": "Peces pequeños, crustáceos y otros invertebrados del fondo.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Black_scorpionfish",
+    "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "https://redpromar.org/species/100116",
+    "https://it.wikipedia.org/wiki/Scorpaena_porcus",
+    "https://ca.wikipedia.org/wiki/Esc%C3%B3rpora_fosca"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Es un pez escorpión venenoso: sus espinas pican. No lo toques."
+   },
+   "avistamientos": 373,
+   "sabor": "Carne blanca y firme, muy apreciada; es habitual en sopas de pescado."
+  },
+  "129": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100132"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 335
+  },
+  "130": {
+   "donde": "Fondos rocosos y arrecifes someros; los adultos, de 10 a 20 m.",
+   "hace": "Muy territorial.",
+   "come": "Sobre todo algas.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Ophioblennius_atlanticus",
+    "https://redpromar.org/species/100330"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Ataca a los intrusos con dos colmillos afilados: no la cojas."
+   },
+   "avistamientos": 330
+  },
+  "131": {
+   "donde": "Endémico de la Macaronesia (Canarias, Madeira y Salvajes).",
+   "estado": "nodato",
+   "nota": "RedPROMAR lo llama «romero», como a otro pez distinto: el n.º 50.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Emerald_wrasse",
+    "https://redpromar.org/species/100268",
+    "https://it.wikipedia.org/wiki/Symphodus_trutta"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 304,
+   "come": "Sobre todo invertebrados del fondo."
+  },
+  "132": {
+   "donde": "Arrecifes someros, a menudo en la rompiente; también praderas, roca y arena.",
+   "hace": "Forma bancos.",
+   "come": "Omnívoro: sobre todo algas, también cangrejos y moluscos pequeños.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Kyphosus_sectatrix",
+    "https://redpromar.org/species/100104",
+    "https://ca.wikipedia.org/wiki/Kyphosus_sectator",
+    "https://pt.wikipedia.org/wiki/Kyphosus_sectatrix"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 301,
+   "mesa": "Se pesca a pequeña escala, sobre todo de forma artesanal."
+  },
+  "133": {
+   "donde": "Atlántico oriental.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Parablennius_goreensis",
+    "https://redpromar.org/species/104540"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 295
+  },
+  "134": {
+   "donde": "Lagunas, estuarios y aguas costeras de arena o fango, entre praderas y algas; casi siempre a menos de 50 m.",
+   "come": "Invertebrados del fondo y a veces peces pequeños.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Black_goby",
+    "https://es.wikipedia.org/wiki/Gobius_niger",
+    "https://redpromar.org/species/100334"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 267
+  },
+  "135": {
+   "donde": "Rocas, praderas y algas, hasta 30 m.",
+   "come": "Omnívora, sobre todo invertebrados pequeños.",
+   "estado": "si",
+   "mesa": "Pescado de importancia para el consumo en su área.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Saddled_seabream",
+    "https://redpromar.org/species/100169",
+    "https://it.wikipedia.org/wiki/Oblada_melanurus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 261,
+   "hace": "Algunos cambian de sexo al crecer."
+  },
+  "136": {
+   "donde": "Atlántico nororiental y Mediterráneo; las crías, en praderas.",
+   "hace": "Nace macho y puede pasar a hembra.",
+   "come": "Carnívora: crustáceos, moluscos, gusanos y erizos.",
+   "estado": "si",
+   "mesa": "Importante para la pesca; también se cultiva.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Diplodus_vulgaris",
+    "https://redpromar.org/species/100297",
+    "https://es.wikipedia.org/wiki/Diplodus_vulgaris",
+    "https://it.wikipedia.org/wiki/Diplodus_vulgaris"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 257,
+   "sabor": "Carne de buena calidad, que se cocina como la del sargo, aunque no en todas partes se aprecia igual."
+  },
+  "137": {
+   "donde": "De 3 a 40 m, bajo rocas grandes, paredes y extraplomos.",
+   "hace": "El macho territorial se vuelve amarillo con la cabeza negra en la época de cría.",
+   "come": "Carnívoro: sobre todo pequeños crustáceos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Black-faced_blenny",
+    "https://redpromar.org/species/100160"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 252
+  },
+  "138": {
+   "donde": "Grietas y huecos entre rocas, cascajo y praderas, casi siempre a menos de 5 m.",
+   "come": "Carnívoro: crustáceos, caracoles, erizos, gusanos y peces.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Labrisomus_nuchipinnis",
+    "https://redpromar.org/species/100769"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 237
+  },
+  "139": {
+   "donde": "Las crías, en charcos de marea; los adultos, en arrecifes hasta 40 m.",
+   "hace": "Forma bancos de cientos.",
+   "come": "Zooplancton, larvas, pequeños peces, crustáceos y algas.",
+   "estado": "sinuso",
+   "nota": "RedPROMAR la marca como especie introducida.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sergeant_major_(fish)",
+    "https://redpromar.org/species/100225",
+    "https://it.wikipedia.org/wiki/Abudefduf_saxatilis"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Defiende su territorio y puede dar pequeños mordiscos."
+   },
+   "avistamientos": 235,
+   "mesa": "Su carne no tiene valor."
+  },
+  "140": {
+   "donde": "Fondos de arena o de arena y roca, alrededor de islas.",
+   "hace": "Se entierra en la arena dejando los ojos fuera y salta sobre la presa.",
+   "come": "Sobre todo peces.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_lizardfish",
+    "https://redpromar.org/species/100074",
+    "https://ca.wikipedia.org/wiki/Capsempe",
+    "https://it.wikipedia.org/wiki/Synodus_saurus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 227,
+   "sabor": "Carne buena, apreciada sobre todo en el sur de Italia."
+  },
+  "141": {
+   "donde": "Fondo marino, de 9 a 45 m.",
+   "estado": "nodato",
+   "nota": "Antes se citaba como Vanneaugobius canariensis.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Vanneaugobius_canariensis",
+    "https://redpromar.org/species/100791",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=1877156"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 221
+  },
+  "142": {
+   "donde": "Arrecifes, hasta 50 m.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Gnatholepis_thompsoni",
+    "https://redpromar.org/species/100765"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 220
+  },
+  "143": {
+   "donde": "Junto al fondo, de 0,3 a 6 m; se ha visto hasta 25.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Parablennius_pilicornis",
+    "https://redpromar.org/species/100139",
+    "https://fr.wikipedia.org/wiki/Parablennius_pilicornis"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 218,
+   "come": "Poco conocida; al parecer omnívora."
+  },
+  "144": {
+   "donde": "Rocas y arrecifes, de 0 a 10 m.",
+   "come": "Omnívora: pequeños crustáceos y algas.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Scartella_cristata",
+    "https://redpromar.org/species/100195"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 218
+  },
+  "145": {
+   "hace": "Hace madrigueras en arena gruesa.",
+   "come": "Invertebrados del fondo.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Leopard_eel",
+    "https://redpromar.org/species/100082",
+    "https://it.wikipedia.org/wiki/Myrichthys_pardalis"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 216,
+   "donde": "Aguas costeras, hasta 10 m.",
+   "mesa": "Se pesca muy poco, para consumo local."
+  },
+  "146": {
+   "donde": "Fondos de arena o fango.",
+   "hace": "Atrae a sus presas moviendo una tirilla de piel de la mandíbula y las engulle en milésimas de segundo.",
+   "come": "Larvas y peces pequeños, crustáceos y otros invertebrados.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_stargazer",
+    "https://en.wikipedia.org/wiki/Stargazer_(fish)",
+    "https://redpromar.org/species/100266",
+    "https://es.wikipedia.org/wiki/Uranoscopus_scaber"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Tiene dos grandes espinas venenosas detrás de las agallas, y su género puede dar descargas eléctricas."
+   },
+   "avistamientos": 211,
+   "mesa": "Se pesca habitualmente con redes.",
+   "sabor": "Carne de buena calidad."
+  },
+  "147": {
+   "donde": "Charcos de marea, entre piedras y algas, en zonas con luz.",
+   "estado": "nodato",
+   "nota": "RedPROMAR la llama simplemente «barriguda».",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Rock-pool_blenny",
+    "https://redpromar.org/species/100078"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 197
+  },
+  "148": {
+   "estado": "nodato",
+   "nota": "Hasta hace poco se consideraba parte de Coris julis.",
+   "fuentes": [
+    "https://redpromar.org/species/100088",
+    "https://fr.wikipedia.org/wiki/Coris"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 192,
+   "donde": "Los peces de su género viven junto a arrecifes; algunos, en praderas y fondos rocosos."
+  },
+  "149": {
+   "donde": "Atlántico oriental: Madeira y Canarias.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mauligobius_maderensis",
+    "https://redpromar.org/species/100188"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 189
+  },
+  "150": {
+   "donde": "Mar abierto, taludes y fuera de los arrecifes, de 5 a 160 m.",
+   "hace": "Va en grupos pequeños.",
+   "come": "Peces pequeños, calamares, pulpos, cangrejos y camarones; de día y de noche.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 10 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Longfin_yellowtail",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100047"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Riesgo al comerlo: puede acumular ciguatera, una toxina que el cocinado no elimina."
+   },
+   "avistamientos": 170,
+   "sabor": "Carne densa, parecida a la del atún, y muy sabrosa."
+  },
+  "151": {
+   "donde": "Posado sobre rocas, desde la costa hasta unos 700 m.",
+   "hace": "Solitario.",
+   "come": "Peces pequeños, crustáceos y otros invertebrados del fondo.",
+   "estado": "si",
+   "nota": "RedPROMAR lo llama «rascacio».",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Small_red_scorpionfish",
+    "https://en.wikipedia.org/wiki/Scorpaenidae",
+    "https://redpromar.org/species/100786",
+    "https://it.wikipedia.org/wiki/Scorpaena_notata",
+    "https://ca.wikipedia.org/wiki/Captiny%C3%B3s"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Es un pez escorpión venenoso. No lo toques."
+   },
+   "avistamientos": 159,
+   "sabor": "Carne sabrosa; por su pequeño tamaño se usa sobre todo en sopas."
+  },
+  "152": {
+   "donde": "Fondos de roca y arena, desde aguas someras hasta 150 m.",
+   "hace": "Puede formar bancos cerca de la superficie.",
+   "come": "Pequeños crustáceos.",
+   "estado": "si",
+   "mesa": "Pescado de interés comercial.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Streaked_gurnard",
+    "https://redpromar.org/species/100168",
+    "https://ca.wikipedia.org/wiki/Gallineta"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 156,
+   "sabor": "Carne blanca, muy firme y sabrosa."
+  },
+  "153": {
+   "donde": "Aguas costeras, casi siempre a menos de 80 m.",
+   "come": "Sobre todo peces; también crustáceos y cefalópodos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Epinephelus_costae",
+    "https://redpromar.org/species/100023",
+    "https://en.wikipedia.org/wiki/Grouper",
+    "https://it.wikipedia.org/wiki/Epinephelus_costae"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Los meros son una fuente habitual de ciguatera al comerlos. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 154,
+   "sabor": "Excelente, aunque algo menos apreciado que otros meros."
+  },
+  "154": {
+   "donde": "Fondos de roca o arena, cerca de la costa.",
+   "hace": "Sobre todo de día.",
+   "come": "Omnívoro.",
+   "estado": "si",
+   "mesa": "Importante en pesca y acuicultura, aunque su carne no es de las más apreciadas.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Diplodus_puntazzo",
+    "https://redpromar.org/species/100358",
+    "https://it.wikipedia.org/wiki/Diplodus_puntazzo"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 153,
+   "sabor": "Hay opiniones distintas: unas fuentes la dan por excelente y otras por poco apreciada."
+  },
+  "155": {
+   "hace": "Viaja en bancos bastante grandes.",
+   "come": "Peces y calamares.",
+   "estado": "riesgo",
+   "mesa": "Se han descrito casos de ciguatera. Muy consumido en el Mediterráneo.",
+   "sabor": "Carne parecida a la del atún y la caballa.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_bonito",
+    "https://redpromar.org/species/100022",
+    "https://fr.wikipedia.org/wiki/Sarda_sarda",
+    "https://de.wikipedia.org/wiki/Pelamide"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Se han descrito intoxicaciones por ciguatera al comerlo."
+   },
+   "avistamientos": 149,
+   "donde": "Cerca de la costa, en bancos."
+  },
+  "156": {
+   "donde": "Arrecifes y fondos litorales, casi siempre entre 20 y 100 m.",
+   "hace": "Se entierra en arena o fango.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bandtooth_conger",
+    "https://redpromar.org/species/100072",
+    "https://it.wikipedia.org/wiki/Ariosoma_balearicum"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 145,
+   "come": "Peces y crustáceos."
+  },
+  "157": {
+   "donde": "Pequeñas cavidades en rocas, pedregales y praderas.",
+   "hace": "Se le ha fotografiado limpiando a un mero.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Lepadogaster_candolii",
+    "https://redpromar.org/species/100774",
+    "https://ca.wikipedia.org/wiki/Lepadogaster_candolii"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 138
+  },
+  "158": {
+   "donde": "Mar costero; en verano y otoño también aguas someras y desembocaduras.",
+   "hace": "Las crías forman bancos; los adultos son menos sociables. En invierno se aleja de la costa.",
+   "come": "Camarones, cangrejos y peces pequeños.",
+   "estado": "si",
+   "mesa": "Se pesca y se cultiva a gran escala.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/European_seabass",
+    "https://redpromar.org/species/100758",
+    "https://ca.wikipedia.org/wiki/Llobarro",
+    "https://es.wikipedia.org/wiki/Dicentrarchus_labrax",
+    "https://it.wikipedia.org/wiki/Dicentrarchus_labrax"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 130,
+   "sabor": "Carne firme, sabrosa y con pocas espinas, muy apreciada."
+  },
+  "159": {
+   "donde": "Fondos rocosos bajo la línea de bajamar, de 0 a 15 m; en verano, en charcos grandes.",
+   "come": "Cangrejos, gusanos, larvas, peces y otros animales pequeños.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Rock_goby",
+    "https://redpromar.org/species/100256",
+    "https://it.wikipedia.org/wiki/Gobius_paganellus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 125,
+   "sabor": "Apreciado para freír, sobre todo en el norte de Italia."
+  },
+  "160": {
+   "donde": "Mar abierto y alrededor de islas.",
+   "hace": "Forma bancos en las zonas abrigadas de los arrecifes.",
+   "come": "Sobre todo peces pequeños.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Keeltail_needlefish",
+    "https://en.wikipedia.org/wiki/Needlefish",
+    "https://redpromar.org/species/104568",
+    "https://it.wikipedia.org/wiki/Platybelone_argalus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Las agujas tienen un pico afilado capaz de causar heridas profundas."
+   },
+   "avistamientos": 123,
+   "mesa": "Se pesca localmente para consumo propio."
+  },
+  "161": {
+   "donde": "En el fondo, enterrado en el sedimento con solo los ojos y la primera aleta fuera.",
+   "hace": "Caza al acecho, inmóvil.",
+   "come": "Camarones y otros crustáceos, y peces pequeños.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Starry_weever",
+    "https://es.wikipedia.org/wiki/Trachinidae",
+    "https://redpromar.org/species/100142",
+    "https://de.wikipedia.org/wiki/Strahlen-Peterm%C3%A4nnchen"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Tiene glándulas de veneno en la primera aleta dorsal y en la espina de las agallas. Cuidado al apoyarte en la arena."
+   },
+   "avistamientos": 117,
+   "sabor": "Se considera un pescado sabroso."
+  },
+  "162": {
+   "donde": "Fondos variados y praderas; más común a partir de unos 40 m.",
+   "come": "Carnívoro: crustáceos, moluscos y equinodermos.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pagellus_acarne",
+    "https://redpromar.org/species/100228",
+    "https://it.wikipedia.org/wiki/Pagellus_acarne",
+    "https://ca.wikipedia.org/wiki/Besuc_blanc"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 107,
+   "hace": "Casi siempre nace macho y pasa a hembra.",
+   "mesa": "Es importante para la pesca comercial.",
+   "sabor": "Carne muy apreciada; a la parrilla queda algo seca."
+  },
+  "163": {
+   "donde": "Aguas costeras: sobre la plataforma, en rompientes, puntas rocosas y estuarios.",
+   "come": "Ataca bancos de peces pequeños.",
+   "estado": "riesgo",
+   "mesa": "Bajo control de ciguatera en Canarias: a partir de 2 kg se recomienda analizarlo o no comerlo. La cabeza y las vísceras, huevas incluidas, no se comen nunca. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bluefish",
+    "https://www.gobiernodecanarias.org/pesca/temas/Control_calidad_productos/ciguatera.html",
+    "https://redpromar.org/species/100285",
+    "https://fr.wikipedia.org/wiki/Tassergal",
+    "https://it.wikipedia.org/wiki/Pomatomus_saltatrix",
+    "https://es.wikipedia.org/wiki/Pomatomus_saltatrix"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Tiene dientes muy afilados y se conocen mordeduras graves a pescadores."
+   },
+   "avistamientos": 103,
+   "hace": "Se junta en grandes bancos para atacar peces más pequeños.",
+   "sabor": "Excelente muy fresco, aunque no en todas las cocinas se valora igual."
+  },
+  "164": {
+   "donde": "Laderas rocosas y arrecifes, hasta 35 m (máximo 60).",
+   "hace": "Solitaria; sale a cazar sobre todo de noche.",
+   "come": "Crustáceos y moluscos; rara vez peces.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Gymnothorax_miliaris",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/100311",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede morder si se la molesta, como cualquier morena."
+   },
+   "avistamientos": 95
+  },
+  "165": {
+   "donde": "Fondos de roca y cascajo a partir de unos 20 m; las crías, cerca de la costa.",
+   "come": "Depredador: cefalópodos, crustáceos y peces.",
+   "estado": "si",
+   "mesa": "Se pesca con nasa, anzuelo y arrastre.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pink_dentex",
+    "https://redpromar.org/species/100071",
+    "https://fr.wikipedia.org/wiki/Gros_dent%C3%A9_rose",
+    "https://it.wikipedia.org/wiki/Dentex_gibbosus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 90,
+   "hace": "Primero es macho y de mayor, hembra.",
+   "sabor": "Carne excelente."
+  },
+  "166": {
+   "donde": "Mar abierto, en bancos.",
+   "hace": "Forma bancos.",
+   "estado": "si",
+   "mesa": "Se consume asada o en salazón.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_chub_mackerel",
+    "https://redpromar.org/species/100087",
+    "https://it.wikipedia.org/wiki/Scomber_colias"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 80,
+   "come": "Filtra el agua y también caza.",
+   "sabor": "Parecida a la del verdel, algo más grasa y por eso menos apreciada."
+  },
+  "167": {
+   "donde": "Hasta 450 m de profundidad.",
+   "hace": "Solitaria y territorial.",
+   "come": "Sobre todo crustáceos.",
+   "estado": "si",
+   "mesa": "Se come en parte de su área.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Comber_(fish)",
+    "https://redpromar.org/species/100134",
+    "https://it.wikipedia.org/wiki/Serranus_cabrilla",
+    "https://ca.wikipedia.org/wiki/Serr%C3%A0"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 71,
+   "sabor": "Carne buena, muy usada en sopas de pescado."
+  },
+  "168": {
+   "donde": "Fondos duros y de arena o fango junto a rocas.",
+   "hace": "Nocturna: de día se esconde entre las rocas.",
+   "come": "Peces pequeños e invertebrados.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Phycis_phycis",
+    "https://redpromar.org/species/100216",
+    "https://es.wikipedia.org/wiki/Phycis_phycis",
+    "https://it.wikipedia.org/wiki/Phycis_phycis",
+    "https://ca.wikipedia.org/wiki/M%C3%B2llera_roquera"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 65,
+   "mesa": "Se pesca poco, pero es muy cotizada.",
+   "sabor": "Carne blanca, delicada y muy sabrosa."
+  },
+  "169": {
+   "donde": "Entre algas y praderas.",
+   "hace": "El macho lleva los huevos en una bolsa bajo la cola.",
+   "come": "Pequeños crustáceos.",
+   "estado": "sinuso",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Greater_pipefish",
+    "https://es.wikipedia.org/wiki/Syngnathus_acus",
+    "https://redpromar.org/species/100343",
+    "https://it.wikipedia.org/wiki/Syngnathus_acus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 51,
+   "mesa": "No tiene valor como alimento ni comercial."
+  },
+  "170": {
+   "donde": "Océanos tropicales y subtropicales.",
+   "estado": "no",
+   "mesa": "Se le atribuyen intoxicaciones mortales: no se debe comer.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Oceanic_puffer",
+    "https://redpromar.org/species/104314",
+    "https://it.wikipedia.org/wiki/Lagocephalus_lagocephalus"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Es un pez globo sospechoso de intoxicaciones mortales al comerlo."
+   },
+   "avistamientos": 50,
+   "come": "Invertebrados de concha dura, que tritura con los dientes."
+  },
+  "171": {
+   "donde": "Arena y praderas; los adultos, a más profundidad que las crías.",
+   "hace": "Nace macho y algunos pasan a hembra.",
+   "come": "Sobre todo moluscos y crustáceos con concha; algo de vegetales.",
+   "estado": "si",
+   "mesa": "Muy apreciada; se cultiva a gran escala.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Gilt-head_bream",
+    "https://redpromar.org/species/100788",
+    "https://ca.wikipedia.org/wiki/Orada",
+    "https://it.wikipedia.org/wiki/Sparus_aurata"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 47,
+   "sabor": "Carne muy apreciada, casi sin espinas."
+  },
+  "172": {
+   "donde": "Fondos de roca y arena, de 5 a 200 m.",
+   "hace": "Sociable: vive en grupos pequeños.",
+   "come": "Peces pequeños, crustáceos y algas.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Brown_meagre",
+    "https://redpromar.org/species/100032",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://ca.wikipedia.org/wiki/Corball_de_roca"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 46
+  },
+  "173": {
+   "donde": "En aguas abiertas sobre arrecifes, a menudo cerca de cortados.",
+   "come": "Invertebrados variados: cangrejos, moluscos, medusas, estrellas y erizos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Canthidermis_sufflamen",
+    "https://redpromar.org/species/100086",
+    "https://en.wikipedia.org/wiki/Triggerfish",
+    "https://fr.wikipedia.org/wiki/Canthidermis_sufflamen"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Algunos peces gallo acumulan ciguatera si se comen. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 45,
+   "hace": "Solitario o en grupos pequeños."
+  },
+  "174": {
+   "donde": "Fondos rocosos costeros hasta 200 m; sobre todo de 15 a 50.",
+   "hace": "Solitario casi todo el año; en la cría se agrupa.",
+   "come": "Depredador activo: peces y cefalópodos.",
+   "estado": "amenazada",
+   "mesa": "Pescado muy valorado. La UICN la considera vulnerable (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_dentex",
+    "https://es.wikipedia.org/wiki/Dentex_dentex",
+    "https://redpromar.org/species/100129"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 40
+  },
+  "175": {
+   "estado": "sinuso",
+   "fuentes": [
+    "https://redpromar.org/species/100015",
+    "https://ca.wikipedia.org/wiki/Flauteret",
+    "https://it.wikipedia.org/wiki/Macroramphosus_scolopax",
+    "https://fr.wikipedia.org/wiki/B%C3%A9casse_de_mer"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 39,
+   "donde": "Fondos de fango o coralígeno, de 50 a 500 m.",
+   "hace": "Gregario: vive en grandes bancos.",
+   "come": "Pequeños crustáceos y larvas.",
+   "mesa": "Su valor como alimento es nulo."
+  },
+  "176": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100766",
+    "https://it.wikipedia.org/wiki/Grammonus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 36,
+   "donde": "La mayoría de las especies de su género vive en cuevas marinas poco profundas."
+  },
+  "177": {
+   "estado": "si",
+   "fuentes": [
+    "https://redpromar.org/species/100267",
+    "https://en.wikipedia.org/wiki/Grouper",
+    "https://ca.wikipedia.org/wiki/Xerna_borda",
+    "https://it.wikipedia.org/wiki/Epinephelus_caninus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Los meros son una fuente habitual de ciguatera al comerlos. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 30,
+   "donde": "Fondos rocosos o de fango, de 50 a 1.000 m.",
+   "hace": "Las hembras acaban pasando a machos.",
+   "come": "Carnívoro: peces, crustáceos y moluscos.",
+   "sabor": "Su carne se considera excelente."
+  },
+  "178": {
+   "donde": "Bahías y lagunas someras, de 40 a 100 m.",
+   "hace": "Excava madrigueras en arena o fango.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Echiophis_punctifer",
+    "https://redpromar.org/species/104268"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 5
+  },
+  "179": {
+   "donde": "Zonas rocosas.",
+   "hace": "Todos nacen hembras y algunos pasan a machos.",
+   "come": "Crustáceos, como cangrejos, y moluscos.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Ballan_wrasse",
+    "https://redpromar.org/species/100096",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 21
+  },
+  "180": {
+   "donde": "Fondos rocosos con algas calcáreas. Solo se conoce en Canarias.",
+   "hace": "Nocturna y esquiva.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Gymnothorax_bacalladoi",
+    "https://en.wikipedia.org/wiki/Canary_moray",
+    "https://es.wikipedia.org/wiki/Muraenidae",
+    "https://redpromar.org/species/104293",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Puede morder si se la molesta, como cualquier morena."
+   },
+   "avistamientos": 13
+  },
+  "181": {
+   "donde": "Fondos de arena y cascajo, de 40 a 400 m.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Bottlenose_skate",
+    "https://es.wikipedia.org/wiki/Rostroraja_alba",
+    "https://redpromar.org/species/100795",
+    "https://fr.wikipedia.org/wiki/Raie_blanche_bord%C3%A9e"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 83,
+   "come": "Moluscos y peces pequeños."
+  },
+  "182": {
+   "donde": "Casi siempre entre 5 y 50 m, a veces mucho más abajo.",
+   "hace": "Forma grandes grupos.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "nota": "RedPROMAR la llama «cazón», nombre que aquí lleva el n.º 66.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Mustelus_mustelus",
+    "https://en.wikipedia.org/wiki/Common_smooth-hound",
+    "https://redpromar.org/species/104482",
+    "https://it.wikipedia.org/wiki/Mustelus_mustelus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 63,
+   "come": "Sobre todo crustáceos y cefalópodos; también arenques."
+  },
+  "183": {
+   "donde": "Mares tropicales y subtropicales, a menudo cerca de islas oceánicas.",
+   "hace": "Pasa casi toda la vida lejos de tierra, siguiendo las corrientes.",
+   "come": "Filtra el agua al nadar.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Giant_oceanic_manta_ray",
+    "https://redpromar.org/species/100068",
+    "https://de.wikipedia.org/wiki/Riesenmanta"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "No tiene aguijón venenoso; antes se creía, erróneamente, que era peligrosa."
+   },
+   "avistamientos": 27
+  },
+  "184": {
+   "donde": "Atlántico oriental, Mediterráneo y Pacífico.",
+   "hace": "Migra con las estaciones.",
+   "come": "Crustáceos del plancton, como el krill, y peces pequeños.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro crítico (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Devil_fish",
+    "https://redpromar.org/species/26453",
+    "https://en.wikipedia.org/wiki/Mobula",
+    "https://es.wikipedia.org/wiki/Mobula_mobular"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Es la única de su género con el aguijón de la cola al descubierto: no la toques."
+   },
+   "avistamientos": 5
+  },
+  "185": {
+   "hace": "Es el tiburón más rápido que se conoce.",
+   "come": "Peces óseos y cetáceos.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Shortfin_mako_shark",
+    "https://redpromar.org/species/104478"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Es un tiburón grande y muy rápido: mantén la distancia."
+   },
+   "avistamientos": 11,
+   "donde": "Mar abierto, desde la superficie hasta 150 m."
+  },
+  "186": {
+   "donde": "Hasta 800 m; los jóvenes, en fondos de arena o fango y los adultos, en aguas abiertas.",
+   "hace": "Solitaria y nocturna.",
+   "come": "Sobre todo peces; también tiburones pequeños y crustáceos.",
+   "estado": "sinuso",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Atlantic_torpedo",
+    "https://redpromar.org/species/104503",
+    "https://es.wikipedia.org/wiki/Tetronarce_nobiliana"
+   ],
+   "peligro": {
+    "nivel": "electrica",
+    "texto": "Es la mayor de las rayas eléctricas. No la toques."
+   },
+   "avistamientos": 2,
+   "mesa": "No tiene valor comercial: su carne es flácida e insípida."
+  },
+  "187": {
+   "donde": "Mar abierto, desde la superficie hasta 100 m.",
+   "hace": "Migra siguiendo el agua templada.",
+   "come": "Caza invertebrados que nadan y peces.",
+   "estado": "sinuso",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pelagic_stingray",
+    "https://en.wikipedia.org/wiki/Stingray",
+    "https://en.wikipedia.org/wiki/Whiptail_stingray",
+    "https://redpromar.org/species/104488",
+    "https://pt.wikipedia.org/wiki/Raia-pel%C3%A1gica"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Las rayas con aguijón en la cola pueden clavarlo e inyectar veneno. No la acorrales ni la pises."
+   },
+   "avistamientos": 1,
+   "mesa": "Suele descartarse cuando se captura, por su escaso valor."
+  },
+  "188": {
+   "donde": "Océanos templados de todo el mundo.",
+   "hace": "Filtrador lento; se alimenta en superficie, solo o en pequeños grupos.",
+   "come": "Plancton.",
+   "estado": "amenazada",
+   "mesa": "La UICN la considera en peligro (según Wikipedia).",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Basking_shark",
+    "https://redpromar.org/species/104459"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Wikipedia la describe como inofensiva para las personas."
+   },
+   "avistamientos": 3
+  },
+  "189": {
+   "donde": "Aguas tropicales y templadas cálidas.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Common_dolphin",
+    "https://redpromar.org/species/100179",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://fr.wikipedia.org/wiki/Delphinus_delphis"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 163,
+   "hace": "Caza en grupo, rodeando bancos de peces pequeños.",
+   "come": "Peces de superficie y a veces cefalópodos."
+  },
+  "190": {
+   "donde": "Cerca del borde de la plataforma, sobre aguas de 400 a 1.000 m.",
+   "hace": "Bucea hasta casi 600 m.",
+   "come": "Sobre todo cefalópodos.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Risso%27s_dolphin",
+    "https://redpromar.org/species/100128",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 121
+  },
+  "191": {
+   "donde": "Aguas templadas y tropicales de todos los océanos.",
+   "hace": "Se mueve en grupos grandes.",
+   "come": "Peces, calamares, pulpos y krill.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Striped_dolphin",
+    "https://redpromar.org/species/100260",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 86
+  },
+  "192": {
+   "donde": "Aguas profundas y cálidas de todo el mundo.",
+   "hace": "Muy sociable, a veces con otros cetáceos.",
+   "come": "Peces, calamares y pulpos.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Rough-toothed_dolphin",
+    "https://redpromar.org/species/100130",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 78
+  },
+  "193": {
+   "donde": "Todos los grandes océanos.",
+   "come": "Peces pequeños, calamares pequeños y crustáceos como el krill.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Fin_whale",
+    "https://redpromar.org/species/100034",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://fr.wikipedia.org/wiki/Rorqual_commun"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 25,
+   "hace": "Migradora."
+  },
+  "194": {
+   "donde": "Mar abierto y profundo, casi siempre a más de 1.000 m de fondo.",
+   "hace": "Bucea hasta casi 3.000 m.",
+   "come": "Sobre todo calamares; también peces de profundidad.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Cuvier%27s_beaked_whale",
+    "https://redpromar.org/species/104176",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 23
+  },
+  "195": {
+   "donde": "Todos los océanos; migra entre aguas de alimentación y de cría.",
+   "come": "Krill y peces pequeños, que atrapa con redes de burbujas.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Humpback_whale",
+    "https://redpromar.org/species/100180",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772",
+    "https://fr.wikipedia.org/wiki/Baleine_%C3%A0_bosse"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 21,
+   "hace": "Migra entre aguas cálidas y frías."
+  },
+  "196": {
+   "donde": "Sobre todo aguas tropicales.",
+   "hace": "Buceadora profunda.",
+   "come": "Calamares y peces; a veces otros delfines.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/False_killer_whale",
+    "https://redpromar.org/species/100230",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 15
+  },
+  "197": {
+   "hace": "Va en grupos pequeños.",
+   "come": "Calamares, peces y crustáceos de profundidad.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Gervais%27s_beaked_whale",
+    "https://redpromar.org/species/104173",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 13
+  },
+  "198": {
+   "donde": "Migra entre aguas polares y tropicales.",
+   "hace": "Solitaria o en grupos pequeños.",
+   "come": "Casi solo krill, filtrando el agua.",
+   "estado": "protegida",
+   "mesa": "Cetáceo protegido: no se puede capturar ni molestar.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Blue_whale",
+    "https://redpromar.org/species/100154",
+    "https://eur-lex.europa.eu/legal-content/ES/TXT/HTML/?uri=CELEX:31992L0043",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2010-9772"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje: no te acerques ni lo toques."
+   },
+   "avistamientos": 8
+  },
+  "199": {
+   "donde": "Aguas cálidas y tropicales, sobre todo del Pacífico y el Índico.",
+   "come": "Sobre todo carnívora.",
+   "estado": "protegida",
+   "mesa": "RedPROMAR la marca como protegida.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Olive_ridley_sea_turtle",
+    "https://redpromar.org/species/104507",
+    "https://it.wikipedia.org/wiki/Lepidochelys_olivacea"
+   ],
+   "peligro": {
+    "nivel": "distancia",
+    "texto": "Animal salvaje protegido: no te acerques ni lo toques."
+   },
+   "avistamientos": 2,
+   "hace": "Prefiere las aguas costeras; en mar abierto se la ve sola."
+  },
+  "200": {
+   "donde": "De 20 a 156 m; en Canarias abunda sobre todo entre 70 y 140.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sepia_bertheloti",
+    "https://redpromar.org/species/100702",
+    "https://en.wikipedia.org/wiki/Cuttlefish",
+    "https://nl.wikipedia.org/wiki/Sepia_bertheloti"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Produce veneno que suelta por el pico para matar a sus presas: no la manipules."
+   },
+   "avistamientos": 92,
+   "come": "Carnívora: peces, cangrejos y moluscos, que atrapa con las ventosas."
+  },
+  "201": {
+   "donde": "Fondos de arena, hasta 200 m.",
+   "estado": "nodato",
+   "nota": "RedPROMAR no recoge un nombre común para él.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Amphioctopus_burryi",
+    "https://redpromar.org/species/100621",
+    "https://en.wikipedia.org/wiki/Octopus"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Todos los pulpos tienen veneno para cazar: no lo manipules."
+   },
+   "avistamientos": 84
+  },
+  "202": {
+   "donde": "Flota en la superficie del océano, con tentáculos que pueden pasar de 10 m.",
+   "come": "Peces pequeños y crustáceos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Portuguese_man_o%27_war",
+    "https://redpromar.org/species/100062"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Muy peligrosa: su picadura puede llegar a matar en algunos casos. No la toques, ni siquiera varada."
+   },
+   "avistamientos": 486
+  },
+  "203": {
+   "donde": "Sobre todo entre la superficie y 150 m.",
+   "hace": "De noche sube hacia la superficie y de día baja.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Pelagia_noctiluca",
+    "https://redpromar.org/species/100324",
+    "https://fr.wikipedia.org/wiki/Pelagia_noctiluca"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Pica: tiene células urticantes en los tentáculos y también en la campana."
+   },
+   "avistamientos": 99,
+   "come": "Zooplancton, sobre todo crustáceos, y peces pequeños."
+  },
+  "204": {
+   "donde": "Flota en la superficie en mar abierto.",
+   "hace": "Colonia que va a la deriva.",
+   "come": "Sobre todo plancton.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Velella",
+    "https://redpromar.org/species/100045"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus tentáculos tienen células urticantes. Mejor no tocarlo."
+   },
+   "avistamientos": 129
+  },
+  "205": {
+   "donde": "Fondos duros, bajo piedras y algas, hasta unos 50 m.",
+   "come": "Otros equinodermos y bivalvos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Coscinasterias_tenuispina",
+    "https://redpromar.org/species/100223",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "La gran mayoría de las estrellas de mar son inofensivas para las personas. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 486
+  },
+  "206": {
+   "donde": "Fondos de roca, arena o fango y praderas.",
+   "estado": "protegida",
+   "mesa": "RedPROMAR la marca como protegida.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Echinaster_sepositus",
+    "https://redpromar.org/species/100106",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer",
+    "https://fr.wikipedia.org/wiki/Echinaster_sepositus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "La gran mayoría de las estrellas de mar son inofensivas para las personas. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 299,
+   "come": "Restos del fondo y carroña."
+  },
+  "207": {
+   "donde": "Fondos rocosos y fangosos abrigados, hasta unos 200 m.",
+   "come": "Depredadora: sobre todo bivalvos.",
+   "estado": "protegida",
+   "mesa": "RedPROMAR la marca como protegida.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Marthasterias",
+    "https://redpromar.org/species/100030",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "La gran mayoría de las estrellas de mar son inofensivas para las personas. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 133
+  },
+  "208": {
+   "estado": "protegida",
+   "mesa": "RedPROMAR la marca como protegida.",
+   "fuentes": [
+    "https://redpromar.org/species/100254",
+    "https://fr.wikipedia.org/wiki/%C3%89toile_de_mer"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "La gran mayoría de las estrellas de mar son inofensivas para las personas. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 205
+  },
+  "209": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100627",
+    "https://en.wikipedia.org/wiki/Brittle_star",
+    "https://fr.wikipedia.org/wiki/Ophiuroidea",
+    "https://fr.wikipedia.org/wiki/Ophioderma_longicaudum"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "No se conoce ninguna ofiura peligrosa ni venenosa."
+   },
+   "avistamientos": 142,
+   "donde": "Fondos rocosos, escondida bajo piedras.",
+   "hace": "Huye de la luz: pasa el día oculta.",
+   "come": "Restos, animales muertos y pequeñas presas vivas."
+  },
+  "210": {
+   "hace": "Si se ve amenazado, suelta filamentos pegajosos.",
+   "come": "Traga arena y fango y aprovecha su materia nutritiva.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Holothuria_sanctori",
+    "https://en.wikipedia.org/wiki/Holothuria_sanctori",
+    "https://redpromar.org/species/100316",
+    "https://fr.wikipedia.org/wiki/Holothurie"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Los pepinos de mar son inofensivos, aunque algunos tienen toxinas."
+   },
+   "avistamientos": 245
+  },
+  "211": {
+   "donde": "Arrecifes, hasta unos 30 m.",
+   "hace": "De día se esconde entre piedras y cascajo.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Euapta_lappa",
+    "https://redpromar.org/species/100238",
+    "https://fr.wikipedia.org/wiki/Holothurie"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Los pepinos de mar son inofensivos, aunque algunos tienen toxinas."
+   },
+   "avistamientos": 121
+  },
+  "212": {
+   "donde": "Costas rocosas, de 0 a 30 m.",
+   "come": "Algas, sobre todo las calcáreas incrustantes.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Arbacia_lixula",
+    "https://redpromar.org/species/100408",
+    "https://fr.wikipedia.org/wiki/Arbacia_lixula"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Si se pisa, sus púas se clavan y se rompen en la herida."
+   },
+   "avistamientos": 134
+  },
+  "213": {
+   "donde": "Rocas y praderas, hasta 20 m; a veces en charcos.",
+   "hace": "Suele comer de noche.",
+   "come": "Algas y plantas marinas.",
+   "estado": "si",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Paracentrotus_lividus",
+    "https://en.wikipedia.org/wiki/Sea_urchin",
+    "https://redpromar.org/species/100111"
+   ],
+   "peligro": {
+    "nivel": "hiere",
+    "texto": "Las púas de los erizos se clavan y se rompen con facilidad: no apoyes las manos."
+   },
+   "avistamientos": 153,
+   "mesa": "Sus gónadas se consideran un manjar en España y otros países mediterráneos."
+  },
+  "214": {
+   "donde": "Rocas con algas, grava y praderas, en zonas abrigadas; casi siempre hasta 30 m.",
+   "come": "Algas, sobre todo calcáreas, y restos.",
+   "estado": "si",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Sphaerechinus_granularis",
+    "https://redpromar.org/species/100227",
+    "https://fr.wikipedia.org/wiki/Sphaerechinus_granularis",
+    "https://en.wikipedia.org/wiki/Sphaerechinus"
+   ],
+   "peligro": {
+    "nivel": "inofensiva",
+    "texto": "Sus púas no son muy puntiagudas y no suponen peligro para las personas."
+   },
+   "avistamientos": 147,
+   "mesa": "Sus gónadas se consideran un manjar en Italia, Provenza y Cataluña, aunque se aprecia menos que otros erizos."
+  },
+  "215": {
+   "donde": "Desde la bajamar hasta unos 200 m; se conoce sobre todo del noroeste de Europa.",
+   "come": "Atrapa partículas del agua.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Antedon_bifida",
+    "https://redpromar.org/species/100033",
+    "https://it.wikipedia.org/wiki/Antedon_bifida"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 166,
+   "hace": "Convive con un pequeño gusano que vive sobre ella."
+  },
+  "216": {
+   "donde": "Hasta 50 m.",
+   "come": "Sobre todo hidroideos del género Eudendrium.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Flabellina_affinis",
+    "https://redpromar.org/species/100049",
+    "https://en.wikipedia.org/wiki/Nudibranch"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Algunas babosas que comen hidroideos guardan sus células urticantes. No he encontrado dato de esta especie."
+   },
+   "avistamientos": 370
+  },
+  "217": {
+   "donde": "Flota boca arriba en mar abierto.",
+   "come": "Carabelas portuguesas y otros animales flotantes urticantes.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Glaucus_atlanticus",
+    "https://redpromar.org/species/100539"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Guarda las células urticantes de sus presas: la picadura puede ser muy dolorosa y peligrosa. No la cojas."
+   },
+   "avistamientos": 106
+  },
+  "218": {
+   "donde": "Desde aguas someras hasta unos 275 m.",
+   "come": "Esponjas.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Umbraculum_umbraculum",
+    "https://redpromar.org/species/100730"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 323
+  },
+  "219": {
+   "come": "La esponja amarilla Aplysina aerophoba.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Tylodina_perversa",
+    "https://redpromar.org/species/100263",
+    "https://fr.wikipedia.org/wiki/Tylodina_perversa"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 227,
+   "donde": "De la superficie a unos 15 m, a veces más."
+  },
+  "220": {
+   "come": "Es un caracol depredador.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Conus_pulcher",
+    "https://redpromar.org/species/100002",
+    "https://de.wikipedia.org/wiki/Schmetterlingskegel",
+    "https://nl.wikipedia.org/wiki/Conus_pulcher"
+   ],
+   "peligro": {
+    "nivel": "venenosa",
+    "texto": "Todos los conos son venenosos y pueden picar a las personas. No cojas ejemplares vivos."
+   },
+   "avistamientos": 278,
+   "donde": "De la zona de mareas a unos 50 m, en arena o fondos duros.",
+   "hace": "Pica y paraliza a sus presas con un arpón venenoso."
+  },
+  "221": {
+   "donde": "De 0,3 a 110 m.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Charonia_variegata",
+    "https://redpromar.org/species/100314",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html",
+    "https://de.wikipedia.org/wiki/Atlantische_Tritonschnecke"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 196,
+   "come": "Sobre todo equinodermos, como estrellas y erizos."
+  },
+  "222": {
+   "donde": "Rocas, bajo piedras, y praderas, normalmente hasta 25 m.",
+   "come": "Algas.",
+   "estado": "protegida",
+   "mesa": "Su captura está prohibida en Canarias.",
+   "nota": "Su carne es muy apreciada, y eso ha reducido sus poblaciones en algunos lugares.",
+   "fuentes": [
+    "https://es.wikipedia.org/wiki/Haliotis_tuberculata",
+    "https://en.wikipedia.org/wiki/Green_ormer",
+    "https://redpromar.org/species/100083",
+    "https://www.gobiernodecanarias.org/pesca/temas/especies_captura_prohibida/moluscos_crust_pesces.html"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 156
+  },
+  "223": {
+   "come": "Depredador: bivalvos, bellotas de mar y lapas.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Stramonita_haemastoma",
+    "https://redpromar.org/species/100280"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 161
+  },
+  "224": {
+   "donde": "Lugares con luz; sobre todo en el Mediterráneo y el Atlántico cercano.",
+   "hace": "Forma colonias de tubos amarillos de hasta 1 m.",
+   "come": "Filtra bacterias, algas microscópicas y restos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Aplysina_aerophoba",
+    "https://redpromar.org/species/100199"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 303
+  },
+  "225": {
+   "donde": "Aguas abrigadas con muchos nutrientes, hasta 30 m.",
+   "hace": "Vive en un tubo y esconde dentro su penacho.",
+   "come": "Filtra bacterias, plancton y partículas.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Sabella_spallanzanii",
+    "https://redpromar.org/species/100006"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 138
+  },
+  "226": {
+   "donde": "Aguas someras y cálidas, junto a rocas y corales.",
+   "come": "Carnívoro: esponjas, corales, moluscos y gusanos.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Eurythoe_complanata",
+    "https://en.wikipedia.org/wiki/Amphinomidae",
+    "https://redpromar.org/species/100054",
+    "https://pt.wikipedia.org/wiki/Eurythoe_complanata"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus sedas llevan una toxina que pica. No lo toques."
+   },
+   "avistamientos": 66,
+   "hace": "Lento, nocturno y huye de la luz."
+  },
+  "227": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100196",
+    "https://en.wikipedia.org/wiki/Anthozoa",
+    "https://es.wikipedia.org/wiki/Leptogorgia"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Como todos los corales y anémonas, tiene células urticantes; no he encontrado si afectan a las personas."
+   },
+   "avistamientos": 216,
+   "donde": "Las gorgonias de su género viven tanto en aguas someras como profundas.",
+   "come": "Las de su género capturan plancton diminuto con sus pólipos."
+  },
+  "228": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100239",
+    "https://en.wikipedia.org/wiki/Anthozoa",
+    "https://es.wikipedia.org/wiki/Leptogorgia"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Como todos los corales y anémonas, tiene células urticantes; no he encontrado si afectan a las personas."
+   },
+   "avistamientos": 206,
+   "donde": "Las gorgonias de su género viven tanto en aguas someras como profundas.",
+   "come": "Las de su género capturan plancton diminuto con sus pólipos."
+  },
+  "229": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100094",
+    "https://en.wikipedia.org/wiki/Anthozoa"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Como todos los corales y anémonas, tiene células urticantes; no he encontrado si afectan a las personas."
+   },
+   "avistamientos": 159
+  },
+  "230": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100305",
+    "https://en.wikipedia.org/wiki/Anthozoa",
+    "https://it.wikipedia.org/wiki/Dendrophyllia_ramea"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Como todos los corales y anémonas, tiene células urticantes; no he encontrado si afectan a las personas."
+   },
+   "avistamientos": 112,
+   "donde": "Aguas relativamente profundas, de 25 a 300 m."
+  },
+  "231": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100053",
+    "https://en.wikipedia.org/wiki/Tube-dwelling_anemone"
+   ],
+   "peligro": {
+    "nivel": "urticante",
+    "texto": "Sus tentáculos son venenosos, como los de las demás anémonas de tubo. No la toques."
+   },
+   "avistamientos": 315
+  },
+  "232": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/103589",
+    "https://en.wikipedia.org/wiki/Anthozoa"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "Como todos los corales y anémonas, tiene células urticantes; no he encontrado si afectan a las personas."
+   },
+   "avistamientos": 106
+  },
+  "233": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Gnathophyllum_elegans",
+    "https://redpromar.org/species/100327",
+    "https://fr.wikipedia.org/wiki/Gnathophyllum_elegans",
+    "https://it.wikipedia.org/wiki/Gnathophyllum_elegans"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 274,
+   "donde": "Cuevas y grietas rocosas, de la superficie a unos 40 m.",
+   "hace": "Nocturno.",
+   "come": "Restos orgánicos, pequeños moluscos y gusanos."
+  },
+  "234": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Stenopus_spinosus",
+    "https://redpromar.org/species/100336",
+    "https://it.wikipedia.org/wiki/Stenopus_spinosus"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 98,
+   "donde": "Fondos duros y cuevas, desde 10–15 m hasta mucho más hondo.",
+   "hace": "Prefiere la sombra; nocturno.",
+   "come": "Gusanos, larvas, moluscos y otros crustáceos."
+  },
+  "235": {
+   "donde": "Grietas y cuevas de costas rocosas y arrecifes, casi siempre a menos de 10 m.",
+   "hace": "Nocturno: de día se esconde, a veces en gran número.",
+   "come": "Probablemente restos orgánicos y pequeños invertebrados.",
+   "estado": "nodato",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Cinetorhynchus_rigens",
+    "https://redpromar.org/species/100351"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 139
+  },
+  "236": {
+   "estado": "nodato",
+   "fuentes": [
+    "https://redpromar.org/species/100222",
+    "https://en.wikipedia.org/wiki/Xanthidae",
+    "https://de.wikipedia.org/wiki/Platypodiella"
+   ],
+   "peligro": {
+    "nivel": "toxica",
+    "texto": "Es de la familia de los xántidos, con cangrejos muy venenosos al comerlos; el cocinado no elimina su toxina."
+   },
+   "avistamientos": 102,
+   "donde": "Los cangrejos de su género viven entre 0 y 37 m.",
+   "hace": "Los de su género conviven con anémonas coloniales del género Palythoa."
+  },
+  "237": {
+   "donde": "Arrecifes rocosos y de coral, de 5 a 201 m.",
+   "hace": "Se esconde en pequeñas grietas.",
+   "estado": "nodato",
+   "nota": "En muchas guías aparece como Enoplometopus antillensis.",
+   "fuentes": [
+    "https://en.wikipedia.org/wiki/Enoplometopus_antillensis",
+    "https://redpromar.org/species/100153",
+    "https://www.marinespecies.org/aphia.php?p=taxdetails&id=383037"
+   ],
+   "peligro": {
+    "nivel": "nodato",
+    "texto": "No he encontrado datos sobre peligro para las personas."
+   },
+   "avistamientos": 186
+  }
+ }
+}

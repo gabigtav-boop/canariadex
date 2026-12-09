@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060d10">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Canariadex">
+  <title>Canariadex · Atlas Marino de Canarias</title>
+
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+  <!-- ==================== CABECERA ==================== -->
+  <header class="topbar">
+    <a class="brand" href="#atlas" onclick="switchView('atlas'); return false;" aria-label="Canariadex, inicio">
+      <svg class="brand-mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="16" cy="16" r="13.5" opacity="0.45"/>
+        <path d="M7.5 16c3.8-4.5 9.8-5.5 14.5-1.8L25.5 12v8L22 17.8C17.3 21.5 11.3 20.5 7.5 16Z"/>
+        <circle cx="12.5" cy="15.2" r="0.9" fill="currentColor" stroke="none"/>
+      </svg>
+      <span class="brand-title">Canariadex</span>
+    </a>
+
+    <div class="topbar-right">
+      <div class="progress-mini" title="Progreso del atlas">
+        <span class="progress-count"><strong id="hdr-seen">0</strong> de <span id="hdr-total"></span><span class="progress-word"> avistadas</span></span>
+        <div class="progress-track"><div id="hdr-bar" class="progress-fill"></div></div>
+      </div>
+
+      <nav class="nav-tabs" aria-label="Vistas principales">
+        <button id="tab-atlas" type="button" aria-pressed="true" onclick="switchView('atlas')">Dex</button>
+        <button id="tab-identify" type="button" aria-pressed="false" onclick="switchView('identify')">Identificar</button>
+        <button id="tab-collection" type="button" aria-pressed="false" onclick="switchView('collection')">Colección</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ==================== BARRA DE CAMPO ==================== -->
+  <div id="fieldbar" class="fieldbar">
+    <div class="fieldbar-row">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="9" cy="9" r="6"/>
+          <path d="M13.5 13.5L17.5 17.5" stroke-linecap="round"/>
+        </svg>
+        <input id="search-input" class="search-input" type="search" placeholder="Nombre o número" aria-label="Buscar por nombre o número" autocomplete="off">
+        <button id="search-clear" class="search-clear" type="button" hidden onclick="clearSearch()" aria-label="Limpiar búsqueda">×</button>
+      </div>
+
+      <div id="cat-strip" class="cat-strip" role="group" aria-label="Categorías biológicas"></div>
+
+      <div class="fieldbar-actions">
+        <button id="btn-filters" type="button" class="filter-toggle" aria-expanded="false" onclick="toggleFiltersDrawer()">
+          <span>Filtros</span>
+          <span id="filter-dot" class="filter-dot" hidden></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="filters-drawer" class="filters-drawer" hidden>
+      <div>
+        <span class="micro filter-group-label">Estado</span>
+        <div id="chips-status" class="chip-list"></div>
+      </div>
+      <div>
+        <span class="micro filter-group-label">Rareza</span>
+        <div id="chips-rarity" class="chip-list"></div>
+      </div>
+      <div>
+        <span class="micro filter-group-label">Hábitat</span>
+        <div id="chips-habitat" class="chip-list"></div>
+      </div>
+      <div>
+        <span class="micro filter-group-label">Actividad</span>
+        <div id="chips-activity" class="chip-list"></div>
+      </div>
+      <div>
+        <span class="micro filter-group-label">Rasgos</span>
+        <div id="chips-traits" class="chip-list"></div>
+      </div>
+      <div class="filters-footer">
+        <span id="drawer-count" class="micro"></span>
+        <button type="button" class="reset-link" onclick="resetFilters()">Restablecer filtros</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="mobile-backdrop" class="mobile-backdrop" onclick="closeMobileSheet()"></div>
+
+  <!-- ==================== VISTA 1: DEX (VITRINA DIVIDIDA) ==================== -->
+  <main id="view-atlas" class="atlas-layout">
+    <section class="catalog-pane" aria-label="Catálogo de especímenes">
+      <p id="catalog-count" class="catalog-meta" hidden></p>
+      <div id="catalog-container"></div>
+    </section>
+
+    <div id="split" class="split">
+      <div class="split-grip">
+        <button type="button" id="split-left"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+        <button type="button" id="split-right"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
+    </div>
+
+    <aside id="vitrina-pane" class="vitrina-pane" aria-label="Vitrina del espécimen">
+      <div class="vitrina-topbar">
+        <div class="vitrina-nav">
+          <span id="v-num"></span>
+          <button type="button" onclick="stepSpecimen(-1)" title="Anterior (flecha izquierda)" aria-label="Especie anterior"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+          <button type="button" onclick="stepSpecimen(1)" title="Siguiente (flecha derecha)" aria-label="Especie siguiente"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+        </div>
+        <button type="button" class="vitrina-close" onclick="closeMobileSheet()">Cerrar</button>
+      </div>
+
+      <div class="vitrina-scroll">
+        <!-- Escena SaltyMar: nombre arriba, lámina sobre el mar y cifras abajo -->
+        <div id="stage" class="stage-wrap">
+          <canvas id="sea-canvas" class="sea-canvas" aria-hidden="true"></canvas>
+
+          <div class="stage-head">
+            <p id="v-cat" class="micro specimen-kicker"></p>
+            <h2 id="v-name" class="specimen-title"></h2>
+            <p id="v-sci" class="specimen-sci"></p>
+          </div>
+
+          <div class="stage-scene">
+            <div class="stage-tilt">
+              <div id="specimen-art" class="specimen-art">
+                <img id="specimen-img" class="specimen-img" alt="" draggable="false" hidden>
+                <canvas id="specimen-canvas" class="specimen-canvas" aria-hidden="true"></canvas>
+                <div id="specimen-fallback" class="specimen-fallback" hidden></div>
+              </div>
+            </div>
+            <span id="stage-lock" class="lock stage-lock" aria-hidden="true"></span>
+            <div id="stage-badge" class="stage-badge" hidden>Dibujo orientativo · lámina pendiente</div>
+            <button id="btn-zoom" type="button" class="stage-zoom" onclick="openLightbox()" hidden aria-label="Ver la lámina a pantalla completa"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 3.5h4.5V8M8 16.5H3.5V12M16.5 3.5l-5 5M3.5 16.5l5-5"/></svg></button>
+          </div>
+
+          <dl class="cifras">
+            <div><dt class="micro">Profundidad</dt><dd><span id="v-depth" class="cifra"></span><small id="v-habitat"></small></dd></div>
+            <div><dt class="micro">Rareza</dt><dd><span id="v-rarity" class="cifra"></span><small id="v-activity"></small></dd></div>
+            <div><dt class="micro">¿Es peligrosa?</dt><dd><span id="v-peligro" class="cifra veredicto"></span><small id="v-peligro-text"></small></dd></div>
+            <div><dt class="micro">¿Se come?</dt><dd><span id="v-estado" class="cifra veredicto"></span></dd></div>
+          </dl>
+        </div>
+
+        <!-- Ficha naturalista -->
+        <div class="specimen-body">
+          <!-- Acciones: arriba de la ficha en pantalla ancha; en el móvil bajan a una barra fija (placeActions en app.js) -->
+          <div id="specimen-actions" class="specimen-actions">
+            <button id="btn-seen" type="button" class="btn btn-primary" onclick="toggleSeenCurrent()"></button>
+            <button id="btn-shiny" type="button" class="btn btn-shiny" hidden aria-pressed="false" onclick="toggleShinyCurrent()"></button>
+            <button id="btn-compare" type="button" class="btn btn-compare" onclick="Comparar.openFor(selectedId)" aria-label="Comparar con otras especies"></button>
+          </div>
+          <div id="v-tags" class="tags-row" hidden></div>
+          <p id="v-desc" class="specimen-desc"></p>
+          <p id="v-nota" class="ficha-nota" hidden></p>
+
+          <section id="v-parecidas" class="ficha-block" aria-labelledby="h-parecidas" hidden>
+            <h3 id="h-parecidas">Se parece a</h3>
+            <p id="v-parecidas-lead" class="ficha-text look-lead" hidden></p>
+            <p id="v-parecidas-aviso" class="ficha-aviso" hidden></p>
+            <ul id="v-parecidas-list" class="look-list"></ul>
+            <p id="v-parecidas-nota" class="id-hint" hidden></p>
+          </section>
+
+          <div id="v-ficha" hidden>
+            <section class="ficha-block" aria-labelledby="h-vida">
+              <h3 id="h-vida">Cómo vive</h3>
+              <dl class="ficha-rows">
+                <div><dt class="micro">Dónde se suele encontrar</dt><dd id="v-donde"></dd></div>
+                <div><dt class="micro">Comportamiento</dt><dd id="v-hace"></dd></div>
+                <div><dt class="micro">Alimentación</dt><dd id="v-come"></dd></div>
+              </dl>
+            </section>
+
+            <section class="ficha-block" aria-labelledby="h-mesa">
+              <h3 id="h-mesa">En la mesa</h3>
+              <p id="v-mesa" class="ficha-text"></p>
+              <dl class="ficha-rows">
+                <div id="v-sabor-row"><dt class="micro">Sabor y cocina</dt><dd id="v-sabor"></dd></div>
+              </dl>
+              <p id="v-aviso" class="ficha-aviso" hidden></p>
+            </section>
+          </div>
+
+          <div id="v-symbiosis" class="section-divider" hidden>
+            <span class="micro">Simbiosis y asociaciones</span>
+            <div id="v-symbiosis-links" class="symbiosis-list"></div>
+          </div>
+
+          <div class="section-divider">
+            <label for="v-note" class="micro">Cuaderno de campo</label>
+            <textarea id="v-note" class="note-area" placeholder="Anota lugar, profundidad, comportamiento o detalles del avistamiento…"></textarea>
+            <span id="v-note-saved" class="note-saved"></span>
+          </div>
+
+          <details id="v-fuentes" class="fuentes section-divider" hidden>
+            <summary class="micro">Fuentes de esta ficha</summary>
+            <ul id="v-fuentes-list"></ul>
+            <p id="v-fuentes-fecha"></p>
+          </details>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- ==================== VISTA 3: IDENTIFICAR ==================== -->
+  <section id="view-identify" class="identify-view" hidden aria-label="Identificar una especie">
+    <div class="id-ask">
+      <h2>¿Qué has visto?</h2>
+      <div id="id-questions"></div>
+    </div>
+    <div id="id-results" class="id-results" aria-live="polite"></div>
+    <button type="button" id="id-jump" class="btn id-jump" hidden></button>
+  </section>
+
+  <!-- ==================== VISTA 2: COLECCIÓN ==================== -->
+  <section id="view-collection" class="collection-view" hidden aria-label="Resumen de colección">
+    <div class="col-block">
+      <div class="col-head">
+        <h2>Tu colección</h2>
+        <span class="micro">Se guarda en este dispositivo</span>
+      </div>
+      <div id="col-kpis" class="col-summary"></div>
+      <p id="col-art-progress" class="art-progress"></p>
+      <p id="col-offline" class="art-progress"></p>
+      <button type="button" id="btn-offline" class="btn offline-btn" hidden onclick="saveAllArt()"></button>
+    </div>
+
+    <div class="col-block">
+      <div class="col-head">
+        <h2>Por grupo</h2>
+        <span class="micro">Pulsa un grupo para verlo en la Dex</span>
+      </div>
+      <div id="col-categories" class="cat-progress-list"></div>
+    </div>
+
+    <div class="col-block">
+      <div class="col-head"><h2>Por rareza</h2></div>
+      <div id="col-rarities" class="rarity-list"></div>
+    </div>
+
+    <div class="col-block">
+      <div class="col-head">
+        <h2>Hitos</h2>
+        <span id="medals-count" class="micro"></span>
+      </div>
+      <div id="col-medals" class="medals-grid"></div>
+    </div>
+
+    <div class="col-block">
+      <div class="col-head">
+        <h2>Copia de seguridad</h2>
+      </div>
+      <div class="backup-row">
+        <button type="button" class="btn" onclick="exportJSON()">Exportar JSON</button>
+        <label class="btn" style="cursor:pointer;">
+          Importar JSON
+          <input type="file" accept=".json,application/json" onchange="importJSON(event)" hidden>
+        </label>
+        <button type="button" class="btn" onclick="loadDemoSample()">Cargar muestra demo</button>
+        <button type="button" class="btn btn-danger" onclick="requestReset()">Reiniciar datos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PANTALLA COMPLETA, CONFIRMACIÓN Y TOAST ==================== -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-name">
+    <button type="button" id="lb-close" class="lightbox-close" onclick="closeLightbox()">Cerrar</button>
+    <div id="lb-frame" class="lightbox-frame">
+      <img id="lb-img" alt="" draggable="false">
+    </div>
+    <div class="lightbox-caption">
+      <span id="lb-name" class="lightbox-name"></span>
+      <span id="lb-sci" class="specimen-sci"></span>
+    </div>
+  </div>
+
+  <div id="modal-confirm" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="confirm-box">
+      <h3 id="confirm-title">Confirmar</h3>
+      <p id="confirm-msg"></p>
+      <div class="confirm-actions">
+        <button type="button" class="btn" onclick="closeConfirm()">Cancelar</button>
+        <button type="button" id="confirm-ok" class="btn btn-danger">Confirmar</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast-wrap" class="toast-wrap" aria-live="polite"></div>
+
+  <div id="compare" class="compare" role="dialog" aria-modal="true" aria-labelledby="cmp-title" hidden>
+    <div class="compare-top">
+      <h2 id="cmp-title">Comparar</h2>
+      <button type="button" id="cmp-close" class="btn">Cerrar</button>
+    </div>
+    <div class="compare-scroll">
+      <div id="cmp-add" class="compare-add">
+        <label for="cmp-input" class="micro">Añadir especie (hasta tres)</label>
+        <input id="cmp-input" type="search" autocomplete="off" placeholder="Escribe un nombre">
+        <div id="cmp-suggest" class="chip-list"></div>
+      </div>
+      <p id="cmp-hint" class="id-hint"></p>
+      <div id="cmp-body" class="compare-body"></div>
+    </div>
+  </div>
+
+  <script src="js/silhouettes.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/animacion.js"></script>
+  <script src="js/vitrina.js"></script>
+  <script src="js/descubrir.js"></script>
+  <script src="js/identificar.js"></script>
+  <script src="js/comparar.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

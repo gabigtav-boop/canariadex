@@ -230,14 +230,12 @@ input, textarea { font: inherit; color: inherit; }
 /* Candado: anillo fino de vidrio con el candado de línea. El arco gira sobre su pata derecha al abrirse. */
 .lock {
   position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%;
-  display: grid; place-items: center; border-radius: 50%;
+  display: grid; place-items: center;
   color: var(--ion);
-  border: 1px solid rgba(173, 216, 239, 0.4);
-  background: radial-gradient(circle at 50% 28%, rgba(173, 216, 239, 0.12), rgba(6, 13, 16, 0.6) 72%);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 0 0 4px rgba(173, 216, 239, 0.045), 0 6px 18px rgba(0, 0, 0, 0.35);
+  filter: drop-shadow(0 0 6px rgba(173, 216, 239, 0.45));
   pointer-events: none;
 }
-.lock svg { width: 54%; height: 54%; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.lock svg { width: 70%; height: 70%; overflow: visible; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .lock .lock-shackle { transform-box: view-box; transform-origin: 15.75px 11px; }
 .lock circle.lock-key { fill: currentColor; stroke: none; }
 .lock .lock-body { fill: rgba(173, 216, 239, 0.06); }
@@ -270,28 +268,8 @@ input, textarea { font: inherit; color: inherit; }
 .plate-sci { margin-top: 3px; font-size: 14px; font-style: italic; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .plate-meta { display: flex; justify-content: space-between; gap: 8px; margin-top: 10px; font-size: 12.5px; color: var(--ink-2); }
 .plate-meta .num { font-size: 12.5px; font-weight: 400; color: var(--ink-2); white-space: nowrap; }
-.rarity-inline { display: inline-flex; align-items: center; gap: 8px; color: var(--r-color); }
-.rarity-inline::before {
-  content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--r-color); flex: none;
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--r-color) 18%, transparent), 0 0 10px color-mix(in srgb, var(--r-color) 55%, transparent);
-}
-/* En la Dex, la rareza va en una píldora teñida de su color */
-.plate-meta .rarity-inline {
-  gap: 7px; padding: 2px 10px 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 500; letter-spacing: 0.02em;
-  background: color-mix(in srgb, var(--r-color) 12%, transparent);
-  border: 1px solid color-mix(in srgb, var(--r-color) 32%, transparent);
-}
-.plate-meta .rarity-inline::before { width: 6px; height: 6px; box-shadow: 0 0 6px color-mix(in srgb, var(--r-color) 70%, transparent); }
-/* Legendario: oro con un brillo fijo en el texto */
-.rarity-inline[data-rarity="legendario"] {
-  background-image: linear-gradient(100deg, var(--r-color) 20%, #fff1c9 50%, var(--r-color) 80%);
-  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-}
-.plate-meta .rarity-inline[data-rarity="legendario"] {
-  background-image: linear-gradient(100deg, var(--r-color) 20%, #fff1c9 50%, var(--r-color) 80%), linear-gradient(color-mix(in srgb, var(--r-color) 12%, transparent), color-mix(in srgb, var(--r-color) 12%, transparent));
-  -webkit-background-clip: text, padding-box; background-clip: text, padding-box;
-  box-shadow: 0 0 14px color-mix(in srgb, var(--r-color) 22%, transparent);
-}
+.rarity-inline { display: inline-flex; align-items: center; gap: 8px; }
+.rarity-inline::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--r-color); flex: none; }
 
 /* Vista Índice */
 
@@ -597,7 +575,7 @@ input, textarea { font: inherit; color: inherit; }
 .cat-p-art { width: 84px; height: 52px; display: grid; grid-template-rows: 52px; place-items: center; flex: none; }
 .cat-p-art > * { width: 100%; height: 100%; min-height: 0; }
 .cat-p-art { position: relative; overflow: hidden; }
-.cat-p-art > .lock { width: 18px; height: 18px; left: auto; top: auto; right: 3px; bottom: 3px; translate: none; box-shadow: none; }
+.cat-p-art > .lock { width: 20px; height: 20px; left: auto; top: auto; right: 2px; bottom: 2px; translate: none; }
 .cat-p-art.is-hidden .thumb { padding: 8% 10%; }
 .cat-p-body { flex: 1; min-width: 0; }
 .cat-p-name { display: block; font-size: 19px; font-weight: 300; line-height: 1.2; }

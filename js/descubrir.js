@@ -85,7 +85,7 @@ const Descubrir = (() => {
 
   /* ------------------------------------------------------------ Piezas del desbloqueo */
   const EASE = 'cubic-bezier(0.2, 0.7, 0.2, 1)';
-  const UNLOCK_AT = 640;           // ms: el candado ya está abierto y empieza a verse la especie
+  const UNLOCK_AT = 420;           // ms: el candado ya está abierto y empieza a verse la especie
 
   // El candado se abre: un leve pulso, el arco sube, gira sobre su pata derecha y el candado se va.
   // El color pasa de ion a coral al soltarse, como un «clic».
@@ -93,26 +93,27 @@ const Descubrir = (() => {
     const shackle = lock.querySelector('.lock-shackle');
     const anims = [
       lock.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.07)', offset: 0.3 }, { transform: 'scale(1)' }],
-        { duration: 420, easing: 'ease-out' }),
-      lock.animate([{ color: 'var(--ion)' }, { color: 'var(--coral)' }], { duration: 160, delay: 300, easing: 'ease-out', fill: 'forwards' }),
-      lock.animate([{ opacity: 1, transform: 'translateY(0) scale(1)' }, { opacity: 0, transform: 'translateY(-10px) scale(1.1)' }],
-        { duration: 420, delay: UNLOCK_AT + 140, easing: EASE, fill: 'forwards' })
+        { duration: 300, easing: 'ease-out' }),
+      lock.animate([{ color: 'var(--ion)' }, { color: 'var(--coral)' }], { duration: 120, delay: 200, easing: 'ease-out', fill: 'forwards' }),
+      lock.animate([{ opacity: 1, transform: 'translateY(0) scale(1)' }, { opacity: 0, transform: 'translateY(-8px) scale(1.1)' }],
+        { duration: 320, delay: UNLOCK_AT + 80, easing: EASE, fill: 'forwards' })
     ];
     if (shackle) anims.push(shackle.animate([
       { transform: 'translateY(0) scaleX(1)' },
       { transform: 'translateY(-2.6px) scaleX(1)', offset: 0.34 },
       { transform: 'translateY(-2.6px) scaleX(-1)' }
-    ], { duration: 560, delay: 90, easing: EASE, fill: 'forwards' }));
+    ], { duration: 400, delay: 60, easing: EASE, fill: 'forwards' }));
     return anims;
   }
 
-  // La especie sale de la silueta: de negro con filo de luz a su color, con un leve brillo de paso
+  // La especie sale de la silueta: de negro con filo de luz a su color, con un leve brillo de paso.
+  // Sin cambiar de tamaño (pedido por el usuario: la foto no debe encogerse).
   function toColor(el) {
     return el.animate([
-      { filter: 'brightness(0) drop-shadow(0 0 1px rgba(173, 216, 239, 0.7))', transform: 'scale(0.98)' },
-      { filter: 'brightness(1.16) drop-shadow(0 0 8px rgba(173, 216, 239, 0.3))', transform: 'scale(1.004)', offset: 0.55 },
-      { filter: 'brightness(1) drop-shadow(0 0 0 rgba(173, 216, 239, 0))', transform: 'scale(1)' }
-    ], { duration: 950, delay: UNLOCK_AT, easing: EASE, fill: 'backwards' });
+      { filter: 'brightness(0) drop-shadow(0 0 1px rgba(173, 216, 239, 0.7))' },
+      { filter: 'brightness(1.16) drop-shadow(0 0 8px rgba(173, 216, 239, 0.3))', offset: 0.55 },
+      { filter: 'brightness(1) drop-shadow(0 0 0 rgba(173, 216, 239, 0))' }
+    ], { duration: 700, delay: UNLOCK_AT, easing: EASE, fill: 'backwards' });
   }
 
   // Partículas: puntos de luz que suben desde el animal y se apagan (unos pocos en coral, u oro si es Shiny)
@@ -121,7 +122,7 @@ const Descubrir = (() => {
     glow.className = 'reveal-glow';
     layer.append(glow);
     glow.animate([{ opacity: 0, transform: 'scale(0.6)' }, { opacity: 1, offset: 0.3 }, { opacity: 0, transform: 'scale(1.2)' }],
-      { duration: 1000, delay: UNLOCK_AT, easing: 'ease-out', fill: 'both' });
+      { duration: 800, delay: UNLOCK_AT, easing: 'ease-out', fill: 'both' });
     for (let i = 0; i < n; i++) {
       const p = document.createElement('i');
       const a = (i / n) * Math.PI * 2 + Math.random() * 0.5;
@@ -136,7 +137,7 @@ const Descubrir = (() => {
         { transform: 'translate(0, 0) scale(0.4)', opacity: 0 },
         { opacity: 1, offset: 0.2 },
         { transform: `translate(${dx.toFixed(1)}px, ${dy.toFixed(1)}px) scale(1)`, opacity: 0 }
-      ], { duration: 850 + Math.random() * 450, delay: UNLOCK_AT + 40 + Math.random() * 220, easing: EASE, fill: 'both' });
+      ], { duration: 700 + Math.random() * 350, delay: UNLOCK_AT + 30 + Math.random() * 160, easing: EASE, fill: 'both' });
     }
   }
 
@@ -161,7 +162,7 @@ const Descubrir = (() => {
     art.append(layer);
     openLock(lock);
     burst(layer, { gold: Boolean(plate.querySelector('.shiny-glyph')) });
-    setTimeout(() => layer.remove(), UNLOCK_AT + 1800);
+    setTimeout(() => layer.remove(), UNLOCK_AT + 1300);
   }
 
   /* ------------------------------------------------------------ Desbloqueo en la ficha */
@@ -194,7 +195,7 @@ const Descubrir = (() => {
     scene.append(stageLayer);
     stageAnims = [...openLock(lock), toColor(art)];
     burst(stageLayer, { n: 26, rx: 34, ry: 30, reach: 1.7, gold: document.getElementById('btn-shiny')?.getAttribute('aria-pressed') === 'true' });
-    stageTimer = setTimeout(clearStage, UNLOCK_AT + 1800);
+    stageTimer = setTimeout(clearStage, UNLOCK_AT + 1300);
   }
 
   /* ------------------------------------------------------------ Destello del botón «Avistada» */

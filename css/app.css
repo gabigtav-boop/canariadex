@@ -224,9 +224,8 @@ input, textarea { font: inherit; color: inherit; }
 :is(.plate-art, .cat-p-art).is-hidden .thumb, :is(.plate-art, .cat-p-art).is-hidden > svg {
   position: relative;
   opacity: 0.94;
-  filter: brightness(0) drop-shadow(0 0 0.6px rgba(173, 216, 239, 0.75)) drop-shadow(0 -2px 6px rgba(173, 216, 239, 0.16));
+  filter: brightness(0) drop-shadow(0 0 1px rgba(173, 216, 239, 0.7));
 }
-.plate-art.is-hidden .thumb { padding: 10% 13% 12%; }
 /* Candado: anillo fino de vidrio con el candado de línea. El arco gira sobre su pata derecha al abrirse. */
 .lock {
   position: absolute; z-index: 2; left: 50%; top: 50%; translate: -50% -50%;
@@ -380,9 +379,12 @@ input, textarea { font: inherit; color: inherit; }
 /* El movimiento lo pone el lienzo animado; sin él, la imagen se pinta fija y sin escalar */
 .specimen-art { position: absolute; inset: 0; cursor: pointer; }
 .specimen-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; -webkit-user-select: none; user-select: none; }
-.specimen-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: none; pointer-events: none; }
+/* 1 / 0,94 (FILL de animacion.js): el animal en movimiento mide lo mismo que la foto fija, sin encogerse */
+.specimen-canvas { position: absolute; left: -3.1915%; top: -3.1915%; width: 106.383%; height: 106.383%; display: none; pointer-events: none; }
+.specimen-img.is-loading { opacity: 0; }
 .specimen-art.animated .specimen-canvas { display: block; }
 .specimen-art.animated .specimen-img { opacity: 0; }
+.specimen-art.animated .specimen-ph { display: none; }
 .specimen-fallback { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
 .specimen-fallback svg { width: 72%; height: 100%; max-width: 300px; animation: idle 6s ease-in-out infinite; }
 @keyframes idle { 50% { translate: 0 -6px; } }
@@ -576,7 +578,6 @@ input, textarea { font: inherit; color: inherit; }
 .cat-p-art > * { width: 100%; height: 100%; min-height: 0; }
 .cat-p-art { position: relative; overflow: hidden; }
 .cat-p-art > .lock { width: 20px; height: 20px; left: auto; top: auto; right: 2px; bottom: 2px; translate: none; }
-.cat-p-art.is-hidden .thumb { padding: 8% 10%; }
 .cat-p-body { flex: 1; min-width: 0; }
 .cat-p-name { display: block; font-size: 19px; font-weight: 300; line-height: 1.2; }
 .cat-p-num { display: block; font-size: 12.5px; color: var(--muted); margin: 3px 0 9px; }

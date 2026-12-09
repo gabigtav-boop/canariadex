@@ -1,7 +1,7 @@
 /* Vitrina 2D por capas: lámina recortada y animada (animacion.js), mar de puntos de fondo
    y visor a pantalla completa. Nada reacciona al paso del ratón (pedido por el usuario). */
 const Vitrina = (() => {
-  let stage, img, fallback, lbImg;
+  let stage, img, ph, fallback, lbImg;
 
   const reducedMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -204,6 +204,8 @@ const Vitrina = (() => {
   function showFallback() {
     Animacion.stop();
     img.hidden = true;
+    ph.hidden = true;
+    img.classList.remove('is-loading');
     fallback.hidden = false;
     document.getElementById('btn-zoom').hidden = true;
   }
@@ -216,8 +218,21 @@ const Vitrina = (() => {
     else if (!img.hidden && img.complete && img.naturalWidth) Animacion.start(img, species);
   }
 
-  // src: ruta de la lámina o null · seen: avistada (solo entonces se anima) · fallback: SVG de respaldo
-  function show({ src, seen, alt, fallback: svg, specimen }) {
+  // La lámina nueva ya está lista para pintarse: deja de taparla la miniatura
+  function loaded() {
+    const want = img.getAttribute('src');
+    const done = () => {
+      if (img.getAttribute('src') !== want) return;      // entretanto se eligió otra especie
+      img.classList.remove('is-loading');
+      ph.hidden = true;
+      animate();
+    };
+    (img.decode ? img.decode() : Promise.resolve()).then(done, done);
+  }
+
+  // src: ruta de la lámina o null · thumb: su miniatura, que ocupa su sitio mientras llega · seen: avistada
+  // (solo entonces se anima) · fallback: SVG de respaldo
+  function show({ src, thumb, seen, alt, fallback: svg, specimen }) {
     species = specimen;
     alive = seen;
     stage.classList.toggle('is-still', !seen);
@@ -234,6 +249,11 @@ const Vitrina = (() => {
     const broken = img.complete && !img.naturalWidth;
     if (img.getAttribute('src') !== src || broken) {
       Animacion.stop();
+      // Nunca se ve la especie anterior: la lámina se oculta hasta estar lista y, mientras, se ve su
+      // miniatura (pequeña y casi siempre ya guardada desde la Dex)
+      img.classList.add('is-loading');
+      if (thumb && thumb !== src) { ph.src = thumb; ph.hidden = false; }
+      else ph.hidden = true;
       img.src = src;          // al terminar de cargar se anima
     } else {
       animate();
@@ -256,12 +276,13 @@ const Vitrina = (() => {
   function init() {
     stage = document.getElementById('stage');
     img = document.getElementById('specimen-img');
+    ph = document.getElementById('specimen-ph');
     fallback = document.getElementById('specimen-fallback');
     lbImg = document.getElementById('lb-img');
 
     startSea(document.getElementById('sea-canvas'), { anchor: document.getElementById('specimen-art') });
     Animacion.init(document.getElementById('specimen-art'), document.getElementById('specimen-canvas'), animate);
-    img.addEventListener('load', animate);
+    img.addEventListener('load', loaded);
     img.addEventListener('error', () => { if (img.hasAttribute('src')) showFallback(); });
     document.getElementById('specimen-art').addEventListener('click', () => {
       if (!img.hidden && !stage.classList.contains('is-locked')) window.openLightbox();

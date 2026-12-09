@@ -301,7 +301,8 @@ const Animacion = (() => {
   function resize() {
     if (!gl || !source) return false;
     const ratio = Math.min((window.devicePixelRatio || 1) * SUPERSAMPLE, MAX_RATIO);
-    const width = Math.round(host.clientWidth * ratio), height = Math.round(host.clientHeight * ratio);
+    // El lienzo mide 1/FILL de la lámina (CSS): con el margen, la especie queda del mismo tamaño que la foto fija
+    const width = Math.round(host.clientWidth / FILL * ratio), height = Math.round(host.clientHeight / FILL * ratio);
     if (!width || !height) return false;
     canvas.width = width;
     canvas.height = height;

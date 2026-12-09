@@ -1,7 +1,7 @@
 /* Service worker offline-first.
    - Shell: cache-first. Cambia VERSION para publicar cambios (lo hace scripts/optimizar_imagenes.py).
    - Láminas y miniaturas: stale-while-revalidate, en una caché que sobrevive a las versiones. */
-const VERSION = '6579ae7071';
+const VERSION = '511c505361';
 const SHELL = `canariadex-shell-${VERSION}`;
 const ART = 'canariadex-art';      // el mismo nombre que en js/app.js
 // En el Mac (servidor local) manda lo del disco; la caché solo entra si el servidor está apagado

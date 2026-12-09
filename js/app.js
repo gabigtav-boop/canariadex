@@ -409,7 +409,9 @@ function selectSpecimen(id, openSheetIfMobile = false) {
   }
 
   renderSpecimenPanel();
-  document.querySelectorAll('[data-species]').forEach(el => el.setAttribute('aria-current', Number(el.dataset.species) === id));
+  // Solo se tocan las que cambian, no las 237 láminas en cada toque
+  document.querySelectorAll('[data-species][aria-current="true"]').forEach(el => { if (Number(el.dataset.species) !== id) el.setAttribute('aria-current', 'false'); });
+  document.querySelectorAll(`[data-species="${id}"]`).forEach(el => el.setAttribute('aria-current', 'true'));
   if (openSheetIfMobile) Reparto.showDetail();     // elegir con la ficha cerrada la abre
 }
 
@@ -424,9 +426,11 @@ function closeMobileSheet() {
 function renderStage(s) {
   const seen = Store.isSeen(s.id);
   const shiny = shinyPreview && Boolean(s.shiny);
-  const src = artPath(s, shiny, 'especies');
+  // Sin descubrir solo se ve la silueta: basta la miniatura, sin descargar la lámina grande
+  const thumb = artPath(s, shiny, 'thumbs');
+  const src = seen ? artPath(s, shiny, 'especies') : thumb;
 
-  Vitrina.show({ src, seen, specimen: s, alt: s.name, fallback: getSpecimenSVG(s, true, shiny) });
+  Vitrina.show({ src, thumb, seen, specimen: s, alt: s.name, fallback: getSpecimenSVG(s, true, shiny) });
 
   // Sin descubrir: silueta y candado también en la ficha, sin pantalla completa
   $('stage').classList.toggle('is-locked', !seen);
@@ -1061,6 +1065,19 @@ async function init() {
   };
   Vitrina.init();
   $('stage-lock').innerHTML = ICONS.lock;
+  // Al apoyar el dedo en una especie avistada su lámina ya empieza a bajar: la ficha la tiene antes
+  const preloaded = new Set();
+  document.addEventListener('pointerdown', e => {
+    const el = e.target.closest && e.target.closest('.plate[data-species]');
+    const s = el && SPECIES_MAP.get(Number(el.dataset.species));
+    if (!s || !Store.isSeen(s.id)) return;
+    const src = artPath(s, Store.isShiny(s.id), 'especies');
+    if (!src || preloaded.has(src)) return;
+    preloaded.add(src);
+    const image = new Image();
+    image.decoding = 'async';
+    image.src = src;
+  }, { passive: true });
   Descubrir.init({
     lock: ICONS.lock,
     plateFor: id => plates.get(id),

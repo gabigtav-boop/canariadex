@@ -263,7 +263,6 @@ const Identificar = (() => {
         if (!el('id-results').querySelector(`.id-card[data-id="${id}"]`)) showRest = true;
         open(id);
       } else {
-        switchView('atlas');
         selectSpecimen(id, true);
       }
     } else if ((button = hit('seen'))) {
@@ -275,7 +274,6 @@ const Identificar = (() => {
     } else if ((button = hit('compare'))) {
       Comparar.openFor(Number(button.dataset.compare));
     } else if ((button = hit('sheet'))) {
-      switchView('atlas');
       selectSpecimen(Number(button.dataset.sheet), true);
     } else if (hit('rest')) {
       showRest = !showRest;

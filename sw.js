@@ -1,7 +1,9 @@
 /* Service worker offline-first.
    - Shell: cache-first. Cambia VERSION para publicar cambios (lo hace scripts/optimizar_imagenes.py).
-   - Láminas y miniaturas: stale-while-revalidate, en una caché que sobrevive a las versiones. */
-const VERSION = '511c505361';
+   - Láminas y miniaturas: primero la caché, sin preguntar a la red (ahorra datos); solo se piden si faltan.
+     Una lámina regenerada se renueva desde js/app.js (syncArtCache), que compara las huellas de especies.json.
+     La caché sobrevive a las versiones del shell. */
+const VERSION = '5141d4dcea';
 const SHELL = `canariadex-shell-${VERSION}`;
 const ART = 'canariadex-art';      // el mismo nombre que en js/app.js
 // En el Mac (servidor local) manda lo del disco; la caché solo entra si el servidor está apagado
@@ -14,6 +16,7 @@ const SHELL_FILES = [
   'css/tokens.css',
   'css/app.css',
   'js/silhouettes.js',
+  'js/nav.js',
   'js/storage.js',
   'js/animacion.js',
   'js/vitrina.js',
@@ -66,18 +69,13 @@ async function networkFirst(request) {
   }
 }
 
-async function staleWhileRevalidate(event) {
+async function artCacheFirst(request) {
   const cache = await caches.open(ART);
-  const hit = await cache.match(event.request);
-  const update = fetch(event.request, { cache: 'no-cache' }).then(response => {
-    if (response.ok) return cache.put(event.request, response.clone()).then(() => response);
-    return response;
-  });
-  if (hit) {
-    event.waitUntil(update.catch(() => {}));
-    return hit;
-  }
-  return update;
+  const hit = await cache.match(request);
+  if (hit) return hit;
+  const response = await fetch(request);
+  if (response.ok && response.status === 200) cache.put(request, response.clone()).catch(() => {});
+  return response;
 }
 
 self.addEventListener('fetch', event => {
@@ -91,7 +89,7 @@ self.addEventListener('fetch', event => {
   if (LOCAL) {
     event.respondWith(networkFirst(request));
   } else if (url.pathname.includes('/assets/especies/') || url.pathname.includes('/assets/thumbs/')) {
-    event.respondWith(staleWhileRevalidate(event));
+    event.respondWith(artCacheFirst(request));
   } else {
     event.respondWith(cacheFirst(request, SHELL));
   }

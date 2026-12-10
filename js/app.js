@@ -4,6 +4,7 @@
 let SPECIES = [];
 let SPECIES_MAP = new Map();
 let CATEGORIES = [], RARITY_META = {}, HABITATS = [], ACTIVITIES = [], TRAITS = [];
+let HUELLAS = {};   // huella de cada lámina y miniatura (scripts/optimizar_imagenes.py)
 let PESOS = {};     // KB de cada lámina y su miniatura, los escribe scripts/optimizar_imagenes.py
 
 const ART_CACHE = 'canariadex-art';   // el mismo nombre que en sw.js
@@ -44,7 +45,7 @@ const ICONS = {
 const rarityStyle = key => `--r-color:var(--r-${key})`;
 
 /* ------------------------------------------------------------------ Vistas */
-function switchView(view) {
+function showView(view) {
   currentView = view;
   $('view-atlas').hidden = view !== 'atlas';
   $('fieldbar').hidden = view !== 'atlas';
@@ -53,16 +54,41 @@ function switchView(view) {
   $('tab-identify').setAttribute('aria-pressed', view === 'identify');
   $('tab-atlas').setAttribute('aria-pressed', view === 'atlas');
   $('tab-collection').setAttribute('aria-pressed', view === 'collection');
-  if (view === 'collection') {
-    closeMobileSheet();
-    renderCollection();
-  } else if (view === 'identify') {
-    closeMobileSheet();
-    Identificar.show();
-  } else {
-    renderCatalog();
-  }
+  if (view === 'collection') renderCollection();
+  else if (view === 'identify') Identificar.show();
+  else renderCatalog();
   window.scrollTo(0, 0);
+}
+
+// Identificar o Colección, encima de la Dex: «atrás» vuelve a ella por donde ibas
+function viewLayer(view) {
+  let scroll = 0;
+  return {
+    type: 'view',
+    view,
+    open() { if (currentView === 'atlas') scroll = window.scrollY; showView(this.view); },
+    close() { showView('atlas'); window.scrollTo(0, scroll); }
+  };
+}
+
+// Pestañas. Volver a pulsar la actual sube arriba del todo
+function switchView(view) {
+  flushNote();
+  const top = Nav.top();
+  if (view === currentView && (!top || top.type === 'view')) {
+    window.scrollTo({ top: 0, behavior: Vitrina.reducedMotion() ? 'auto' : 'smooth' });
+    return;
+  }
+  if (view === 'atlas') {
+    Nav.unwind(0);
+    if (currentView !== 'atlas' && !Nav.depth()) showView('atlas');
+  } else if (top && top.type === 'view') {
+    top.view = view;
+    showView(view);
+  } else {
+    Nav.unwind(0);
+    Nav.push(viewLayer(view));
+  }
 }
 
 function updateHeaderProgress() {
@@ -161,7 +187,7 @@ function plateElement(s) {
   const r = RARITY_META[s.rarity];
   const template = document.createElement('template');
   template.innerHTML = `
-    <button type="button" class="plate${seen ? ' seen' : ''}" data-species="${s.id}" onclick="selectSpecimen(${s.id}, true)">
+    <button type="button" class="plate${seen ? ' seen' : ''}" data-species="${s.id}" style="${rarityStyle(s.rarity)}" onclick="selectSpecimen(${s.id}, true)">
       <span class="plate-top">
         <span class="plate-num">${pad(s.id)}</span>
         <span class="plate-flags">
@@ -263,7 +289,7 @@ const Reparto = (() => {
 
   // Lámina que debe quedarse en su sitio cuando la cuadrícula cambia de columnas
   function anchorPlate() {
-    const edge = $('split').getBoundingClientRect().top;
+    const edge = $('fieldbar').getBoundingClientRect().bottom;
     const plates = [...layout.querySelectorAll('.plate:not([hidden])')];
     const current = plates.find(p => p.getAttribute('aria-current') === 'true');
     const box = current && current.getBoundingClientRect();
@@ -376,9 +402,6 @@ const Reparto = (() => {
       if (view === 'both') { paint(); save(); } else set('both');
     });
 
-    // Buscar o filtrar con la lista cerrada la vuelve a abrir
-    for (const type of ['click', 'input']) $('fieldbar').addEventListener(type, showList);
-
     if ('ResizeObserver' in window) {
       new ResizeObserver(() => { if (layout.clientWidth !== width) paint(); }).observe(layout);
     }
@@ -394,6 +417,21 @@ const Reparto = (() => {
 function selectSpecimen(id, openSheetIfMobile = false) {
   if (!SPECIES_MAP.has(id)) return;
   flushNote();
+  if (openSheetIfMobile) {
+    if (MOBILE_SHEET.matches) {
+      // En el móvil la ficha es una pantalla encima: cada paso se puede deshacer
+      if (!Nav.has('sheet')) { Nav.push(sheetLayer(id)); return; }
+      if (id !== selectedId) { Nav.push(speciesLayer(selectedId, id)); return; }
+    } else if (currentView !== 'atlas') {
+      switchView('atlas');
+    }
+  }
+  showSpecies(id);
+  if (openSheetIfMobile) Reparto.showDetail();     // elegir con la ficha cerrada la abre
+}
+
+function showSpecies(id) {
+  flushNote();
   // Cada especie nueva se lee desde arriba
   if (id !== selectedId) {
     for (const box of $('vitrina-pane').querySelectorAll('.vitrina-scroll, .specimen-body')) box.scrollTop = 0;
@@ -401,26 +439,54 @@ function selectSpecimen(id, openSheetIfMobile = false) {
   selectedId = id;
   shinyPreview = Store.isShiny(id);
 
-  if (openSheetIfMobile && window.innerWidth < 1024) {
-    $('vitrina-pane').classList.add('open');
-    $('mobile-backdrop').classList.add('open');
-    document.body.style.overflow = 'hidden';
-    $('vitrina-pane').querySelector('.vitrina-scroll').scrollTop = 0;
-  }
-
   renderSpecimenPanel();
   // Solo se tocan las que cambian, no las 237 láminas en cada toque
   document.querySelectorAll('[data-species][aria-current="true"]').forEach(el => { if (Number(el.dataset.species) !== id) el.setAttribute('aria-current', 'false'); });
   document.querySelectorAll(`[data-species="${id}"]`).forEach(el => el.setAttribute('aria-current', 'true'));
-  if (openSheetIfMobile) Reparto.showDetail();     // elegir con la ficha cerrada la abre
 }
 
-function closeMobileSheet() {
-  flushNote();
-  $('vitrina-pane').classList.remove('open');
-  $('mobile-backdrop').classList.remove('open');
-  document.body.style.overflow = '';
-  setTimeout(Descubrir.flush, 300);   // la recién avistada se revela al volver a la Dex, cuando la ficha ya ha bajado
+function setSheet(open, instant) {
+  const pane = $('vitrina-pane');
+  if (instant) pane.classList.add('no-anim');
+  pane.classList.toggle('open', open);
+  document.body.style.overflow = open ? 'hidden' : '';
+  if (instant) requestAnimationFrame(() => requestAnimationFrame(() => pane.classList.remove('no-anim')));
+}
+
+// Ficha en el móvil. Si se abre desde Identificar, «atrás» vuelve a Identificar
+function sheetLayer(id) {
+  const from = currentView, scroll = window.scrollY;
+  let shown = id;
+  return {
+    type: 'sheet',
+    open(instant) {
+      if (currentView !== 'atlas') showView('atlas');
+      showSpecies(shown);
+      $('vitrina-pane').querySelector('.vitrina-scroll').scrollTop = 0;
+      setSheet(true, instant);
+    },
+    close(instant, reason) {
+      flushNote();
+      shown = selectedId;
+      setSheet(false, instant);
+      if (reason !== 'resize' && from !== 'atlas') { showView(from); window.scrollTo(0, scroll); }
+      setTimeout(Descubrir.flush, 300);   // la recién avistada se revela al volver a la Dex, cuando la ficha ya se ha ido
+    }
+  };
+}
+
+// De una ficha a otra parecida o asociada: «atrás» vuelve a la anterior
+function speciesLayer(from, to) {
+  let shown = to;
+  return {
+    type: 'species',
+    open() { showSpecies(shown); },
+    close(instant, reason) {
+      if (reason === 'resize') return;      // al ensanchar la pantalla se queda la que se estaba mirando
+      shown = selectedId;
+      showSpecies(from);
+    }
+  };
 }
 
 function renderStage(s) {
@@ -583,7 +649,7 @@ function renderSpecimenPanel() {
   $('v-symbiosis').hidden = !s.symbiosis.length;
   $('v-symbiosis-links').innerHTML = s.symbiosis.map(id => {
     const target = SPECIES_MAP.get(id);
-    return target ? `<button type="button" class="sym-btn" onclick="selectSpecimen(${id}, false)"><span>#${pad(id)}</span>${target.name}</button>` : '';
+    return target ? `<button type="button" class="sym-btn" onclick="selectSpecimen(${id}, true)"><span>#${pad(id)}</span>${target.name}</button>` : '';
   }).join('');
 
   const btnSeen = $('btn-seen');
@@ -597,6 +663,7 @@ function renderSpecimenPanel() {
   btnShiny.setAttribute('aria-pressed', shinyPreview);
   btnShiny.setAttribute('aria-label', shinyLabel);
   btnShiny.innerHTML = `${ICONS.sparkle}<span class="btn-label">${shinyLabel}</span>`;
+  btnShiny.title = shinyLabel;
 
   $('v-note').value = Store.note(s.id);
   $('v-note-saved').textContent = '';
@@ -604,18 +671,15 @@ function renderSpecimenPanel() {
   renderStage(s);
 }
 
-// Acciones de la ficha: bajo la escena en pantalla ancha; en el móvil, barra fija abajo, donde llega el pulgar
+// Acciones de la ficha: barra fija al pie, siempre a la vista sin tener que bajar
 const MOBILE_SHEET = window.matchMedia('(max-width: 1023px)');
 function placeActions() {
   const actions = $('specimen-actions');
-  $('btn-compare').innerHTML = `${ICONS.compare}<span class="btn-label">Comparar</span>`;
-  const place = () => {
-    actions.classList.toggle('is-dock', MOBILE_SHEET.matches);
-    if (MOBILE_SHEET.matches) $('vitrina-pane').append(actions);
-    else document.querySelector('.specimen-body').prepend(actions);
-  };
-  place();
-  MOBILE_SHEET.addEventListener('change', place);
+  const compare = $('btn-compare');
+  compare.innerHTML = `${ICONS.compare}<span class="btn-label">Comparar</span>`;
+  compare.title = 'Comparar con otras especies';
+  actions.classList.add('is-dock');
+  $('vitrina-pane').append(actions);
 }
 
 function refreshViews() {
@@ -683,10 +747,29 @@ function stepSpecimen(dir) {
 function openLightbox() {
   const s = SPECIES_MAP.get(selectedId);
   if (!Store.isSeen(s.id)) return;          // sin descubrir no se amplía la silueta
-  const src = artPath(s, shinyPreview && Boolean(s.shiny), 'especies');
-  if (src) Vitrina.openLightbox({ src, name: s.name, sci: s.sci });
+  if (!artPath(s, shinyPreview && Boolean(s.shiny), 'especies')) return;
+  // El visor recorre las avistadas con lámina, en el orden de la lista actual
+  let ids = getFilteredSpecies().filter(x => x.id === s.id || (Store.isSeen(x.id) && x.lamina)).map(x => x.id);
+  if (!ids.includes(s.id)) ids = [s.id];   // la búsqueda o el filtro la dejan fuera de la lista: solo ella
+  const view = {
+    ids,
+    index: ids.indexOf(s.id),
+    originEl: $('specimen-img'),
+    // shiny: null = la que tiene marcada; true / false = la que se está mirando en el visor
+    resolve(id, shiny) {
+      const x = SPECIES_MAP.get(id);
+      const hasShiny = Boolean(x.shiny && x.laminaShiny);
+      const want = hasShiny && (shiny === null || shiny === undefined ? (id === s.id ? shinyPreview : Store.isShiny(id)) : shiny);
+      return {
+        src: artPath(x, want, 'especies'), thumb: artPath(x, want, 'thumbs'),
+        name: x.name, sci: x.sci, hasShiny, shiny: want
+      };
+    },
+    onDismiss: closeLightbox
+  };
+  Nav.push({ type: 'lightbox', once: true, open: () => Vitrina.openLightbox(view), close: instant => Vitrina.closeLightbox(instant) });
 }
-function closeLightbox() { Vitrina.closeLightbox(); }
+function closeLightbox() { if (Nav.top() && Nav.top().type === 'lightbox') Nav.back(); }
 
 /* ------------------------------------------------------------------ Cuaderno de campo */
 function flushNote() {
@@ -766,9 +849,10 @@ function renderCollection() {
 }
 
 function jumpToCategory(cat) {
+  switchView('atlas');
   resetFilters();
   setCategory(cat);
-  switchView('atlas');
+  window.scrollTo(0, 0);
   Reparto.showList();
 }
 
@@ -838,14 +922,21 @@ function askConfirm(title, message, action) {
   $('confirm-title').textContent = title;
   $('confirm-msg').textContent = message;
   confirmAction = action;
-  $('modal-confirm').hidden = false;
-  $('modal-confirm').querySelector('.btn').focus();     // Cancelar: Intro nunca borra por descuido
+  Nav.push({
+    type: 'confirm',
+    once: true,
+    open() {
+      $('modal-confirm').hidden = false;
+      $('modal-confirm').querySelector('.btn').focus();     // Cancelar: Intro nunca borra por descuido
+    },
+    close() {
+      $('modal-confirm').hidden = true;
+      confirmAction = null;
+    }
+  });
 }
 
-function closeConfirm() {
-  $('modal-confirm').hidden = true;
-  confirmAction = null;
-}
+function closeConfirm() { if (Nav.top() && Nav.top().type === 'confirm') Nav.back(); }
 
 function showToast(msg) {
   const el = document.createElement('div');
@@ -945,6 +1036,41 @@ async function saveAllArt() {
   renderOfflineStatus();
 }
 
+/* Las láminas se sirven siempre desde la caché (sw.js) sin preguntar a la red. Para que una lámina
+   regenerada llegue, se compara su huella con la guardada: solo se vuelven a bajar las que cambian
+   (y solo si ya estaban guardadas), y se borran las que ya no existen. */
+const HUELLAS_KEY = 'canariadex_huellas';
+async function syncArtCache() {
+  if (!('caches' in window) || !Object.keys(HUELLAS).length) return;
+  let old = null;
+  try { old = JSON.parse(localStorage.getItem(HUELLAS_KEY)); } catch (_) { /* sin huellas guardadas */ }
+  try {
+    const art = await caches.open(ART_CACHE);
+    const current = new Map();
+    for (const s of SPECIES) {
+      for (const shiny of [false, true]) {
+        const key = `${pad(s.id)}${shiny ? '_shiny' : ''}`;
+        const h = HUELLAS[key];
+        if (!h) continue;
+        current.set(artPath(s, shiny, 'especies'), h[0]);
+        current.set(artPath(s, shiny, 'thumbs'), h[1]);
+      }
+    }
+    if (old) {
+      for (const [path, hash] of current) {
+        if (old[path] && old[path] !== hash && await art.match(path)) {
+          try { await art.add(new Request(path, { cache: 'reload' })); } catch (_) { await art.delete(path); }
+        }
+      }
+      for (const req of await art.keys()) {
+        const path = new URL(req.url).pathname.replace(/^.*?(assets\/)/, '$1');
+        if (/^assets\/(especies|thumbs)\//.test(path) && !current.has(path)) await art.delete(req);
+      }
+    }
+    localStorage.setItem(HUELLAS_KEY, JSON.stringify(Object.fromEntries(current)));
+  } catch (_) { /* sin caché disponible: no pasa nada */ }
+}
+
 /* ------------------------------------------------------------------ Arranque */
 let dataText = '';
 
@@ -959,6 +1085,7 @@ function applyData(text) {
   ACTIVITIES = data.actividades;
   TRAITS = data.rasgos;
   PESOS = data.pesos || {};
+  HUELLAS = data.huellas || {};
 }
 
 async function fetchData(query = '') {
@@ -977,6 +1104,7 @@ function watchNewArt() {
     if (text === dataText) return;
     const had = new Set(allArtPaths());
     applyData(text);
+    syncArtCache();
     const added = SPECIES.filter(s => [false, true].some(shiny => {
       const path = artPath(s, shiny, 'especies');
       return path && !had.has(path);
@@ -1006,8 +1134,24 @@ function bindEvents() {
     noteTimer = setTimeout(flushNote, 350);
   });
 
-  // Al pasar a pantalla ancha (girar la tableta) la hoja del móvil se cierra y la página vuelve a desplazarse
-  window.matchMedia('(min-width: 1024px)').addEventListener('change', e => { if (e.matches) closeMobileSheet(); });
+  // Al pasar a pantalla ancha (girar la tableta) la ficha del móvil deja de ser una pantalla aparte
+  window.matchMedia('(min-width: 1024px)').addEventListener('change', e => {
+    // Sin animar el cambio de disposición: si no, al estrechar se ve irse una ficha que nadie abrió
+    const pane = $('vitrina-pane');
+    pane.classList.add('no-anim');
+    requestAnimationFrame(() => requestAnimationFrame(() => pane.classList.remove('no-anim')));
+    if (e.matches && Nav.has('sheet')) Nav.unwind(Nav.indexOf('sheet'), 'resize');
+  });
+
+  // Arrastrar hacia la derecha para volver
+  const paneBox = $('vitrina-pane');
+  Nav.swipeBack(paneBox, {
+    enabled: () => paneBox.classList.contains('open'),
+    // De una parecida se vuelve a la ficha anterior: se mueve el contenido, no la pantalla entera
+    target: () => Nav.top() && Nav.top().type === 'species' ? paneBox.querySelector('.vitrina-scroll') : paneBox,
+    done: () => Nav.back(true)
+  });
+  Nav.swipeBack($('compare'), { enabled: () => !$('compare').hidden, target: () => $('compare'), done: () => Nav.back(true) });
 
   window.addEventListener('pagehide', flushNote);
   document.addEventListener('visibilitychange', () => { if (document.hidden) flushNote(); });
@@ -1022,10 +1166,7 @@ function bindEvents() {
 
   window.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
-      if (!$('compare').hidden) Comparar.close();
-      else if (!$('lightbox').hidden) closeLightbox();
-      else if (!$('modal-confirm').hidden) closeConfirm();
-      else closeMobileSheet();
+      if (Nav.top() && Nav.top().type !== 'view') Nav.back();
       return;
     }
     if (e.metaKey || e.ctrlKey || e.altKey) return;
@@ -1034,19 +1175,12 @@ function bindEvents() {
     if (e.key === 'ArrowRight') stepSpecimen(1);
     else if (e.key === 'ArrowLeft') stepSpecimen(-1);
   });
-
-  // La vitrina de escritorio se coloca justo debajo de la barra de campo, mida lo que mida
-  if ('ResizeObserver' in window) {
-    new ResizeObserver(() => {
-      const h = $('fieldbar').offsetHeight;
-      if (h) document.documentElement.style.setProperty('--fieldbar-h', `${h}px`);
-    }).observe($('fieldbar'));
-  }
 }
 
 async function init() {
   try {
     applyData(await fetchData());
+    syncArtCache();
   } catch (e) {
     const local = location.protocol === 'file:';
     $('catalog-container').innerHTML = `<div class="empty-state"><p>${local

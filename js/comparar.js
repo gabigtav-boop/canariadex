@@ -163,13 +163,18 @@ const Comparar = (() => {
   async function open(list) {
     if (!await load()) { showToast('No se pudo cargar el comparador'); return; }
     ids = [...new Set(list)].filter(id => SPECIES_MAP.has(id)).slice(0, MAX);
+    if (Nav.has('compare')) { render(); return; }
+    Nav.push({ type: 'compare', open: show, close: hide });
+  }
+
+  function show() {
     opener = document.activeElement;
     el('cmp-input').value = '';
     render();
     el('compare').hidden = false;
     el('compare').querySelector('.compare-scroll').scrollTop = 0;
     document.body.style.overflow = 'hidden';
-    el('cmp-close').focus();
+    el('cmp-close').focus({ preventScroll: true });
   }
 
   async function openFor(id) {
@@ -177,7 +182,9 @@ const Comparar = (() => {
     open([id, ...of(id).others.slice(0, MAX - 1).map(o => o.id)]);
   }
 
-  function close() {
+  function close() { if (Nav.top() && Nav.top().type === 'compare') Nav.back(); }
+
+  function hide() {
     el('compare').hidden = true;
     document.body.style.overflow = el('vitrina-pane').classList.contains('open') ? 'hidden' : '';
     if (opener && opener.isConnected) opener.focus({ preventScroll: true });
@@ -198,7 +205,6 @@ const Comparar = (() => {
     } else if ((button = hit('ficha'))) {
       const id = Number(button.dataset.ficha);
       close();
-      switchView('atlas');
       selectSpecimen(id, true);
     }
   }

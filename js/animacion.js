@@ -7,49 +7,158 @@
 
    Regla: la cabeza y las branquias no se deforman nunca. Si algo se mueve ahí, parece que el pez
    nada con la cabeza. No añadir respiración, boca ni aletas pectorales colocadas a ojo.
+   Lo mismo vale para lo rígido: caparazones, conchas y el manto del pulpo se quedan quietos.
+
+   Cada animal se mueve según cómo vive (revisado el 10-12-2026, de conocimiento general): los que
+   descansan en el fondo casi no se mueven, los gallos nadan ondulando las aletas, las rayas vistas
+   desde arriba baten las alas a la vez, las tortugas solo mueven las aletas. Donde hace falta saber
+   dónde está cada brazo o aleta, se anota por n.º de especie (RIGS): son posiciones medidas sobre la
+   lámina actual (0 a 1, desde arriba a la izquierda). Si se cambia una de esas láminas, revisarlas.
 
    La silueta de cada lámina se mide para saber dónde están el lomo y el vientre. Para no perder
    nitidez, la textura se prepara al tamaño del lienzo, con filtro bicúbico y al doble de resolución.
-   Se asume el animal mirando a la izquierda. Sin WebGL o con "menos movimiento", imagen fija. */
+   Salvo lo anotado en RIGS, se asume el animal mirando a la izquierda. Sin WebGL o con "menos
+   movimiento", imagen fija. */
 const Animacion = (() => {
   const COLS = 120, ROWS = 60;
   const FILL = 0.94;          // margen para que el movimiento no se salga
   const SUPERSAMPLE = 2;      // se dibuja al doble y el navegador lo reduce: nítido también en movimiento
   const MAX_RATIO = 4;        // tope de píxeles del lienzo por píxel CSS
   const RAMP = 2.2;           // segundos en pasar de imagen quieta a movimiento pleno
+  const LIMBS = 6;            // brazos, aletas o patas que se pueden mover por separado
 
   /* Longitudes en fracciones de la lámina, ritmos en radianes por segundo.
      tail: onda en profundidad · from: dónde empieza (0 cabeza, 1 cola) · waves: ondas a lo largo
-     beat: ritmo de la cola · fin/finBeat: aletas del borde · hold: por delante de aquí nada se deforma
-     fluke: cola de cetáceo (arriba-abajo) · wing: aleteo · sway: vaivén anclado abajo
-     arms: brazos · pulse: manto que bombea · drift: flotación del cuerpo entero (0 en los peces: su cabeza no se mueve nada) */
+     beat: ritmo · fin/finBeat: aletas del borde · hold: por delante de aquí las aletas no ondulan
+     fluke: cola que bate en el plano de la imagen · flap: alas vistas desde arriba (lag: retraso de
+     delante atrás; axis: línea central; disc: dónde acaba el disco) · radial: puntas alrededor de
+     center = [x, y, radio x, radio y] (lobes: cuántas van a distinto compás; twitch: a ratos)
+     shimmer: temblor de pólipos · mask: de ahí hacia abajo no se mueve · sway: vaivén anclado abajo
+     jelly: campana y colgajos · pulse: cuerpo que se hincha · drift: flotación del cuerpo entero
+     (0 en los peces: su cabeza no se mueve nada) */
   const MOTIONS = {
-    reefFish:  { tail: 0.062, from: 0.46, waves: 0.70, beat: 3.0, fin: 0.0030, finBeat: 4.2, drift: 0 },
-    pelagic:   { tail: 0.038, from: 0.62, waves: 0.70, beat: 5.2, fin: 0.0010, finBeat: 6.0, drift: 0 },
-    shark:     { tail: 0.060, from: 0.42, waves: 0.80, beat: 1.8, fin: 0.0010, finBeat: 2.0, drift: 0 },
-    trumpet:   { tail: 0.018, from: 0.60, waves: 1.00, beat: 2.4, fin: 0.0040, finBeat: 7.5, hold: 0.60, drift: 0 },
-    puffer:    { tail: 0.045, from: 0.68, waves: 0.55, beat: 3.4, fin: 0.0050, finBeat: 8.0, hold: 0.55, drift: 0 },
-    eel:       { tail: 0.045, from: 0.22, waves: 1.40, beat: 2.2, fin: 0.0020, finBeat: 3.0, hold: 0.35, drift: 0 },
-    cetacean:  { fluke: 0.030, from: 0.52, waves: 0.35, beat: 1.35, drift: 0.9 },
-    ray:       { wing: 0.022, beat: 1.5, hold: 0.22, drift: 0.6 },
-    flatfish:  { fin: 0.0050, finBeat: 2.6, hold: 0.32, drift: 0.12 },
-    turtle:    { wing: 0.013, beat: 1.15, hold: 0.28, drift: 1.0 },
-    octopus:   { arms: 0.010, pulse: 0.006, beat: 1.1, drift: 0.45 },
-    squid:     { arms: 0.0055, pulse: 0.005, fin: 0.0060, finBeat: 3.6, beat: 1.5, drift: 0.8 },
-    anemone:   { sway: 0.022, beat: 0.85, drift: 0 },
-    crab:      { pulse: 0.0030, fin: 0.0022, finBeat: 1.7, beat: 1.4, hold: 0, drift: 0.10 },
-    lobster:   { pulse: 0.0025, fin: 0.0030, finBeat: 1.6, beat: 1.3, hold: 0, drift: 0.18 },
-    nudi:      { pulse: 0.0060, fin: 0.0055, finBeat: 1.4, beat: 0.9, hold: 0, drift: 0.18 }
+    reefFish:  { tail: 0.044, from: 0.50, waves: 0.65, beat: 2.8, fin: 0.0024, finBeat: 3.6 },
+    labrid:    { tail: 0.028, from: 0.58, waves: 0.60, beat: 2.4, fin: 0.0026, finBeat: 4.0 },   // nadan sobre todo con las pectorales
+    grouper:   { tail: 0.030, from: 0.52, waves: 0.65, beat: 1.7, fin: 0.0020, finBeat: 2.4 },
+    sitter:    { tail: 0.011, from: 0.68, waves: 0.50, beat: 1.1, fin: 0.0010, finBeat: 1.6, hold: 0.55 },   // posados en el fondo
+    frogfish:  { tail: 0.007, from: 0.76, waves: 0.40, beat: 0.8 },
+    trigger:   { tail: 0.012, from: 0.74, waves: 0.50, beat: 2.0, fin: 0.0080, finBeat: 4.2, hold: 0.48 },   // nadan con dorsal y anal
+    boxfish:   { tail: 0.022, from: 0.77, waves: 0.45, beat: 3.0, fin: 0.0022, finBeat: 7.0, hold: 0.74 },   // caparazón rígido
+    puffer:    { tail: 0.028, from: 0.72, waves: 0.55, beat: 3.0, fin: 0.0030, finBeat: 6.5, hold: 0.62 },
+    pelagic:   { tail: 0.028, from: 0.64, waves: 0.65, beat: 4.4, fin: 0.0008, finBeat: 5.0 },
+    tuna:      { tail: 0.020, from: 0.72, waves: 0.55, beat: 5.4 },                              // cuerpo tieso, solo la cola
+    shark:     { tail: 0.040, from: 0.46, waves: 0.75, beat: 1.7, fin: 0.0006, finBeat: 2.0 },
+    giantShark:{ tail: 0.028, from: 0.50, waves: 0.70, beat: 1.0 },
+    trumpet:   { tail: 0.013, from: 0.66, waves: 0.90, beat: 2.2, fin: 0.0030, finBeat: 6.0, hold: 0.62 },
+    eel:       { tail: 0.028, from: 0.32, waves: 1.30, beat: 1.9, fin: 0.0014, finBeat: 2.6, hold: 0.42 },
+    cetacean:  { fluke: 0.020, from: 0.60, waves: 0.35, beat: 1.4, drift: 0.55 },
+    whale:     { fluke: 0.015, from: 0.60, waves: 0.35, beat: 0.8, drift: 0.45 },
+    ray:       { flap: 0.050, lag: 5, axis: 0.50, disc: 0.55, beat: 1.5, drift: 0.35 },
+    torpedo:   { fluke: 0.012, from: 0.68, waves: 0.40, beat: 1.8 },                             // nada con la cola, el disco no
+    angel:     { fluke: 0.007, from: 0.64, waves: 0.40, beat: 1.0 },                             // pasa el día enterrado
+    guitar:    { fluke: 0.013, from: 0.60, waves: 0.50, beat: 1.4 },
+    flatfish:  { fin: 0.0028, finBeat: 2.0, hold: 0.32 },
+    mola:      { beat: 1.5 },
+    seahorse:  { beat: 1.0, finBeat: 11.0, drift: 0.55 },
+    turtle:    { beat: 1.1, drift: 0.60 },
+    octopus:   { radial: 0.012, lobes: 5, center: [0.50, 0.40, 0.22, 0.26], beat: 0.9, drift: 0.15 },
+    squid:     { fin: 0.0045, finBeat: 3.2, hold: 0.55, beat: 1.4, drift: 0.55 },
+    shell:     { beat: 1.0, drift: 0.30 },                                                       // argonauta: la concha no se dobla
+    crab:      { radial: 0.0065, lobes: 7, twitch: 1, center: [0.50, 0.45, 0.22, 0.25], beat: 2.6 },
+    lobster:   { radial: 0.0055, lobes: 5, twitch: 1, center: [0.55, 0.55, 0.28, 0.26], beat: 2.0 },
+    anemone:   { radial: 0.0095, lobes: 9, center: [0.50, 0.40, 0.17, 0.16], mask: 0.68, sway: 0.0045, beat: 0.9 },
+    colony:    { shimmer: 0.0022, mask: 0.80, beat: 1.3 },
+    gorgonian: { sway: 0.010, beat: 0.7 },
+    urchin:    { radial: 0.0028, lobes: 11, center: [0.50, 0.50, 0.20, 0.22], beat: 0.8 },
+    slug:      { pulse: 0.0035, fin: 0.0040, finBeat: 1.2, hold: 0, beat: 0.8, drift: 0.12 },
+    jelly:     { jelly: 0.035, beat: 1.6, drift: 0.60 },
+    floater:   { jelly: 0.012, beat: 0.8, drift: 0.80 }
   };
-  const PATTERNS = {
-    seahorse: { fin: 0.0045, finBeat: 9.0, hold: 0.45, drift: 1.2 },
-    mola:     { fin: 0.0120, finBeat: 1.7, beat: 1.7, drift: 0 },
-    star:     { pulse: 0.0018, beat: 0.5, drift: 0 },
-    urchin:   { fin: 0.0024, finBeat: 1.1, beat: 0.6, hold: 0, drift: 0 }
-  };
-  const PARTS = ['tail', 'from', 'waves', 'beat', 'fin', 'finBeat', 'hold', 'fluke', 'wing', 'sway', 'arms', 'pulse', 'drift'];
 
-  const profile = species => ({ hold: 0.46, ...(PATTERNS[species.m.pat] || MOTIONS[species.m.arch] || MOTIONS.reefFish) });
+  // Especies que no se mueven como su grupo. still = imagen fija (conchas, esponja, coral duro, estrellas)
+  const BY_ID = {
+    labrid: [1, 2, 3, 4, 18, 49, 127, 131, 139, 148, 179],
+    grouper: [10, 19, 20, 129, 153, 167, 168, 172, 176, 177],
+    sitter: [30, 33, 34, 35, 128, 130, 133, 134, 137, 138, 140, 141, 142, 143, 144, 146, 147, 149, 151, 152, 157, 159, 161],
+    frogfish: [42],
+    trigger: [16, 17, 126, 173],
+    boxfish: [44],
+    tuna: [45, 52, 53, 56, 155],
+    trumpet: [169],
+    giantShark: [71, 188],
+    angel: [60],
+    guitar: [65],
+    torpedo: [63, 186],
+    whale: [86, 87, 88, 193, 194, 195, 197, 198],
+    shell: [78],
+    jelly: [203],
+    floater: [202, 204],
+    colony: [100, 101],
+    gorgonian: [215, 227, 228, 229],
+    anemone: [225],
+    still: [123, 124, 205, 206, 207, 208, 209, 210, 211, 218, 219, 220, 221, 222, 223, 224, 230]
+  };
+
+  // Brazos, aletas y alas: [x raíz, y raíz, x punta, y punta, anchura, fuerza, desfase, modo]
+  // Modos: gira en su raíz · se dobla como un brazo · se acorta al batir hacia el que mira · abanico que vibra
+  const TURN = 0, BEND = 1, FOLD = 2, FAN = 3;
+  const flippers = (a, b, c, d) => [
+    [...a, 0.07, 0.085, 0, TURN], [...b, 0.12, 0.085, 0, TURN],          // delanteras, a la vez
+    [...c, 0.07, 0.035, 1.6, TURN], [...d, 0.08, 0.035, 1.6, TURN]       // traseras, apenas
+  ];
+  const RIGS = {
+    43: { limbs: [[0.74, 0.475, 0.94, 0.475, 0.085, 0.055, 0, FAN]] },
+    55: { limbs: [[0.75, 0.28, 0.83, 0.04, 0.12, 0.10, 0, TURN], [0.70, 0.76, 0.74, 0.96, 0.12, -0.10, 0, TURN],
+                  [0.75, 0.28, 0.83, 0.04, 0.12, 0.09, 1.57, FOLD], [0.70, 0.76, 0.74, 0.96, 0.12, 0.09, 1.57, FOLD]] },
+    57: { disc: 0.54, flap: 0.048, lag: 7, beat: 1.8 },
+    58: { disc: 0.50, flap: 0.048, lag: 7, beat: 1.8 },
+    59: { disc: 0.72, flap: 0.045, lag: 3, beat: 1.3 },
+    61: { disc: 0.53, axis: 0.47, flap: 0.075, lag: 2 },
+    62: { flap: 0, drift: 0.5, beat: 1.3, limbs: [[0.27, 0.46, 0.04, 0.13, 0.17, 0.075, 0, TURN], [0.44, 0.60, 0.77, 0.94, 0.20, -0.075, 0, TURN]] },
+    64: { disc: 0.52, flap: 0.038, lag: 8, beat: 2.1 },
+    70: { disc: 0.58, axis: 0.48, flap: 0.080, lag: 2, beat: 1.15 },
+    72: { center: [0.73, 0.27, 0.22, 0.28] },
+    73: { center: [0.66, 0.28, 0.21, 0.21] },
+    74: { hold: 0.42, fin: 0.0060, finBeat: 3.0, limbs: [[0.30, 0.52, 0.03, 0.82, 0.17, 0.030, 0, BEND]] },
+    75: { fin: 0, limbs: [[0.31, 0.62, 0.04, 0.56, 0.15, 0.035, 0, BEND], [0.38, 0.69, 0.22, 0.93, 0.13, 0.035, 2.1, BEND],
+                          [0.74, 0.22, 0.72, 0.05, 0.11, 0.14, 0.4, FOLD], [0.86, 0.31, 0.97, 0.21, 0.11, 0.14, 0.4, FOLD]] },
+    76: { hold: 0.56, limbs: [[0.30, 0.55, 0.03, 0.57, 0.30, 0.028, 0, BEND]] },
+    77: { hold: 0.74, limbs: [[0.36, 0.55, 0.04, 0.60, 0.30, 0.028, 0, BEND]] },
+    79: { limbs: flippers([0.29, 0.26, 0.55, 0.05], [0.29, 0.50, 0.15, 0.95], [0.87, 0.45, 0.97, 0.40], [0.80, 0.64, 0.92, 0.73]) },
+    80: { limbs: flippers([0.28, 0.31, 0.50, 0.07], [0.26, 0.56, 0.42, 0.93], [0.82, 0.52, 0.97, 0.59], [0.72, 0.62, 0.83, 0.77]) },
+    81: { limbs: flippers([0.27, 0.33, 0.43, 0.05], [0.34, 0.52, 0.55, 0.94], [0.82, 0.55, 0.97, 0.62], [0.70, 0.58, 0.77, 0.67]) },
+    82: { limbs: flippers([0.22, 0.32, 0.42, 0.07], [0.27, 0.55, 0.63, 0.93], [0.86, 0.39, 0.94, 0.30], [0.80, 0.49, 0.97, 0.61]) },
+    90: { center: [0.50, 0.50, 0.16, 0.18], mask: 1.2, sway: 0 },
+    91: { center: [0.50, 0.42, 0.18, 0.18], mask: 1.2, sway: 0.003, radial: 0.011 },
+    92: { center: [0.50, 0.48, 0.18, 0.20], mask: 1.2, sway: 0 },
+    93: { center: [0.50, 0.36, 0.20, 0.15], mask: 0.52 },
+    94: { center: [0.50, 0.40, 0.20, 0.16], mask: 0.60 },
+    95: { center: [0.50, 0.36, 0.12, 0.12], mask: 0.52, radial: 0.011 },
+    96: { center: [0.50, 0.40, 0.18, 0.15], mask: 0.64 },
+    97: { center: [0.55, 0.18, 0.09, 0.08], mask: 0.55, radial: 0.012, sway: 0.007 },
+    98: { center: [0.46, 0.40, 0.13, 0.14], mask: 0.62, radial: 0.011 },
+    99: { center: [0.50, 0.34, 0.28, 0.14], mask: 0.52, radial: 0.0075 },
+    102: { center: [0.46, 0.42, 0.14, 0.15] },
+    103: { center: [0.50, 0.42, 0.19, 0.20] },
+    104: { center: [0.45, 0.42, 0.22, 0.25] },
+    105: { center: [0.50, 0.50, 0.25, 0.30] }
+  };
+
+  const GROUP_OF = new Map(Object.entries(BY_ID).flatMap(([name, ids]) => ids.map(id => [id, name])));
+
+  // Movimiento de una especie, o null si debe quedarse quieta
+  function profile(species) {
+    const { pat, arch } = species.m;
+    let name = GROUP_OF.get(species.id)
+      || (pat === 'mola' || pat === 'seahorse' || pat === 'urchin' ? pat : null)
+      || (arch === 'nudi' ? 'slug' : arch);
+    if (name === 'still') return null;
+    return { hold: 0.46, axis: 0.5, disc: 0.55, mask: 1.2, ...(MOTIONS[name] || MOTIONS.reefFish), ...RIGS[species.id] };
+  }
+
+  const FLOATS = ['tail', 'from', 'waves', 'beat', 'fin', 'hold', 'fluke', 'flap', 'lag', 'axis', 'disc',
+    'radial', 'lobes', 'twitch', 'shimmer', 'mask', 'sway', 'jelly', 'pulse', 'drift'];
+  const uniformName = part => 'u' + part[0].toUpperCase() + part.slice(1);
 
   const VERTEX = `
     attribute vec2 aUv;
@@ -57,7 +166,11 @@ const Animacion = (() => {
     uniform vec4 uRect;        // x, y, ancho, alto de la lámina en píxeles del lienzo
     uniform vec2 uCanvas;
     uniform float uRamp, uPhase, uEffort, uFinPhase, uTime;
-    uniform float uTail, uFrom, uWaves, uHold, uFin, uFluke, uWing, uSway, uArms, uPulse, uDrift, uBeat;
+    uniform float uTail, uFrom, uWaves, uHold, uFin, uFluke, uFlap, uLag, uAxis, uDisc;
+    uniform float uRadial, uLobes, uTwitch, uShimmer, uMask, uSway, uJelly, uPulse, uDrift, uBeat;
+    uniform vec4 uCenter;
+    uniform vec4 uLimb[${LIMBS}];       // raíz y punta
+    uniform vec4 uLimbSet[${LIMBS}];    // anchura, fuerza, desfase, modo
     varying vec2 vUv;
     varying float vShade;
 
@@ -88,36 +201,56 @@ const Animacion = (() => {
         p.x -= lost * 1.8;
         p.y = 0.5 + (p.y - 0.5) * (1.0 + z * 0.85);     // perspectiva
         p.y += z * 0.07;
-        shade += clamp(slopeAt(uv.x) * 0.16, -0.075, 0.075) * smoothstep(uFrom - 0.1, uFrom + 0.2, uv.x);
+        shade += clamp(slopeAt(uv.x) * 0.16, -0.06, 0.06) * smoothstep(uFrom - 0.1, uFrom + 0.2, uv.x);
       }
 
+      // Aletas del borde: una onda corta por la parte trasera del lomo y del vientre.
       // Todo lo que va por delante de uHold (cabeza y branquias) se queda como está
-      float free = uHold > 0.0 ? smoothstep(uHold, uHold + 0.22, uv.x) : 1.0;
+      if (uFin > 0.0) {
+        float free = uHold > 0.0 ? smoothstep(uHold, uHold + 0.22, uv.x) : 1.0;
+        float edge = smoothstep(0.52, 1.0, abs(aBody - 0.5) * 2.0) * free;
+        float ripple = sin(uv.x * 17.0 - uFinPhase + step(0.5, aBody) * 1.9);
+        p.y += edge * ripple * uFin;
+        p.x += edge * cos(uv.x * 17.0 - uFinPhase) * uFin * 0.45;
+        shade += edge * ripple * min(uFin * 6.0, 0.045);
+      }
 
-      // Aletas del borde: una onda corta por la parte trasera del lomo y del vientre
-      float edge = smoothstep(0.52, 1.0, abs(aBody - 0.5) * 2.0) * free;
-      float ripple = sin(uv.x * 17.0 - uFinPhase + step(0.5, aBody) * 1.9);
-      p.y += edge * ripple * uFin;
-      p.x += edge * cos(uv.x * 17.0 - uFinPhase) * uFin * 0.45;
-      shade += edge * ripple * min(uFin * 6.0, 0.05);
-
-      // Cetáceos: la cola bate en vertical
+      // Cola que bate en el plano de la imagen: cetáceos (arriba-abajo) y peces vistos desde arriba
       if (uFluke > 0.0) {
         float e = envelope(uv.x);
         float w = uv.x * uWaves * 6.2832 - uPhase;
         p.y += e * sin(w) * uFluke * uEffort;
         p.x -= e * abs(cos(w)) * uFluke * 0.30;
-        shade += e * cos(w) * min(uFluke * 2.0, 0.06);
+        shade += e * cos(w) * min(uFluke * 2.0, 0.05);
       }
 
-      // Aleteo amplio (rayas, tortugas): los extremos van con retraso respecto al centro
-      if (uWing > 0.0) {
-        vec2 c = uv - 0.5;
-        float w = clamp(dot(c, c) * 3.0, 0.0, 1.0) * free;
-        float a = uPhase - length(c) * 3.4;
-        p.y += w * sin(a) * uWing;
-        p.x += w * cos(a) * uWing * 0.18 * sign(c.x);
-        shade += w * cos(a) * min(uWing * 2.5, 0.055);
+      // Rayas vistas desde arriba: las dos alas suben y bajan a la vez, así que las dos se acortan
+      // igual hacia la línea central; la luz dice si suben o bajan. La cola no se mueve
+      if (uFlap > 0.0) {
+        float span = clamp(abs(uv.y - uAxis) / 0.45, 0.0, 1.0);
+        float w = span * span * (1.0 - smoothstep(uDisc, uDisc + 0.07, uv.x));
+        float lift = sin(uPhase - uv.x * uLag);
+        p.y = uAxis + (p.y - uAxis) * (1.0 - uFlap * 1.5 * w * lift * lift);
+        p.x += uFlap * 0.35 * w * lift * lift;
+        shade += span * lift * (1.0 - smoothstep(uDisc, uDisc + 0.07, uv.x)) * uFlap * 0.9;
+      }
+
+      float still = 1.0 - smoothstep(uMask, uMask + 0.14, uv.y);    // columna y base: quietas
+
+      // Puntas alrededor de un cuerpo quieto: brazos de pulpo, patas, tentáculos
+      if (uRadial > 0.0) {
+        vec2 rel = (uv - uCenter.xy) * uRect.zw;
+        float far = length((uv - uCenter.xy) / uCenter.zw);
+        float w = smoothstep(1.1, 2.2, far) * still;
+        float turn = atan(rel.y, rel.x);                            // lobes es entero: sin saltos al dar la vuelta
+        float gate = mix(1.0, smoothstep(0.45, 0.95, sin(uTime * 0.6 + turn * 2.0)), uTwitch);
+        vec2 side = vec2(-rel.y, rel.x) / max(length(rel), 1.0);
+        p += side * (uRadial * uRect.w * w * gate * sin(uPhase + turn * uLobes - far * 2.0)) / uRect.zw;
+      }
+
+      // Colonias de pólipos: cada uno tiembla un poco, la roca no
+      if (uShimmer > 0.0) {
+        p += still * uShimmer * vec2(sin(uPhase + uv.x * 31.0 + uv.y * 19.0), cos(uPhase * 1.3 + uv.x * 23.0 - uv.y * 29.0));
       }
 
       // Anclado abajo: el oleaje empuja todo a la vez y las puntas tiemblan un poco más
@@ -127,14 +260,51 @@ const Animacion = (() => {
         p.y += w * uSway * 0.22 * sin(uPhase * 1.3 + uv.x * 10.0);
       }
 
-      // Brazos de cefalópodo, cada vez más libres lejos de la cabeza
-      if (uArms > 0.0) {
-        float w = smoothstep(0.38, 1.0, max(uv.x, uv.y));
-        p.x += w * uArms * sin(uPhase * 1.25 + uv.y * 8.0 + uv.x * 3.0);
-        p.y += w * uArms * cos(uPhase + uv.x * 9.0);
+      // Medusa: la campana se cierra y se abre; lo que cuelga llega tarde
+      if (uJelly > 0.0) {
+        float beat = max(sin(uPhase), 0.0);
+        float bell = 1.0 - smoothstep(0.35, 0.65, uv.y);
+        p.x = 0.5 + (p.x - 0.5) * (1.0 - uJelly * beat * beat * bell);
+        p.x += smoothstep(0.45, 1.0, uv.y) * uJelly * 0.45 * sin(uPhase - uv.y * 5.0);
       }
 
-      // Manto que se hincha y se vacía
+      // Aletas, alas y brazos sueltos (RIGS). Se calcula en píxeles para que los giros no se deformen
+      vec2 moved = vec2(0.0);
+      for (int i = 0; i < ${LIMBS}; i++) {
+        float force = uLimbSet[i].y;
+        if (force != 0.0) {
+          vec2 root = uLimb[i].xy * uRect.zw;
+          vec2 axis = uLimb[i].zw * uRect.zw - root;
+          float len = length(axis);
+          axis /= len;
+          vec2 across = vec2(-axis.y, axis.x);
+          vec2 rel = uv * uRect.zw - root;
+          float along = dot(rel, axis) / len;
+          float side = dot(rel, across);
+          float w = (1.0 - smoothstep(0.8, 1.7, abs(side) / (uLimbSet[i].x * uRect.w)))
+                  * smoothstep(0.0, 0.55, along) * (1.0 - smoothstep(1.2, 1.5, along));
+          float phase = uPhase + uLimbSet[i].z;
+          float mode = uLimbSet[i].w;
+          if (mode < 0.5) {
+            float a = force * sin(phase) * w;
+            moved += vec2(cos(a) * rel.x - sin(a) * rel.y, sin(a) * rel.x + cos(a) * rel.y) - rel;
+            shade += w * cos(phase) * abs(force) * 0.35;
+          } else if (mode < 1.5) {
+            moved += across * (force * len * w * along * sin(phase - along * 3.6 + side / uRect.w * 14.0));
+          } else if (mode < 2.5) {
+            float s = sin(phase);
+            moved -= axis * (dot(rel, axis) * force * w * s * s);
+            shade += w * s * force * 0.45;
+          } else {
+            float wave = sin(uFinPhase + side / uRect.w * 55.0);
+            moved += axis * (force * len * w * wave);
+            shade += w * wave * 0.05;
+          }
+        }
+      }
+      p += moved / uRect.zw;
+
+      // Cuerpo blando que se hincha y se vacía
       p = 0.5 + (p - 0.5) * (1.0 + uPulse * sin(uTime * uBeat * 1.15));
 
       p = mix(uv, p, uRamp);
@@ -231,7 +401,7 @@ const Animacion = (() => {
 
     uniforms = {};
     const names = ['uRect', 'uCanvas', 'uTexSize', 'uRamp', 'uPhase', 'uEffort', 'uFinPhase', 'uTime',
-      ...PARTS.filter(n => n !== 'finBeat').map(n => 'u' + n[0].toUpperCase() + n.slice(1))];
+      'uCenter', 'uLimb[0]', 'uLimbSet[0]', ...FLOATS.map(uniformName)];
     for (const name of names) uniforms[name] = gl.getUniformLocation(program, name);
     gl.enable(gl.BLEND);
     gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -331,6 +501,19 @@ const Animacion = (() => {
     return true;
   }
 
+  // Lo que no cambia de un fotograma a otro: se manda una vez por lámina
+  function setMotion() {
+    for (const part of FLOATS) gl.uniform1f(uniforms[uniformName(part)], motion[part] || 0);
+    gl.uniform4fv(uniforms.uCenter, motion.center || [0.5, 0.5, 0.2, 0.2]);
+    const limbs = new Float32Array(LIMBS * 4), settings = new Float32Array(LIMBS * 4);
+    (motion.limbs || []).slice(0, LIMBS).forEach(([x0, y0, x1, y1, width, force, shift, mode], i) => {
+      limbs.set([x0, y0, x1, y1], i * 4);
+      settings.set([width, force, shift, mode], i * 4);
+    });
+    gl.uniform4fv(uniforms['uLimb[0]'], limbs);
+    gl.uniform4fv(uniforms['uLimbSet[0]'], settings);
+  }
+
   function draw(ms) {
     const age = Math.max(0, (ms - began) / 1000);
     const t = age + seed;
@@ -343,10 +526,6 @@ const Animacion = (() => {
     gl.uniform1f(uniforms.uEffort, effort);
     gl.uniform1f(uniforms.uPhase, t * beat + 0.55 * Math.sin(t * 0.37) + 0.25 * Math.sin(t * 0.89));
     gl.uniform1f(uniforms.uFinPhase, t * (motion.finBeat || 3) + 0.8 * Math.sin(t * 0.53));
-    for (const part of PARTS) {
-      if (part === 'finBeat') continue;
-      gl.uniform1f(uniforms['u' + part[0].toUpperCase() + part.slice(1)], motion[part] || 0);
-    }
     gl.clearColor(0, 0, 0, 0);
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawElements(gl.TRIANGLES, indexCount, gl.UNSIGNED_SHORT, 0);
@@ -377,14 +556,16 @@ const Animacion = (() => {
     // La misma lámina ya en marcha (se ha guardado una nota, por ejemplo): que siga sin saltos
     if (ready && source === image && image.currentSrc === image.dataset.playing) return;
     stop();
-    if (failed || lost || stillWanted()) return;
+    const next = profile(species);
+    if (!next || failed || lost || stillWanted()) return;
     try {
       if (!gl) setup();
       source = image;
-      motion = profile(species);
+      motion = next;
       seed = (species.id * 7.31) % 40;
       if (!resize()) { onReady = () => start(image, species); return; }  // vitrina aún sin tamaño
       measureBody(image);
+      setMotion();
       image.dataset.playing = image.currentSrc;
       ready = true;
       began = performance.now();

@@ -260,17 +260,167 @@ const Vitrina = (() => {
     }
   }
 
-  function openLightbox({ src, name, sci }) {
-    lbImg.src = src;
-    lbImg.alt = name;
-    document.getElementById('lb-name').textContent = name;
-    document.getElementById('lb-sci').textContent = sci;
-    document.getElementById('lightbox').hidden = false;
-    document.getElementById('lb-close').focus();
+  /* ---------------------------------------------------------------- Visor a pantalla completa
+     Sin zoom (pedido por el usuario): solo se mira la lámina entera. Entra y sale desde su sitio en la ficha,
+     se pasa de una avistada a otra con flechas o deslizando, se cierra deslizando hacia abajo y, en vertical,
+     se puede girar para que el pez apaisado ocupe toda la pantalla. */
+  const lb = { open: false, ids: [], i: 0, shiny: null, rot: false, resolve: null, originId: null, originEl: null, opener: null, token: 0 };
+  const byId = id => document.getElementById(id);
+  const fitRect = (box, aspect) => {
+    let w = box.width, h = w / aspect;
+    if (h > box.height) { h = box.height; w = h * aspect; }
+    return { w, h, cx: box.left + box.width / 2, cy: box.top + box.height / 2 };
+  };
+
+  // Desde el sitio de la lámina en la ficha hasta su sitio en el visor (null si no se puede calcular)
+  function flipFrom() {
+    const el = lb.originEl;
+    if (!el || !el.isConnected || !el.naturalWidth) return null;
+    const r = el.getBoundingClientRect();
+    if (!r.width || !r.height) return null;
+    const aspect = el.naturalWidth / el.naturalHeight;
+    const a = fitRect(r, aspect), b = fitRect(byId('lb-frame').getBoundingClientRect(), aspect);
+    return `translate(${a.cx - b.cx}px, ${a.cy - b.cy}px) scale(${a.w / b.w})`;
   }
 
-  function closeLightbox() {
-    document.getElementById('lightbox').hidden = true;
+  function layoutLb() {
+    const f = byId('lb-frame').getBoundingClientRect();
+    const portrait = f.height > f.width * 1.1;       // en vertical, girarla aprovecha la altura
+    byId('lb-rotate').hidden = !portrait;
+    if (!portrait) lb.rot = false;
+    const w = byId('lb-wrap');
+    w.style.width = `${lb.rot ? f.height : f.width}px`;
+    w.style.height = `${lb.rot ? f.width : f.height}px`;
+    w.style.transform = `translate(-50%, -50%) rotate(${lb.rot ? 90 : 0}deg)`;
+    byId('lb-rotate').setAttribute('aria-pressed', lb.rot);
+  }
+
+  function showLb() {
+    const d = lb.resolve(lb.ids[lb.i], lb.shiny);
+    const many = lb.ids.length > 1, token = ++lb.token;
+    const im = byId('lb-img'), ph = byId('lb-ph');
+    byId('lb-name').textContent = d.name;
+    byId('lb-sci').textContent = d.sci;
+    byId('lb-count').textContent = many ? `${lb.i + 1} / ${lb.ids.length}` : '';
+    byId('lb-prev').hidden = byId('lb-next').hidden = !many;
+    const sh = byId('lb-shiny');
+    sh.hidden = !d.hasShiny;
+    sh.setAttribute('aria-pressed', d.shiny);
+    // Mientras llega la lámina grande se ve su miniatura, nunca la especie anterior
+    im.classList.add('is-loading');
+    if (d.thumb && d.thumb !== d.src) { ph.src = d.thumb; ph.hidden = false; } else ph.hidden = true;
+    im.alt = d.name;
+    im.src = d.src;
+    const done = () => {
+      if (token !== lb.token) return;
+      im.classList.remove('is-loading');
+      ph.hidden = true;
+    };
+    (im.decode ? im.decode() : Promise.resolve()).then(done, done);
+    layoutLb();
+  }
+
+  function openLightbox({ ids, index, resolve, originEl, onDismiss }) {
+    Object.assign(lb, { open: true, ids, i: index, resolve, originId: ids[index], originEl, onDismiss, shiny: null, rot: false, opener: document.activeElement });
+    const box = byId('lightbox');
+    box.hidden = false;
+    showLb();
+    byId('lb-close').focus();
+    if (reducedMotion()) return;
+    box.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 220, easing: 'ease-out' });
+    const from = flipFrom();
+    if (from) byId('lb-stage').animate([{ transform: from }, { transform: 'none' }], { duration: 320, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
+  }
+
+  function closeLightbox(instant) {
+    if (!lb.open) return;
+    lb.open = false;
+    lb.token++;
+    const box = byId('lightbox');
+    const finish = () => {
+      box.hidden = true;
+      box.style.background = '';
+      byId('lb-stage').style.transform = '';
+      if (lb.opener && lb.opener.isConnected && lb.opener.focus) lb.opener.focus();
+    };
+    if (reducedMotion() || instant) { finish(); return; }
+    // Vuelve a su sitio solo si sigue siendo la misma especie y no está girada; si no, se desvanece
+    const from = !lb.rot && lb.ids[lb.i] === lb.originId ? flipFrom() : null;
+    box.style.pointerEvents = 'none';
+    const cur = byId('lb-stage').style.transform || 'none';
+    const anims = [box.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 240, easing: 'ease-in', fill: 'forwards' })];
+    if (from) anims.push(byId('lb-stage').animate([{ transform: cur }, { transform: from }], { duration: 280, easing: 'cubic-bezier(0.4, 0, 0.2, 1)', fill: 'forwards' }));
+    Promise.all(anims.map(a => a.finished.catch(() => {}))).then(() => {
+      anims.forEach(a => a.cancel());
+      box.style.pointerEvents = '';
+      finish();
+    });
+  }
+
+  function stepLightbox(dir) {
+    if (!lb.open || lb.ids.length < 2) return;
+    lb.i = (lb.i + dir + lb.ids.length) % lb.ids.length;
+    lb.shiny = null;
+    showLb();
+    if (!reducedMotion()) byId('lb-stage').animate([{ opacity: 0, transform: `translateX(${dir * 28}px)` }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'ease-out' });
+  }
+
+  function initLightbox() {
+    const box = byId('lightbox'), frame = byId('lb-frame'), stage = byId('lb-stage');
+    byId('lb-prev').addEventListener('click', () => stepLightbox(-1));
+    byId('lb-next').addEventListener('click', () => stepLightbox(1));
+    byId('lb-rotate').addEventListener('click', () => { lb.rot = !lb.rot; layoutLb(); });
+    byId('lb-shiny').addEventListener('click', () => {
+      lb.shiny = !lb.resolve(lb.ids[lb.i], lb.shiny).shiny;
+      showLb();
+    });
+    window.addEventListener('resize', () => { if (lb.open) layoutLb(); });
+
+    // Teclado: flechas para cambiar de especie y tabulador atrapado dentro del visor
+    document.addEventListener('keydown', e => {
+      if (!lb.open) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); stepLightbox(1); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); stepLightbox(-1); }
+      else if (e.key === 'Tab') {
+        const items = [...box.querySelectorAll('button')].filter(b => !b.hidden);
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    });
+
+    // Deslizar: a los lados cambia de especie, hacia abajo cierra
+    let drag = null;
+    frame.addEventListener('pointerdown', e => {
+      if (e.target.closest('button') || !lb.open) return;
+      drag = { x: e.clientX, y: e.clientY, dx: 0, dy: 0, mode: null };
+      frame.setPointerCapture(e.pointerId);
+    });
+    frame.addEventListener('pointermove', e => {
+      if (!drag) return;
+      drag.dx = e.clientX - drag.x;
+      drag.dy = e.clientY - drag.y;
+      if (!drag.mode && Math.max(Math.abs(drag.dx), Math.abs(drag.dy)) > 8) drag.mode = drag.dy > Math.abs(drag.dx) ? 'down' : 'side';
+      if (drag.mode === 'down') {
+        stage.style.transform = `translateY(${Math.max(0, drag.dy)}px)`;
+        box.style.background = `rgba(6, 13, 16, ${1 - Math.min(Math.max(0, drag.dy) / 320, 0.6)})`;
+      } else if (drag.mode === 'side') {
+        stage.style.transform = `translateX(${drag.dx * 0.4}px)`;
+      }
+    });
+    const release = () => {
+      if (!drag) return;
+      const { mode, dx, dy } = drag;
+      drag = null;
+      const cur = stage.style.transform || 'none';
+      stage.style.transform = '';
+      box.style.background = '';
+      if (mode === 'down' && dy > 90) { stage.style.transform = cur; lb.onDismiss(); return; }
+      if (mode === 'side' && Math.abs(dx) > 60) { stepLightbox(dx < 0 ? 1 : -1); return; }
+      if (mode && !reducedMotion()) stage.animate([{ transform: cur }, { transform: 'none' }], { duration: 180, easing: 'ease-out' });
+    };
+    frame.addEventListener('pointerup', release);
+    frame.addEventListener('pointercancel', release);
   }
 
   function init() {
@@ -278,7 +428,7 @@ const Vitrina = (() => {
     img = document.getElementById('specimen-img');
     ph = document.getElementById('specimen-ph');
     fallback = document.getElementById('specimen-fallback');
-    lbImg = document.getElementById('lb-img');
+    initLightbox();
 
     startSea(document.getElementById('sea-canvas'), { anchor: document.getElementById('specimen-art') });
     Animacion.init(document.getElementById('specimen-art'), document.getElementById('specimen-canvas'), animate);
@@ -296,5 +446,5 @@ const Vitrina = (() => {
     }
   }
 
-  return { init, show, openLightbox, closeLightbox, startSea, createSeaPainter, reducedMotion };
+  return { init, show, openLightbox, closeLightbox, stepLightbox, startSea, createSeaPainter, reducedMotion };
 })();

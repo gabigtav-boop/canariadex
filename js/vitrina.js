@@ -423,6 +423,68 @@ const Vitrina = (() => {
     frame.addEventListener('pointercancel', release);
   }
 
+  /* Respuesta de los botones: hundido al tocar; al soltar, rebote, un destello donde se ha tocado
+     y un pequeño gesto del icono. Nada de esto retrasa la acción. */
+  const TAPPABLE = '.btn, .vitrina-nav button, .vitrina-close, .vitrina-zoom, .lb-nav, .chip, .filter-toggle, .sym-btn';
+
+  function initTap() {
+    let pressed = null;
+    const release = () => { pressed?.classList.remove('is-pressed'); pressed = null; };
+    document.addEventListener('pointerdown', e => {
+      release();
+      const el = e.target.closest(TAPPABLE);
+      if (!el || el.disabled || e.button > 0) return;
+      pressed = el;
+      el.classList.add('is-pressed');
+    }, { passive: true });
+    // pointercancel: el dedo estaba desplazando la página, no pulsando
+    document.addEventListener('pointerup', release, { passive: true });
+    document.addEventListener('pointercancel', release, { passive: true });
+    window.addEventListener('blur', release);
+
+    // En captura, antes de que la acción vuelva a pintar el botón o lo oculte
+    document.addEventListener('click', e => {
+      const el = e.target.closest(TAPPABLE);
+      if (!el || el.disabled || reducedMotion()) return;
+      const box = el.getBoundingClientRect();
+      const keyboard = !e.detail;
+      const x = keyboard ? box.width / 2 : e.clientX - box.left;
+      const y = keyboard ? box.height / 2 : e.clientY - box.top;
+      const id = el.id;
+      setTimeout(() => {
+        // Algunos botones se crean de nuevo al pulsarlos (Avistada, Shiny): el efecto va en el nuevo
+        const target = el.isConnected ? el
+          : (id && document.getElementById(id)) || document.elementFromPoint(box.left + x, box.top + y)?.closest(TAPPABLE);
+        if (target) bounce(target, x, y);
+      }, 0);
+    }, true);
+  }
+
+  function bounce(el, x, y) {
+    el.animate([{ scale: 0.95 }, { scale: 1.035, offset: 0.45 }, { scale: 0.992, offset: 0.75 }, { scale: 1 }],
+      { duration: 420, easing: 'ease-out' });
+
+    if (getComputedStyle(el).position === 'static') el.style.position = 'relative';
+    el.querySelector(':scope > .tap-fx')?.remove();
+    const fx = document.createElement('span');
+    fx.className = 'tap-fx';
+    fx.setAttribute('aria-hidden', 'true');
+    fx.style.setProperty('--x', `${x}px`);
+    fx.style.setProperty('--y', `${y}px`);
+    fx.style.setProperty('--d', `${Math.max(el.offsetWidth, el.offsetHeight) * 2.4}px`);
+    el.append(fx);
+    setTimeout(() => fx.remove(), 520);
+
+    const icon = el.querySelector(':scope > svg');
+    if (!icon) return;
+    const label = `${el.id} ${el.getAttribute('aria-label') || ''} ${el.textContent}`;
+    const move = /anterior|atrás/i.test(label) ? [{ translate: '0' }, { translate: '-3px' }, { translate: '0' }]
+      : /siguiente/i.test(label) ? [{ translate: '0' }, { translate: '3px' }, { translate: '0' }]
+        : /shiny/i.test(label) ? [{ rotate: '0deg', scale: 1 }, { rotate: '45deg', scale: 1.3 }, { rotate: '90deg', scale: 1 }]
+          : [{ scale: 1 }, { scale: 1.18 }, { scale: 1 }];
+    icon.animate(move, { duration: 380, easing: 'cubic-bezier(0.3, 0.7, 0.3, 1)' });
+  }
+
   function init() {
     stage = document.getElementById('stage');
     img = document.getElementById('specimen-img');
@@ -437,6 +499,12 @@ const Vitrina = (() => {
     document.getElementById('specimen-art').addEventListener('click', () => {
       if (!img.hidden && !stage.classList.contains('is-locked')) window.openLightbox();
     });
+    // Safari puede ignorar el «sin zoom» de la cabecera: el pellizco se corta también aquí, en toda la app
+    document.addEventListener('gesturestart', e => e.preventDefault(), { passive: false });
+    // Sin un oyente de toque, Safari del iPhone no dibuja el estado :active de los botones
+    document.addEventListener('touchstart', () => {}, { passive: true });
+    initTap();
+
     // La pantalla completa es para mirar la lámina entera: ni pellizco, ni doble clic, ni rueda la amplían
     const lightbox = document.getElementById('lightbox');
     const block = e => e.preventDefault();

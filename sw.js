@@ -3,7 +3,7 @@
    - Láminas y miniaturas: primero la caché, sin preguntar a la red (ahorra datos); solo se piden si faltan.
      Una lámina regenerada se renueva desde js/app.js (syncArtCache), que compara las huellas de especies.json.
      La caché sobrevive a las versiones del shell. */
-const VERSION = '5141d4dcea';
+const VERSION = 'c28dc604d4';
 const SHELL = `canariadex-shell-${VERSION}`;
 const ART = 'canariadex-art';      // el mismo nombre que en js/app.js
 // En el Mac (servidor local) manda lo del disco; la caché solo entra si el servidor está apagado

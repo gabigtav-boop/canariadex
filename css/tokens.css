@@ -34,10 +34,10 @@
   /* Controles: redondos (píldora y círculo, pedido por el usuario) con un vidrio muy sutil */
   --r-ctl: 999px;
   --r-sm: 999px;
-  --glass: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.018));
-  --glass-hi: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
-  --glass-edge: rgba(190, 222, 232, 0.17);
-  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), inset 0 -1px 0 rgba(0, 0, 0, 0.22), 0 1px 2px rgba(0, 0, 0, 0.32);
+  --glass: linear-gradient(180deg, rgba(190, 222, 232, 0.115), rgba(190, 222, 232, 0.05));
+  --glass-hi: linear-gradient(180deg, rgba(190, 222, 232, 0.17), rgba(190, 222, 232, 0.08));
+  --glass-edge: rgba(190, 222, 232, 0.085);   /* borde casi invisible: el volumen lo da la luz de arriba */
+  --glass-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.09), 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 12px -6px rgba(0, 0, 0, 0.55);
   --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
 
   /* Rarezas (9-12-2026, pedido por el usuario: más llamativas y con más peso). Más croma que el resto de
@@ -50,7 +50,10 @@
   --sans: "SF Pro Display", "SF Pro Text", -apple-system, "Helvetica Neue", "Segoe UI", system-ui, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 
-  --header-h: calc(62px + env(safe-area-inset-top));
+  /* Zona de arriba que no se puede usar. --aire lo pone app.css solo en la app instalada en el iPhone */
+  --aire: 0px;
+  --safe-top: calc(env(safe-area-inset-top) + var(--aire));
+  --header-h: calc(62px + var(--safe-top));
   /* Márgenes laterales: nunca menores que la zona segura (iPhone en horizontal) */
   --pad: max(clamp(18px, 3.2vw, 44px), env(safe-area-inset-left), env(safe-area-inset-right));
   --tabbar-h: 0px;        /* barra de pestañas de abajo: solo en el móvil (app.css) */

@@ -2,7 +2,9 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Sin zoom (pedido por el usuario): ni pellizcando ni con doble toque. El resto lo hace touch-action en app.css -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#060d10">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -44,6 +46,9 @@
       </nav>
     </div>
   </header>
+
+  <!-- En móvil y tableta se desplaza esta zona y no la página (ver app.css, «La app no se mueve») -->
+  <div id="page" class="page">
 
   <!-- ==================== VISTA 1: DEX (VITRINA DIVIDIDA) ==================== -->
   <main id="view-atlas" class="atlas-layout">
@@ -265,16 +270,18 @@
         <h2>Copia de seguridad</h2>
       </div>
       <div class="backup-row">
-        <button type="button" class="btn" onclick="exportJSON()">Exportar JSON</button>
+        <button type="button" class="btn" onclick="exportJSON()">Guardar copia</button>
         <label class="btn" style="cursor:pointer;">
-          Importar JSON
+          Recuperar copia
           <input type="file" accept=".json,application/json" onchange="importJSON(event)" hidden>
         </label>
-        <button type="button" class="btn" onclick="loadDemoSample()">Cargar muestra demo</button>
+        <button type="button" class="btn btn-quiet" onclick="loadDemoSample()">Cargar muestra demo</button>
         <button type="button" class="btn btn-danger" onclick="requestReset()">Reiniciar datos</button>
       </div>
     </div>
   </section>
+
+  </div><!-- /page -->
 
   <!-- ==================== PANTALLA COMPLETA, CONFIRMACIÓN Y TOAST ==================== -->
   <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lb-name">
@@ -287,18 +294,21 @@
       </div>
     </div>
     <div id="lb-frame" class="lightbox-frame">
-      <button type="button" id="lb-prev" class="lb-nav lb-prev" aria-label="Especie anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
       <div id="lb-stage" class="lb-stage">
         <div id="lb-wrap" class="lb-wrap">
           <img id="lb-ph" alt="" draggable="false" hidden>
           <img id="lb-img" alt="" draggable="false">
         </div>
       </div>
-      <button type="button" id="lb-next" class="lb-nav lb-next" aria-label="Especie siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
     </div>
-    <div class="lightbox-caption">
-      <span id="lb-name" class="lightbox-name"></span>
-      <span id="lb-sci" class="specimen-sci"></span>
+    <!-- Las flechas van a los lados del nombre: nunca encima del animal -->
+    <div class="lightbox-foot">
+      <button type="button" id="lb-prev" class="lb-nav lb-prev" aria-label="Especie anterior"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5 7 10l5.5 5.5"/></svg></button>
+      <div class="lightbox-caption">
+        <span id="lb-name" class="lightbox-name"></span>
+        <span id="lb-sci" class="specimen-sci"></span>
+      </div>
+      <button type="button" id="lb-next" class="lb-nav lb-next" aria-label="Especie siguiente"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5 13 10l-5.5 5.5"/></svg></button>
     </div>
   </div>
 

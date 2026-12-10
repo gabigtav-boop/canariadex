@@ -289,6 +289,11 @@ const Identificar = (() => {
     el('id-questions').addEventListener('click', onQuestion);
     el('id-results').addEventListener('click', onResult);
     el('id-jump').addEventListener('click', () => el('id-results').scrollIntoView({ behavior: 'smooth' }));
+    // El botón flotante solo está mientras las candidatas no se ven: encima de ellas estorbaba
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => el('id-jump').classList.toggle('is-off', entry.isIntersecting),
+        { rootMargin: '0px 0px -40% 0px' }).observe(el('id-results'));
+    }
   }
 
   const labels = {

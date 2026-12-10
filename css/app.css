@@ -3,7 +3,7 @@
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
-html { background: var(--bg); }
+html { background: var(--bg); touch-action: pan-x pan-y; }   /* sin zoom: ni pellizco ni doble toque */
 body {
   margin: 0;
   background: var(--bg);
@@ -18,7 +18,7 @@ h1, h2, h3, h4, p { margin: 0; }
 h1, h2, h3, h4 { font-weight: 300; letter-spacing: -0.01em; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
 input, textarea { font: inherit; color: inherit; }
-:focus-visible { outline: 2px solid var(--ion); outline-offset: 2px; border-radius: 3px; }
+:focus-visible { outline: 2px solid var(--ion); outline-offset: 2px; }
 
 .micro {
   font-size: 11.5px;
@@ -42,7 +42,7 @@ input, textarea { font: inherit; color: inherit; }
   z-index: 30;
   height: var(--header-h);
   background: var(--bg);
-  padding: env(safe-area-inset-top) var(--pad) 0;
+  padding: var(--safe-top) var(--pad) 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -69,7 +69,7 @@ input, textarea { font: inherit; color: inherit; }
   border-bottom: 1px solid transparent;
   transition: color 0.2s, border-color 0.2s;
 }
-.nav-tabs button:hover, .cat-btn:hover { color: var(--ink); }
+@media (hover: hover) { .nav-tabs button:hover, .cat-btn:hover { color: var(--ink); } }
 .nav-tabs button[aria-pressed="true"], .cat-btn[aria-pressed="true"] { color: var(--ink); border-bottom-color: var(--ion); }
 
 .fieldbar {
@@ -99,9 +99,10 @@ input, textarea { font: inherit; color: inherit; }
 .search-input::placeholder { color: var(--muted); }
 .search-input:focus { outline: none; border-bottom-color: var(--ion); }
 .search-clear { position: absolute; right: 0; color: var(--muted); font-size: 18px; line-height: 1; padding: 4px; }
-.search-clear:hover { color: var(--ink); }
+@media (hover: hover) { .search-clear:hover { color: var(--ink); } }
 
-.cat-strip { overflow-x: auto; scrollbar-width: none; flex: 1 1 320px; min-width: 0; }
+/* Solo se desliza de lado: sin overflow-y, el dedo podía subir y bajar la fila entera */
+.cat-strip { overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; flex: 1 1 320px; min-width: 0; }
 .cat-strip::-webkit-scrollbar { display: none; }
 .cat-strip { order: 3; flex-basis: 100%; }      /* los grupos, en línea propia */
 
@@ -121,7 +122,8 @@ input, textarea { font: inherit; color: inherit; }
   padding: 0 14px;
   transition: color 0.16s var(--ease), border-color 0.16s var(--ease), background 0.16s var(--ease);
 }
-.filter-toggle:hover, .filter-toggle[aria-expanded="true"] { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); }
+.filter-toggle[aria-expanded="true"] { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); }
+@media (hover: hover) { .filter-toggle:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); } }
 .filter-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
 
 .filters-drawer {
@@ -137,7 +139,7 @@ input, textarea { font: inherit; color: inherit; }
 .filter-group-label { display: block; margin-bottom: 9px; }
 .chip-list { display: flex; flex-wrap: wrap; gap: 5px; }
 .chip { font-size: 12.5px; color: var(--ink-2); border: 1px solid var(--hairline); border-radius: 999px; padding: 4px 11px; transition: color 0.16s var(--ease), border-color 0.16s var(--ease), background 0.16s var(--ease); }
-.chip:hover { color: var(--ink); border-color: var(--hairline-strong); }
+@media (hover: hover) { .chip:hover { color: var(--ink); border-color: var(--hairline-strong); } }
 .chip[aria-pressed="true"] { color: var(--bg); background: var(--ion); border-color: var(--ion); }
 .filters-footer { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; }
 .reset-link { font-size: 13px; color: var(--ion); text-decoration: underline; text-underline-offset: 3px; }
@@ -304,8 +306,7 @@ input, textarea { font: inherit; color: inherit; }
   transition: color 0.16s var(--ease), border-color 0.16s var(--ease), background 0.16s var(--ease), transform 0.09s var(--ease);
 }
 .vitrina-nav button { width: 32px; }
-.vitrina-nav button:hover, .vitrina-close:hover, .vitrina-zoom:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); }
-.vitrina-nav button:active, .vitrina-close:active, .vitrina-zoom:active { transform: translateY(1px); }
+@media (hover: hover) { .vitrina-nav button:hover, .vitrina-close:hover, .vitrina-zoom:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); } }
 .vitrina-nav svg { width: 13px; height: 13px; }
 .vitrina-close { display: none; font-size: 13px; font-weight: 500; padding: 0 14px 0 10px; }
 /* «Ver lámina» en la cabecera: nunca encima del animal */
@@ -464,22 +465,21 @@ input, textarea { font: inherit; color: inherit; }
 .btn-fx { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none; }
 .btn-sheen { position: absolute; inset: -1px; background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, 0.34) 50%, transparent 70%); transform: translateX(-130%); }
 .btn-ring { position: absolute; inset: -1px; border-radius: inherit; pointer-events: none; }
-.btn:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); }
-.btn:active { transform: translateY(1px); }
+@media (hover: hover) { .btn:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); background: var(--glass-hi); } }
 .btn-primary {
   color: var(--on-coral);
   border-color: color-mix(in srgb, var(--coral-hi) 70%, white);
   background: linear-gradient(180deg, var(--coral-hi), var(--coral));
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), inset 0 -1px 0 rgba(0, 0, 0, 0.12), 0 1px 3px rgba(0, 0, 0, 0.35), 0 4px 14px -6px color-mix(in srgb, var(--coral) 60%, transparent);
 }
-.btn-primary:hover { color: var(--on-coral); border-color: color-mix(in srgb, var(--coral-hi) 55%, white); background: linear-gradient(180deg, color-mix(in srgb, var(--coral-hi) 82%, white), var(--coral-hi)); }
-.btn-seen { color: var(--coral); border-color: color-mix(in srgb, var(--coral) 45%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--coral) 13%, transparent), color-mix(in srgb, var(--coral) 5%, transparent)); }
-.btn-seen:hover { color: var(--coral-hi); border-color: color-mix(in srgb, var(--coral) 75%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--coral) 18%, transparent), color-mix(in srgb, var(--coral) 8%, transparent)); }
-.btn-shiny { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 34%, transparent); }
-.btn-shiny:hover { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 65%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--gold) 12%, transparent), color-mix(in srgb, var(--gold) 4%, transparent)); }
+@media (hover: hover) { .btn-primary:hover { color: var(--on-coral); border-color: color-mix(in srgb, var(--coral-hi) 55%, white); background: linear-gradient(180deg, color-mix(in srgb, var(--coral-hi) 82%, white), var(--coral-hi)); } }
+.btn-seen { color: var(--coral); border-color: color-mix(in srgb, var(--coral) 22%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--coral) 18%, transparent), color-mix(in srgb, var(--coral) 8%, transparent)); }
+@media (hover: hover) { .btn-seen:hover { color: var(--coral-hi); border-color: color-mix(in srgb, var(--coral) 75%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--coral) 18%, transparent), color-mix(in srgb, var(--coral) 8%, transparent)); } }
+.btn-shiny { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 16%, transparent); }
+@media (hover: hover) { .btn-shiny:hover { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 65%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--gold) 12%, transparent), color-mix(in srgb, var(--gold) 4%, transparent)); } }
 .btn-shiny[aria-pressed="true"] { color: #1d1404; border-color: color-mix(in srgb, var(--gold) 70%, white); background: linear-gradient(180deg, color-mix(in srgb, var(--gold) 80%, white), var(--gold)); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 1px 3px rgba(0, 0, 0, 0.35); }
 .btn-shiny[aria-pressed="true"] .ico { fill: currentColor; }
-.btn-danger:hover { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 60%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--warn) 12%, transparent), transparent); }
+@media (hover: hover) { .btn-danger:hover { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 60%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--warn) 12%, transparent), transparent); } }
 @media (pointer: coarse) {
   .btn { height: 44px; }
   /* Pantallas táctiles: zonas de toque de 44 px sin cambiar el dibujo */
@@ -504,16 +504,17 @@ input, textarea { font: inherit; color: inherit; }
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 .specimen-actions.is-dock #btn-seen { flex: 1; }
+.specimen-actions.is-dock .l-long { display: none; }
 .specimen-actions.is-dock .btn { height: 46px; }
-.specimen-actions.is-dock .btn-shiny, .specimen-actions.is-dock .btn-compare { width: 46px; padding: 0; }
-.specimen-actions.is-dock .btn-shiny .ico, .specimen-actions.is-dock .btn-compare .ico { margin: 0; }
-.specimen-actions.is-dock .btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.specimen-actions.is-dock .btn-shiny, .specimen-actions.is-dock .btn-compare { flex: none; flex-direction: column; gap: 2px; width: 62px; padding: 0; font-size: 10.5px; }
+.specimen-actions.is-dock .btn-shiny .ico, .specimen-actions.is-dock .btn-compare .ico { margin: 0; width: 17px; height: 17px; }
 @media (min-width: 1024px) {
   .specimen-actions.is-dock #btn-seen { max-width: 420px; }
   /* Si la ficha es ancha, Shiny y Comparar dicen su nombre */
   @container ficha (min-width: 520px) {
-    .specimen-actions.is-dock :is(.btn-shiny, .btn-compare) { width: auto; padding: 0 18px; }
-    .specimen-actions.is-dock :is(.btn-shiny, .btn-compare) .btn-label { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+    .specimen-actions.is-dock :is(.btn-shiny, .btn-compare) { flex-direction: row; gap: 8px; width: auto; padding: 0 18px; font-size: 14px; }
+    .specimen-actions.is-dock .l-short { display: none; }
+    .specimen-actions.is-dock .l-long { display: inline; }
     .specimen-actions.is-dock :is(.btn-shiny, .btn-compare) .ico { margin-left: -2px; }
   }
 }
@@ -551,7 +552,7 @@ input, textarea { font: inherit; color: inherit; }
 .fuentes p { margin-top: 12px; font-size: 12px; color: var(--muted); }
 .symbiosis-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 12px; }
 .sym-btn { font-size: 13px; color: var(--ink-2); border: 1px solid var(--glass-edge); border-radius: var(--r-sm); background: var(--glass); padding: 6px 12px; }
-.sym-btn:hover { color: var(--ink); border-color: var(--ion); }
+@media (hover: hover) { .sym-btn:hover { color: var(--ink); border-color: var(--ion); } }
 .sym-btn span { font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; color: var(--muted); margin-right: 7px; }
 
 .note-area { width: 100%; margin-top: 10px; min-height: 80px; background: var(--surface); border: 1px solid var(--hairline); border-radius: 8px; padding: 11px 14px; font-size: 14px; resize: vertical; }
@@ -579,11 +580,11 @@ input, textarea { font: inherit; color: inherit; }
 .art-progress + .art-progress { margin-top: 2px; }
 .offline-btn { margin-top: 14px; }
 .btn:disabled { opacity: 0.6; cursor: progress; }
-.btn:disabled:hover { color: var(--ink-2); border-color: var(--hairline-strong); }
+@media (hover: hover) { .btn:disabled:hover { color: var(--ink-2); border-color: var(--hairline-strong); } }
 
 .cat-progress-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 28px; }
 .cat-progress-item { display: flex; align-items: center; gap: 16px; border-top: 1px solid var(--hairline); padding: 14px 0; text-align: left; min-width: 0; }
-.cat-progress-item:hover { border-top-color: var(--ion); }
+@media (hover: hover) { .cat-progress-item:hover { border-top-color: var(--ion); } }
 .cat-p-art { width: 84px; height: 52px; display: grid; grid-template-rows: 52px; place-items: center; flex: none; }
 .cat-p-art > * { width: 100%; height: 100%; min-height: 0; }
 .cat-p-art { position: relative; overflow: hidden; }
@@ -619,7 +620,7 @@ input, textarea { font: inherit; color: inherit; }
   flex-direction: column;
   align-items: center;
   gap: 12px;
-  padding: calc(14px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
+  padding: calc(14px + var(--safe-top)) max(16px, env(safe-area-inset-right)) calc(18px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left));
   background: var(--bg);
   touch-action: none;
 }
@@ -632,11 +633,12 @@ input, textarea { font: inherit; color: inherit; }
 .lb-wrap { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
 .lb-wrap img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; -webkit-user-select: none; user-select: none; }
 .lb-wrap img.is-loading { opacity: 0; }
-.lb-nav { position: absolute; z-index: 2; top: 50%; translate: 0 -50%; width: 44px; height: 44px; display: grid; place-items: center; color: var(--ink-2); border: 1px solid var(--glass-edge); border-radius: 999px; background: var(--glass); box-shadow: var(--glass-shadow); transition: color 0.16s var(--ease), border-color 0.16s var(--ease); }
-.lb-nav:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); }
+.lb-nav { grid-row: 1; width: 44px; height: 44px; display: grid; place-items: center; color: var(--ink-2); border: 1px solid var(--glass-edge); border-radius: 999px; background: var(--glass); box-shadow: var(--glass-shadow); transition: color 0.16s var(--ease), border-color 0.16s var(--ease); }
+@media (hover: hover) { .lb-nav:hover { color: var(--ink); border-color: rgba(173, 216, 239, 0.45); } }
 .lb-nav svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
-.lb-prev { left: 0; } .lb-next { right: 0; }
-.lightbox-caption { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
+.lightbox-foot { display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 12px; width: 100%; max-width: 720px; }
+.lb-prev { grid-column: 1; } .lb-next { grid-column: 3; }
+.lightbox-caption { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; }
 .lightbox-name { font-size: 36px; font-weight: 200; line-height: 1.1; letter-spacing: -0.02em; }
 .lightbox-caption .specimen-sci { margin: 0; }
 
@@ -706,7 +708,6 @@ input, textarea { font: inherit; color: inherit; }
 
 @media (max-width: 860px) {
   .identify-view { grid-template-columns: minmax(0, 1fr); }
-  .id-results { scroll-margin-top: calc(var(--header-h) + 8px); }
   .identify-view .id-jump:not([hidden]) {
     display: inline-flex;
     position: fixed;
@@ -744,6 +745,17 @@ input, textarea { font: inherit; color: inherit; }
    TABLETA Y MÓVIL
    ========================================================================= */
 @media (max-width: 1023px) {
+  /* La app no se mueve: solo se desplaza .page. Instalada en el iPhone, al desplazarse la página entera
+     iOS difuminaba la cabecera, y la ficha escondida a la derecha permitía alejar la vista */
+  html, body { height: 100%; overflow: hidden; }
+  body { position: fixed; inset: 0; display: flex; flex-direction: column; }
+  .topbar { position: relative; flex: none; }
+  .page { flex: 1; min-height: 0; overflow: hidden auto; overscroll-behavior: contain; }
+  body:has(.vitrina-pane.open) .page { overflow: hidden; }
+  .fieldbar { top: 0; }
+  .atlas-layout { min-height: 100%; }
+  .id-card, .id-results { scroll-margin-top: 8px; }
+
   .atlas-layout { grid-template-columns: minmax(0, 1fr); }
   .plates-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); }
 
@@ -753,19 +765,19 @@ input, textarea { font: inherit; color: inherit; }
     inset: 0;
     top: 0;
     height: 100dvh;
-    padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
+    padding: var(--safe-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);
     border-left: 0;
     z-index: 50;
     transform: translateX(100%);
     pointer-events: none;
     visibility: hidden;
-    touch-action: pan-y pinch-zoom;       /* el arrastre lateral es para volver (nav.js) */
+    touch-action: pan-y;       /* el arrastre lateral es para volver (nav.js) */
     transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.32s ease;
   }
   .vitrina-pane.open { transform: translateX(0); pointer-events: auto; visibility: visible; }
   .vitrina-pane.no-anim { transition: none; }
   .vitrina-pane.is-swiping { box-shadow: -18px 0 40px rgba(0, 0, 0, 0.5); }
-  .compare { touch-action: pan-y pinch-zoom; }
+  .compare { touch-action: pan-y; }
   .compare.is-swiping { box-shadow: -18px 0 40px rgba(0, 0, 0, 0.5); }
 
   /* «Atrás» a la izquierda y el paso entre especies a la derecha */
@@ -785,7 +797,7 @@ input, textarea { font: inherit; color: inherit; }
 
 /* ---------------------------------------------------------------- Móvil en vertical */
 @media (max-width: 680px) {
-  :root { --tabbar-h: calc(56px + env(safe-area-inset-bottom)); --header-h: calc(52px + env(safe-area-inset-top)); }
+  :root { --tabbar-h: calc(56px + env(safe-area-inset-bottom)); --header-h: calc(52px + var(--safe-top)); }
   body { padding-bottom: var(--tabbar-h); }
 
   /* Arriba la marca y el contador; las pestañas bajan al alcance del pulgar */
@@ -837,6 +849,7 @@ input, textarea { font: inherit; color: inherit; }
   .col-block:first-child { padding-top: 22px; }
   .col-head { margin-bottom: 20px; }
   .cat-progress-list, .medals-grid { grid-template-columns: 1fr; }
+  .lightbox-name { font-size: 28px; }
   /* Las tres cifras en una fila: se leen de un vistazo */
   .col-summary > div { padding: 14px 8px 0 0; }
   .col-summary > div + div { padding-left: 12px; }
@@ -858,9 +871,23 @@ input, textarea { font: inherit; color: inherit; }
   .col-summary .sum-value { font-size: 32px; }
 }
 
+/* ---------------------------------------------------------------- App instalada en el móvil */
+@media (display-mode: standalone) and (max-width: 1023px) {
+  /* iOS difumina lo que queda justo bajo la barra de estado (se leía borroso «canariadex»): se baja.
+     Sin muesca ni barra translúcida el hueco de arriba es 0 y no se añade nada */
+  :root { --aire: min(env(safe-area-inset-top), 22px); }
+  /* y la ventana que da iOS se queda corta: dejaba un hueco bajo las pestañas. 100vh sí es la pantalla */
+  html { height: 100vh; }
+  body, .lightbox, .compare { bottom: auto; height: 100vh; }
+  .vitrina-pane { bottom: auto; height: 100vh; }
+}
+@media (display-mode: standalone) and (max-width: 680px) {
+  .nav-tabs { inset: calc(100vh - var(--tabbar-h)) 0 auto 0; }
+}
+
 /* ---------------------------------------------------------------- Móvil en horizontal: poca altura */
 @media (orientation: landscape) and (max-height: 500px) and (max-width: 1023px) {
-  :root { --header-h: calc(46px + env(safe-area-inset-top)); }
+  :root { --header-h: calc(46px + var(--safe-top)); }
   .fieldbar { position: static; }
   .plates-grid { grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); column-gap: 18px; }
   .catalog-pane { padding-top: 16px; }
@@ -888,7 +915,7 @@ input, textarea { font: inherit; color: inherit; }
   .cifras small { margin-top: 3px; font-size: 12px; line-height: 1.35; }
   .specimen-actions.is-dock { padding-top: 6px; padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
   .specimen-actions.is-dock .btn { height: 38px; }
-  .specimen-actions.is-dock .btn-shiny, .specimen-actions.is-dock .btn-compare { width: 38px; }
+  .specimen-actions.is-dock .btn-shiny, .specimen-actions.is-dock .btn-compare { flex-direction: row; gap: 6px; width: auto; padding: 0 13px; font-size: 12px; }
   .identify-view h2 { font-size: 30px; }
 }
 
@@ -908,12 +935,12 @@ input, textarea { font: inherit; color: inherit; }
 .look-art .noart { font-size: 9.5px; }
 .look-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
 .look-name { font-size: 18px; color: var(--ink); }
-.look-row:hover .look-name { color: var(--ion); }
+@media (hover: hover) { .look-row:hover .look-name { color: var(--ion); } }
 .look-nodiff { font-size: 12px; color: var(--muted); }
 
 .compare { position: fixed; inset: 0; z-index: 52; display: flex; flex-direction: column; background: var(--bg); }
 .compare[hidden] { display: none; }
-.compare-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: calc(12px + env(safe-area-inset-top)) var(--pad) 12px; border-bottom: 1px solid var(--hairline); }
+.compare-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: calc(12px + var(--safe-top)) var(--pad) 12px; border-bottom: 1px solid var(--hairline); }
 .compare-top h2 { font-size: 30px; font-weight: 200; letter-spacing: -0.02em; }
 .compare-scroll { flex: 1; overflow-y: auto; padding: 18px var(--pad) calc(40px + env(safe-area-inset-bottom)); }
 .compare-scroll > * { max-width: 1040px; margin-left: auto; margin-right: auto; }
@@ -932,3 +959,48 @@ input, textarea { font: inherit; color: inherit; }
 .cmp-ok { color: var(--sage); }
 .cmp-care { color: var(--gold); }
 .cmp-stop { color: var(--warn); }
+
+/* =========================================================================
+   BOTONES · respuesta, jerarquía y zonas de toque (10-12-2026)
+   Tres niveles: principal (coral relleno), secundario (vidrio) y terciario (.btn-quiet, solo texto).
+   Lo que borra va en rojo.
+   ========================================================================= */
+
+/* Pulsado: se hunde y se aclara. En el iPhone hace falta además el touchstart de vitrina.js */
+/* Tacto: se hunde en cuanto se toca y al soltar rebota (el rebote, el destello y el gesto del
+   icono los pone js/vitrina.js, porque un toque rápido no deja ver el :active) */
+:is(.btn, .vitrina-nav button, .vitrina-close, .vitrina-zoom, .lb-nav, .chip, .filter-toggle, .sym-btn) { transition: color 0.18s var(--ease), background-color 0.18s var(--ease), border-color 0.18s var(--ease), box-shadow 0.18s var(--ease), scale 0.16s var(--ease), filter 0.22s var(--ease), opacity 0.18s var(--ease); }
+:is(.btn, .vitrina-nav button, .vitrina-close, .vitrina-zoom, .lb-nav, .chip, .filter-toggle, .sym-btn).is-pressed { scale: 0.95; filter: brightness(1.18); transition-duration: 0.05s; }
+.tap-fx { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none; }
+.tap-fx::before { content: ""; position: absolute; left: var(--x); top: var(--y); width: var(--d); height: var(--d); translate: -50% -50%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.12) 60%, transparent); animation: tap-bloom 0.5s var(--ease) forwards; }
+@keyframes tap-bloom { from { scale: 0.25; opacity: 1; } to { scale: 1; opacity: 0; } }
+:is(.nav-tabs button, .cat-btn, .reset-link, .search-clear, .split-grip button, .cat-progress-item, .look-row, .id-card-head, .plate):active { opacity: 0.6; }
+
+.btn:disabled { cursor: default; }
+/* Descargando: el propio botón se va llenando */
+.btn.is-busy { opacity: 1; cursor: progress; color: var(--ink); font-variant-numeric: tabular-nums; background: linear-gradient(90deg, rgba(173, 216, 239, 0.24) var(--p, 0%), rgba(255, 255, 255, 0.03) var(--p, 0%)); }
+
+.btn-quiet { border-color: transparent; background: none; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; color: var(--ion); padding: 0 8px; }
+@media (hover: hover) { .btn-quiet:hover { border-color: transparent; background: var(--glass); color: var(--ink); } }
+.btn-danger { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 18%, transparent); background: linear-gradient(180deg, color-mix(in srgb, var(--warn) 12%, transparent), color-mix(in srgb, var(--warn) 5%, transparent)); }
+/* En la confirmación, borrar es la acción que se está decidiendo */
+#confirm-ok.btn-danger { color: #22070a; border-color: color-mix(in srgb, var(--warn) 70%, white); background: var(--warn); }
+
+/* Que se vea que se puede pulsar: los filtros tenían un borde casi invisible */
+.chip:not([aria-pressed="true"]) { border-color: var(--glass-edge); background: var(--glass); box-shadow: var(--glass-shadow); }
+
+@media (pointer: coarse) {
+  /* Zonas de 44 px sin engordar el dibujo */
+  :is(.vitrina-nav button, .vitrina-close, .vitrina-zoom, .filter-toggle, .chip, .reset-link) { position: relative; }
+  :is(.vitrina-nav button, .vitrina-close, .vitrina-zoom)::after { content: ""; position: absolute; inset: -5px -4px; }
+  :is(.filter-toggle, .chip)::after { content: ""; position: absolute; inset: -3px; }
+  .reset-link::after { content: ""; position: absolute; inset: -13px -6px; }
+  .search-clear::after { content: ""; position: absolute; inset: -9px; }
+  .chip { display: inline-flex; align-items: center; min-height: 40px; padding-block: 0; padding-inline: 14px; }
+  .chip-list { gap: 8px; }
+  .sym-btn { min-height: 44px; }
+}
+.identify-view .id-jump.is-off:not([hidden]) { visibility: hidden; opacity: 0; }
+
+/* Mantener el dedo sobre un botón no selecciona su texto ni abre el menú del iPhone */
+button, [role="button"], summary { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
